@@ -1,0 +1,1789 @@
+{
+ "bank": "easy-b2",
+ "questions": [
+  {
+   "id": "eb2-0002",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre"
+   ],
+   "difficulty": 3,
+   "q": "After he was shot, Lincoln was carried across the street from Ford's Theatre to which house, where he died the next morning?",
+   "options": [
+    "The Blair House",
+    "The Decatur House",
+    "The Petersen House",
+    "The Octagon House"
+   ],
+   "answer": 2,
+   "explain": "Lincoln died in a back bedroom of William Petersen's boarding house at 7:22 a.m. on April 15, 1865."
+  },
+  {
+   "id": "eb2-0003",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre",
+    "lincoln-memorial"
+   ],
+   "difficulty": 2,
+   "q": "After shooting Lincoln, Booth is said to have shouted 'Sic semper tyrannis,' the motto of which state?",
+   "options": [
+    "Maryland",
+    "Virginia",
+    "Kentucky",
+    "South Carolina"
+   ],
+   "answer": 1,
+   "explain": "The Latin phrase means 'Thus always to tyrants.' It has been Virginia's state motto since 1776."
+  },
+  {
+   "id": "eb2-0007",
+   "period": 5,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre"
+   ],
+   "difficulty": 2,
+   "q": "Lincoln was shot on April 14, 1865. What day of the Christian calendar was it?",
+   "options": [
+    "Easter Sunday",
+    "Palm Sunday",
+    "Good Friday",
+    "Ash Wednesday"
+   ],
+   "answer": 2,
+   "explain": "The assassination on Good Friday led many preachers that Easter to compare Lincoln to a martyr."
+  },
+  {
+   "id": "eb2-0009",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre",
+    "white-house"
+   ],
+   "difficulty": 2,
+   "q": "Besides Lincoln and Seward, which leader did the conspirators plan to kill on April 14, 1865?",
+   "options": [
+    "General William T. Sherman",
+    "Vice President Andrew Johnson",
+    "Senator Charles Sumner",
+    "Chief Justice Salmon Chase"
+   ],
+   "answer": 1,
+   "explain": "George Atzerodt was assigned to kill Andrew Johnson but lost his nerve. He was hanged with three other conspirators."
+  },
+  {
+   "id": "eb2-0013",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Where in Washington did Abraham Lincoln's body lie in state before his funeral train left the city?",
+   "options": [
+    "The Smithsonian Castle",
+    "The Treasury Building",
+    "The Capitol Rotunda",
+    "St. John's Church"
+   ],
+   "answer": 2,
+   "explain": "Lincoln's coffin lay in the East Room of the White House and then in the Capitol Rotunda in April 1865."
+  },
+  {
+   "id": "eb2-0017",
+   "period": 5,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Abraham Lincoln was the first president to wear what?",
+   "options": [
+    "A powdered wig",
+    "Eyeglasses",
+    "A military uniform",
+    "A beard"
+   ],
+   "answer": 3,
+   "explain": "Lincoln grew his beard after the 1860 election, reportedly after an 11-year-old girl wrote that it would improve his looks."
+  },
+  {
+   "id": "eb2-0018",
+   "period": 5,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "What was Abraham Lincoln's main profession before he became president?",
+   "options": [
+    "Doctor",
+    "Army general",
+    "Lawyer",
+    "Newspaper publisher"
+   ],
+   "answer": 2,
+   "explain": "Lincoln practiced law in Illinois for about 24 years, often riding from county to county with the circuit court."
+  },
+  {
+   "id": "eb2-0019",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "lincoln-memorial",
+    "white-house"
+   ],
+   "difficulty": 2,
+   "q": "In which year was Abraham Lincoln first elected president?",
+   "options": [
+    "1856",
+    "1860",
+    "1864",
+    "1852"
+   ],
+   "answer": 1,
+   "explain": "Lincoln won the four-way election of 1860 without carrying a single Southern state."
+  },
+  {
+   "id": "eb2-0020",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "lincoln-memorial",
+    "white-house"
+   ],
+   "difficulty": 2,
+   "q": "Whom did Abraham Lincoln defeat when he was reelected in 1864?",
+   "options": [
+    "Stephen Douglas",
+    "George McClellan",
+    "John Breckinridge",
+    "Horatio Seymour"
+   ],
+   "answer": 1,
+   "explain": "McClellan, the general Lincoln had fired in 1862, ran as the Democratic candidate and lost badly."
+  },
+  {
+   "id": "eb2-0021",
+   "period": 5,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which famous phrase closes Lincoln's Gettysburg Address?",
+   "options": [
+    "Government of the people, by the people, for the people",
+    "Life, liberty and the pursuit of happiness",
+    "One nation, indivisible, with liberty",
+    "We the people of the United States"
+   ],
+   "answer": 0,
+   "explain": "Lincoln hoped the nation would have 'a new birth of freedom' and that such a government 'shall not perish from the earth.'"
+  },
+  {
+   "id": "eb2-0026",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "lincoln-memorial"
+   ],
+   "difficulty": 2,
+   "q": "Which president dedicated the Lincoln Memorial in 1922?",
+   "options": [
+    "Warren G. Harding",
+    "Woodrow Wilson",
+    "Calvin Coolidge",
+    "Herbert Hoover"
+   ],
+   "answer": 0,
+   "explain": "President Harding dedicated the memorial on May 30, 1922. Lincoln's son Robert Todd Lincoln attended."
+  },
+  {
+   "id": "eb2-0027",
+   "period": 5,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "lincoln-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president began the tradition of a yearly national Thanksgiving holiday in 1863?",
+   "options": [
+    "George Washington",
+    "Andrew Johnson",
+    "Ulysses S. Grant",
+    "Abraham Lincoln"
+   ],
+   "answer": 3,
+   "explain": "Lincoln set aside the last Thursday of November 1863 for thanks, and Thanksgiving has been held every year since."
+  },
+  {
+   "id": "eb2-0028",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "lincoln-memorial"
+   ],
+   "difficulty": 2,
+   "q": "How many days did the Battle of Gettysburg last?",
+   "options": [
+    "One",
+    "Seven",
+    "Fourteen",
+    "Three"
+   ],
+   "answer": 3,
+   "explain": "The battle was fought from July 1 to July 3, 1863, and ended with the failure of Pickett's Charge."
+  },
+  {
+   "id": "eb2-0041",
+   "period": 5,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "arlington-cemetery"
+   ],
+   "difficulty": 2,
+   "q": "Memorial Day began after the Civil War under which earlier name?",
+   "options": [
+    "Armistice Day",
+    "Decoration Day",
+    "Remembrance Day",
+    "Victory Day"
+   ],
+   "answer": 1,
+   "explain": "People decorated soldiers' graves with flowers. A big ceremony was held at Arlington on May 30, 1868."
+  },
+  {
+   "id": "eb2-0042",
+   "period": 5,
+   "themes": [
+    "identity",
+    "peopling"
+   ],
+   "stops": [
+    "arlington-cemetery",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 3,
+   "q": "During the Civil War, the government set up a community for people freed from slavery on the Arlington estate. What was it called?",
+   "options": [
+    "Freedman's Village",
+    "Liberty Town",
+    "Union Hill",
+    "Emancipation City"
+   ],
+   "answer": 0,
+   "explain": "Freedman's Village opened in 1863 with homes, a school and a hospital. More than 1,000 people lived there at times."
+  },
+  {
+   "id": "eb2-0045",
+   "period": 6,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "arlington-cemetery"
+   ],
+   "difficulty": 2,
+   "q": "Army doctor Walter Reed, buried at Arlington, helped prove that mosquitoes spread which disease?",
+   "options": [
+    "Smallpox",
+    "Cholera",
+    "Yellow fever",
+    "Polio"
+   ],
+   "answer": 2,
+   "explain": "Reed's 1900 work in Cuba confirmed the mosquito theory first suggested by Cuban doctor Carlos Finlay."
+  },
+  {
+   "id": "eb2-0046",
+   "period": 7,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "arlington-cemetery",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Matthew Henson, now buried at Arlington, was a member of Robert Peary's 1909 expedition to reach where?",
+   "options": [
+    "The South Pole",
+    "The North Pole",
+    "Mount Everest",
+    "The source of the Nile"
+   ],
+   "answer": 1,
+   "explain": "Henson, a Black explorer, was Peary's partner for about 20 years. He was reburied at Arlington with honors in 1988."
+  },
+  {
+   "id": "eb2-0047",
+   "period": 7,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "arlington-cemetery",
+    "pentagon"
+   ],
+   "difficulty": 2,
+   "q": "The 442nd Regimental Combat Team, one of the most decorated U.S. units of World War II, was made up mostly of soldiers of what ancestry?",
+   "options": [
+    "Japanese American",
+    "Mexican American",
+    "Native American",
+    "Filipino American"
+   ],
+   "answer": 0,
+   "explain": "Many 442nd soldiers had family in internment camps. The unit fought in Italy and France."
+  },
+  {
+   "id": "eb2-0049",
+   "period": 5,
+   "themes": [
+    "environment-geography",
+    "politics-power"
+   ],
+   "stops": [
+    "lincoln-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Union capture of Vicksburg in July 1863 gave the North control of which river?",
+   "options": [
+    "The Ohio River",
+    "The Potomac River",
+    "The Tennessee River",
+    "The Mississippi River"
+   ],
+   "answer": 3,
+   "explain": "Vicksburg surrendered on July 4, 1863, splitting the Confederacy in two."
+  },
+  {
+   "id": "eb2-0050",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "The Union's 'Anaconda Plan' aimed to defeat the South mainly by doing what?",
+   "options": [
+    "Capturing Richmond in a single battle",
+    "Buying Confederate cotton crops",
+    "Blockading ports and seizing the Mississippi",
+    "Recruiting soldiers from Europe"
+   ],
+   "answer": 2,
+   "explain": "Like an anaconda snake, the plan would squeeze the South by cutting off its trade."
+  },
+  {
+   "id": "eb2-0052",
+   "period": 5,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "library-of-congress",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Which photographer's studio made many of the best-known images of the Civil War and of Abraham Lincoln?",
+   "options": [
+    "Ansel Adams",
+    "Mathew Brady",
+    "Dorothea Lange",
+    "Jacob Riis"
+   ],
+   "answer": 1,
+   "explain": "Brady and his team, including Alexander Gardner, photographed battlefields and many leaders of the era."
+  },
+  {
+   "id": "eb2-0054",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "arlington-cemetery",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which war caused more American military deaths than any other?",
+   "options": [
+    "World War II",
+    "World War I",
+    "The Vietnam War",
+    "The Civil War"
+   ],
+   "answer": 3,
+   "explain": "Historians estimate 620,000 to 750,000 soldiers died in the Civil War, more than in World War II."
+  },
+  {
+   "id": "eb2-0055",
+   "period": 5,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Confederate soldiers were nicknamed 'Johnny Reb.' What was the matching nickname for Union soldiers?",
+   "options": [
+    "Tommy Atkins",
+    "GI Joe",
+    "Billy Yank",
+    "Jack Tar"
+   ],
+   "answer": 2,
+   "explain": "'Reb' was short for rebel and 'Yank' for Yankee, the Southern term for Northerners."
+  },
+  {
+   "id": "eb2-0056",
+   "period": 5,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "lincoln-memorial"
+   ],
+   "difficulty": 2,
+   "q": "The Mason-Dixon Line, often seen as the border between North and South, separates Pennsylvania from which state?",
+   "options": [
+    "Virginia",
+    "Ohio",
+    "Maryland",
+    "New Jersey"
+   ],
+   "answer": 2,
+   "explain": "Surveyors Charles Mason and Jeremiah Dixon drew the line in the 1760s to settle a dispute between two colonies."
+  },
+  {
+   "id": "eb2-0058",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "The violent fighting over slavery in Kansas Territory in the 1850s became known by which name?",
+   "options": [
+    "Bleeding Kansas",
+    "The Kansas War of Independence",
+    "The Prairie Rebellion",
+    "The Border Revolt"
+   ],
+   "answer": 0,
+   "explain": "The Kansas-Nebraska Act of 1854 let settlers vote on slavery, and both sides rushed in, leading to raids and killings."
+  },
+  {
+   "id": "eb2-0060",
+   "period": 5,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "During Reconstruction, Northerners who moved to the South were mockingly called what?",
+   "options": [
+    "Scalawags",
+    "Copperheads",
+    "Doughfaces",
+    "Carpetbaggers"
+   ],
+   "answer": 3,
+   "explain": "The name came from cheap carpet-fabric luggage. Scalawags were white Southerners who backed Reconstruction."
+  },
+  {
+   "id": "eb2-0062",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "In 1876, the United States celebrated its 100th birthday with a world's fair in which city?",
+   "options": [
+    "Boston",
+    "Philadelphia",
+    "New York",
+    "Washington, D.C."
+   ],
+   "answer": 1,
+   "explain": "The Centennial Exhibition showed off American inventions, including Bell's telephone."
+  },
+  {
+   "id": "eb2-0064",
+   "period": 6,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What did immigrants arriving at Ellis Island have to pass before they were allowed into the country?",
+   "options": [
+    "Medical and legal inspections",
+    "A test of U.S. history",
+    "A year of Army training",
+    "A farming skills exam"
+   ],
+   "answer": 0,
+   "explain": "Doctors watched for illness and officials asked questions. About 98 percent of arrivals were admitted."
+  },
+  {
+   "id": "eb2-0065",
+   "period": 6,
+   "themes": [
+    "peopling",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Jane Addams founded Hull House in 1889 to help immigrants in which city?",
+   "options": [
+    "New York",
+    "Boston",
+    "Detroit",
+    "Chicago"
+   ],
+   "answer": 3,
+   "explain": "Hull House offered classes, child care and clubs. Addams won the Nobel Peace Prize in 1931."
+  },
+  {
+   "id": "eb2-0066",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Critics called powerful Gilded Age tycoons like Rockefeller and Vanderbilt by what name?",
+   "options": [
+    "Carpetbaggers",
+    "Muckrakers",
+    "Robber barons",
+    "Mugwumps"
+   ],
+   "answer": 2,
+   "explain": "Admirers called the same men 'captains of industry' for building railroads, steel mills and oil refineries."
+  },
+  {
+   "id": "eb2-0067",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 2,
+   "q": "Which New York banker was the most powerful financier of the Gilded Age and helped the U.S. Treasury out of a gold crisis in 1895?",
+   "options": [
+    "Andrew Carnegie",
+    "J.P. Morgan",
+    "Jay Gould",
+    "John D. Rockefeller"
+   ],
+   "answer": 1,
+   "explain": "J.P. Morgan arranged a gold loan to the government in 1895 and later organized U.S. Steel."
+  },
+  {
+   "id": "eb2-0068",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Who led the American Federation of Labor for nearly 40 years after it was founded in 1886?",
+   "options": [
+    "Eugene Debs",
+    "Samuel Gompers",
+    "Terence Powderly",
+    "John L. Lewis"
+   ],
+   "answer": 1,
+   "explain": "Samuel Gompers, a cigar maker, focused the AFL on wages, hours and conditions for skilled workers."
+  },
+  {
+   "id": "eb2-0069",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 2,
+   "q": "Sensational newspaper reporting by William Randolph Hearst and Joseph Pulitzer in the 1890s was called what?",
+   "options": [
+    "Yellow journalism",
+    "Muckraking",
+    "Penny press",
+    "Gonzo journalism"
+   ],
+   "answer": 0,
+   "explain": "The name came from 'The Yellow Kid,' a comic strip printed in color in both men's papers."
+  },
+  {
+   "id": "eb2-0075",
+   "period": 5,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 2,
+   "q": "Which federal agency, founded during the Civil War, prints U.S. paper money?",
+   "options": [
+    "The U.S. Mint",
+    "The Federal Reserve",
+    "The Internal Revenue Service",
+    "The Bureau of Engraving and Printing"
+   ],
+   "answer": 3,
+   "explain": "The Bureau of Engraving and Printing prints paper money, while the U.S. Mint makes coins."
+  },
+  {
+   "id": "eb2-0076",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 2,
+   "q": "The Library of Congress's grand main building, opened in 1897, is now named after which president?",
+   "options": [
+    "George Washington",
+    "James Madison",
+    "John Adams",
+    "Thomas Jefferson"
+   ],
+   "answer": 3,
+   "explain": "Congress bought Jefferson's personal library in 1815 to restart its collection after the British burned the Capitol."
+  },
+  {
+   "id": "eb2-0077",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Washington's Union Station, opened in 1907, was built as a hub for what?",
+   "options": [
+    "Streetcars",
+    "Steamboats",
+    "Passenger railroads",
+    "Airplanes"
+   ],
+   "answer": 2,
+   "explain": "Union Station brought the city's rail lines into one grand terminal near the Capitol."
+  },
+  {
+   "id": "eb2-0080",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 2,
+   "q": "Olympic champion Jim Thorpe, who attended the Carlisle Indian School, won gold medals in which events at the 1912 Olympics?",
+   "options": [
+    "The pentathlon and decathlon",
+    "Boxing and wrestling",
+    "Swimming and diving",
+    "The marathon and mile"
+   ],
+   "answer": 0,
+   "explain": "Thorpe's medals were taken away over a pro baseball issue, but the Olympic committee restored them in 1982."
+  },
+  {
+   "id": "eb2-0081",
+   "period": 6,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 2,
+   "q": "'I will fight no more forever' is a famous surrender speech credited to which Nez Perce leader?",
+   "options": [
+    "Sitting Bull",
+    "Red Cloud",
+    "Geronimo",
+    "Chief Joseph"
+   ],
+   "answer": 3,
+   "explain": "Chief Joseph led his people on a 1,100-mile retreat toward Canada before surrendering in Montana in 1877."
+  },
+  {
+   "id": "eb2-0082",
+   "period": 6,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 2,
+   "q": "Which Oglala Lakota war leader fought at the Little Bighorn and is honored by a giant mountain carving in South Dakota?",
+   "options": [
+    "Red Cloud",
+    "Chief Joseph",
+    "Crazy Horse",
+    "Black Hawk"
+   ],
+   "answer": 2,
+   "explain": "Crazy Horse surrendered in 1877 and was killed at Fort Robinson, Nebraska, that year."
+  },
+  {
+   "id": "eb2-0083",
+   "period": 5,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 2,
+   "q": "Which suffrage leader worked for decades beside Susan B. Anthony and wrote the Declaration of Sentiments in 1848?",
+   "options": [
+    "Lucretia Mott",
+    "Elizabeth Cady Stanton",
+    "Lucy Stone",
+    "Alice Paul"
+   ],
+   "answer": 1,
+   "explain": "Elizabeth Cady Stanton was the movement's leading thinker and writer, while Anthony was its chief organizer."
+  },
+  {
+   "id": "eb2-0084",
+   "period": 7,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "white-house"
+   ],
+   "difficulty": 2,
+   "q": "Which suffragist organized a huge women's suffrage parade in Washington the day before Woodrow Wilson's 1913 inauguration?",
+   "options": [
+    "Susan B. Anthony",
+    "Alice Paul",
+    "Carrie Chapman Catt",
+    "Lucretia Mott"
+   ],
+   "answer": 1,
+   "explain": "About 5,000 marchers paraded down Pennsylvania Avenue, and crowds attacked them while police did little."
+  },
+  {
+   "id": "eb2-0085",
+   "period": 7,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda"
+   ],
+   "difficulty": 2,
+   "q": "Which state cast the deciding vote to ratify the 19th Amendment in 1920?",
+   "options": [
+    "Tennessee",
+    "Kentucky",
+    "Ohio",
+    "New York"
+   ],
+   "answer": 0,
+   "explain": "Young legislator Harry Burn switched his vote after a letter from his mother, giving the amendment the 36 states it needed."
+  },
+  {
+   "id": "eb2-0088",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which 1919 treaty, signed in a French palace, set the peace terms for Germany after World War I?",
+   "options": [
+    "The Treaty of Paris",
+    "The Treaty of Ghent",
+    "The Treaty of Versailles",
+    "The Treaty of Guadalupe Hidalgo"
+   ],
+   "answer": 2,
+   "explain": "The U.S. Senate never ratified Versailles. The United States made a separate peace with Germany in 1921."
+  },
+  {
+   "id": "eb2-0089",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "pentagon"
+   ],
+   "difficulty": 2,
+   "q": "In the 1917 Zimmermann Telegram, Germany secretly asked which country to join it in a war against the United States?",
+   "options": [
+    "Canada",
+    "Mexico",
+    "Spain",
+    "Cuba"
+   ],
+   "answer": 1,
+   "explain": "British codebreakers decoded the telegram, and its publication helped push the United States into the war."
+  },
+  {
+   "id": "eb2-0090",
+   "period": 7,
+   "themes": [
+    "america-world",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "pentagon"
+   ],
+   "difficulty": 2,
+   "q": "The 369th Infantry, a Black regiment famous for its long service in World War I, was nicknamed what?",
+   "options": [
+    "The Harlem Hellfighters",
+    "The Buffalo Soldiers",
+    "The Rough Riders",
+    "The Lost Battalion"
+   ],
+   "answer": 0,
+   "explain": "The 369th spent more than six months in front-line combat, and France awarded the unit the Croix de Guerre."
+  },
+  {
+   "id": "eb2-0091",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "pentagon",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1914 assassination of which Austrian archduke set off World War I?",
+   "options": [
+    "Maximilian",
+    "Otto von Bismarck",
+    "Kaiser Wilhelm",
+    "Franz Ferdinand"
+   ],
+   "answer": 3,
+   "explain": "A Bosnian Serb shot Archduke Franz Ferdinand in Sarajevo on June 28, 1914."
+  },
+  {
+   "id": "eb2-0092",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "air-and-space",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Bessie Coleman, who earned her license in France in 1921, was the first Black woman to do what?",
+   "options": [
+    "Win an Olympic medal",
+    "Serve in Congress",
+    "Swim the English Channel",
+    "Become a licensed pilot"
+   ],
+   "answer": 3,
+   "explain": "Flight schools in the U.S. would not accept her, so Bessie Coleman learned to fly in France and became a stunt flier."
+  },
+  {
+   "id": "eb2-0093",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which cartoon character made his official debut in the 1928 sound cartoon Steamboat Willie?",
+   "options": [
+    "Bugs Bunny",
+    "Popeye",
+    "Mickey Mouse",
+    "Felix the Cat"
+   ],
+   "answer": 2,
+   "explain": "Steamboat Willie was one of the first cartoons with synchronized sound, and it made Walt Disney famous."
+  },
+  {
+   "id": "eb2-0094",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which silent film star became famous for playing 'the Little Tramp'?",
+   "options": [
+    "Buster Keaton",
+    "Charlie Chaplin",
+    "Harold Lloyd",
+    "Rudolph Valentino"
+   ],
+   "answer": 1,
+   "explain": "Chaplin's Tramp, with a bowler hat, cane and baggy pants, starred in films like The Gold Rush in 1925."
+  },
+  {
+   "id": "eb2-0095",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Jazz great Louis Armstrong was best known for playing which instrument?",
+   "options": [
+    "The trumpet",
+    "The piano",
+    "The saxophone",
+    "The violin"
+   ],
+   "answer": 0,
+   "explain": "Louis Armstrong's trumpet solos and gravelly singing made him one of the most influential American musicians."
+  },
+  {
+   "id": "eb2-0096",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Bandleader and composer Duke Ellington grew up in which city?",
+   "options": [
+    "Washington, D.C.",
+    "New Orleans",
+    "Chicago",
+    "Memphis"
+   ],
+   "answer": 0,
+   "explain": "Edward 'Duke' Ellington was born in Washington in 1899 and later led his famous orchestra at Harlem's Cotton Club."
+  },
+  {
+   "id": "eb2-0097",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1938, which radio drama by Orson Welles made some listeners believe Martians were invading New Jersey?",
+   "options": [
+    "The Shadow",
+    "The Lone Ranger",
+    "Buck Rogers",
+    "The War of the Worlds"
+   ],
+   "answer": 3,
+   "explain": "The broadcast was based on H.G. Wells's novel. Newspapers played up the panic, which was smaller than reported."
+  },
+  {
+   "id": "eb2-0098",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What was the name of the German airship that burst into flames while landing in New Jersey in 1937?",
+   "options": [
+    "The Graf Zeppelin",
+    "The Lusitania",
+    "The Hindenburg",
+    "The Spirit of Berlin"
+   ],
+   "answer": 2,
+   "explain": "The fire killed 36 people and ended the age of passenger airships. A radio reporter's cry 'Oh, the humanity!' became famous."
+  },
+  {
+   "id": "eb2-0099",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which famous suspension bridge opened in San Francisco in 1937?",
+   "options": [
+    "The Brooklyn Bridge",
+    "The Golden Gate Bridge",
+    "The Bay Bridge",
+    "The Mackinac Bridge"
+   ],
+   "answer": 1,
+   "explain": "The Golden Gate Bridge was the world's longest suspension span when it opened."
+  },
+  {
+   "id": "eb2-0100",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Robert Goddard launched the first liquid-fueled rocket in 1926. He is often called the father of what?",
+   "options": [
+    "The jet engine",
+    "Modern rocketry",
+    "The helicopter",
+    "Radio broadcasting"
+   ],
+   "answer": 1,
+   "explain": "Goddard's first rocket rose about 41 feet. NASA's Goddard Space Flight Center is named after him."
+  },
+  {
+   "id": "eb2-0102",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury",
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which agency, created in 1933, insures people's savings in banks?",
+   "options": [
+    "The SEC",
+    "The IRS",
+    "The FBI",
+    "The FDIC"
+   ],
+   "answer": 3,
+   "explain": "The Federal Deposit Insurance Corporation guarantees deposits, which ended the bank runs of the early 1930s."
+  },
+  {
+   "id": "eb2-0103",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which New Deal agency hired millions of people for public works projects such as roads, schools and art?",
+   "options": [
+    "The Food and Drug Administration",
+    "The Federal Aviation Administration",
+    "The Works Progress Administration",
+    "The Veterans Administration"
+   ],
+   "answer": 2,
+   "explain": "The WPA, created in 1935, employed about 8.5 million people before it ended in 1943."
+  },
+  {
+   "id": "eb2-0105",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "In 1937, Franklin Roosevelt proposed adding as many as six new justices to which body, a plan critics called 'court packing'?",
+   "options": [
+    "The Senate",
+    "The Supreme Court",
+    "The House of Representatives",
+    "The cabinet"
+   ],
+   "answer": 1,
+   "explain": "Congress rejected the plan, but the Court soon began upholding New Deal laws."
+  },
+  {
+   "id": "eb2-0106",
+   "period": 7,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "The giant dust storms that swept the Great Plains in the 1930s were nicknamed what?",
+   "options": [
+    "Black blizzards",
+    "Red tides",
+    "Gray ghosts",
+    "Brown floods"
+   ],
+   "answer": 0,
+   "explain": "On 'Black Sunday,' April 14, 1935, one huge storm turned day into night across the southern Plains."
+  },
+  {
+   "id": "eb2-0107",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress",
+    "fdr-memorial"
+   ],
+   "difficulty": 2,
+   "q": "Which photographer took the famous 1936 picture known as 'Migrant Mother'?",
+   "options": [
+    "Mathew Brady",
+    "Ansel Adams",
+    "Jacob Riis",
+    "Dorothea Lange"
+   ],
+   "answer": 3,
+   "explain": "Dorothea Lange worked for a federal farm agency. Her photo of a worried mother in California became a symbol of the Depression."
+  },
+  {
+   "id": "eb2-0109",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 2,
+   "q": "Where did Franklin Roosevelt die in April 1945?",
+   "options": [
+    "Hyde Park, New York",
+    "The White House",
+    "Warm Springs, Georgia",
+    "Yalta, in the Soviet Union"
+   ],
+   "answer": 2,
+   "explain": "Roosevelt died of a stroke at his 'Little White House' in Warm Springs. He is buried at his home in Hyde Park."
+  },
+  {
+   "id": "eb2-0112",
+   "period": 7,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "wwii-memorial"
+   ],
+   "difficulty": 2,
+   "q": "Late in 1940, Franklin Roosevelt said the United States must become the great 'arsenal of' what?",
+   "options": [
+    "Democracy",
+    "Freedom",
+    "Liberty",
+    "The world"
+   ],
+   "answer": 0,
+   "explain": "In a fireside chat Roosevelt promised to arm Britain and others fighting the Axis, even before the U.S. entered the war."
+  },
+  {
+   "id": "eb2-0114",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "pentagon"
+   ],
+   "difficulty": 2,
+   "q": "Which American general, nicknamed 'Old Blood and Guts,' led the Third Army in its rapid drive across France in 1944?",
+   "options": [
+    "Omar Bradley",
+    "Mark Clark",
+    "George Patton",
+    "Douglas MacArthur"
+   ],
+   "answer": 2,
+   "explain": "George Patton's Third Army also helped relieve the surrounded American troops at Bastogne during the Battle of the Bulge."
+  },
+  {
+   "id": "eb2-0115",
+   "period": 7,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "air-and-space",
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "What was the name of the B-29 bomber that dropped the atomic bomb on Hiroshima?",
+   "options": [
+    "The Memphis Belle",
+    "The Enola Gay",
+    "The Spirit of St. Louis",
+    "The Flying Tiger"
+   ],
+   "answer": 1,
+   "explain": "Pilot Paul Tibbets named the plane after his mother. It is displayed at the Smithsonian's Udvar-Hazy Center."
+  },
+  {
+   "id": "eb2-0121",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space",
+    "wwii-memorial"
+   ],
+   "difficulty": 2,
+   "q": "In April 1942, Jimmy Doolittle led a daring bombing raid from an aircraft carrier on which city?",
+   "options": [
+    "Berlin",
+    "Tokyo",
+    "Rome",
+    "Shanghai"
+   ],
+   "answer": 1,
+   "explain": "Sixteen B-25 bombers took off from the USS Hornet. The raid did little damage but lifted American spirits."
+  },
+  {
+   "id": "eb2-0124",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Which country did Germany invade in June 1941, breaking a pact between Hitler and Stalin?",
+   "options": [
+    "Great Britain",
+    "Switzerland",
+    "Sweden",
+    "The Soviet Union"
+   ],
+   "answer": 3,
+   "explain": "Operation Barbarossa opened the war's largest front, where the Soviets suffered enormous losses before driving Germany back."
+  },
+  {
+   "id": "eb2-0126",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which country did Germany conquer in just six weeks in 1940?",
+   "options": [
+    "Great Britain",
+    "France",
+    "The Soviet Union",
+    "Spain"
+   ],
+   "answer": 1,
+   "explain": "German troops entered Paris on June 14, 1940, and France signed an armistice a week later."
+  },
+  {
+   "id": "eb2-0127",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "During the 1940 Battle of Britain, which country's air force fought off German attacks?",
+   "options": [
+    "Great Britain's",
+    "France's",
+    "The Soviet Union's",
+    "The United States'"
+   ],
+   "answer": 0,
+   "explain": "The Royal Air Force defeated the German air force over Britain, ending Hitler's hopes of an invasion."
+  },
+  {
+   "id": "eb2-0128",
+   "period": 7,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What was the name of the World War II unit that let women serve in the U.S. Army?",
+   "options": [
+    "The Women's Army Corps",
+    "The Women's Christian Union",
+    "The National Woman's Party",
+    "The Women's Trade League"
+   ],
+   "answer": 0,
+   "explain": "It began as an auxiliary corps in 1942 and became the Women's Army Corps in 1943. About 150,000 women served."
+  },
+  {
+   "id": "eb2-0129",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "pentagon"
+   ],
+   "difficulty": 2,
+   "q": "On which island did U.S. Marines fight a long battle starting in August 1942, the first big American land attack against Japan?",
+   "options": [
+    "Iwo Jima",
+    "Okinawa",
+    "Hawaii",
+    "Guadalcanal"
+   ],
+   "answer": 3,
+   "explain": "The Guadalcanal campaign in the Solomon Islands lasted six months and ended in an American victory."
+  },
+  {
+   "id": "eb2-0130",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "What did V-J Day in August 1945 celebrate?",
+   "options": [
+    "Germany's surrender",
+    "The D-Day landings",
+    "Japan's surrender",
+    "The fall of Paris"
+   ],
+   "answer": 2,
+   "explain": "President Truman announced Japan's surrender on August 14, 1945. The formal signing took place on September 2."
+  },
+  {
+   "id": "eb2-0132",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which new international organization was founded in San Francisco in 1945 to keep world peace?",
+   "options": [
+    "The League of Nations",
+    "The United Nations",
+    "NATO",
+    "The Red Cross"
+   ],
+   "answer": 1,
+   "explain": "Delegates from 50 nations signed the UN Charter in June 1945. Its headquarters later opened in New York."
+  },
+  {
+   "id": "eb2-0133",
+   "period": 7,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "In World War II, an American 'GI' was what?",
+   "options": [
+    "A soldier",
+    "A tank",
+    "A nurse",
+    "A factory"
+   ],
+   "answer": 0,
+   "explain": "GI may have come from 'government issue,' stamped on Army equipment, and it became a nickname for soldiers."
+  },
+  {
+   "id": "eb2-0134",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Lincoln said 'A house divided against itself cannot stand.' What was the 'house' he meant?",
+   "options": [
+    "The Republican Party",
+    "His own family",
+    "The White House",
+    "The United States"
+   ],
+   "answer": 3,
+   "explain": "In 1858 Lincoln warned that the nation could not stay half slave and half free."
+  },
+  {
+   "id": "eb2-0135",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "What were the 'border states' in the Civil War?",
+   "options": [
+    "Free states that joined the Confederacy",
+    "Territories along the Mexican border",
+    "Slave states that stayed in the Union",
+    "States that bordered Canada"
+   ],
+   "answer": 2,
+   "explain": "Delaware, Maryland, Kentucky and Missouri allowed slavery but did not secede. West Virginia joined them in 1863."
+  },
+  {
+   "id": "eb2-0136",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "lincoln-memorial"
+   ],
+   "difficulty": 2,
+   "q": "Which right did Lincoln's Emancipation Proclamation also give formerly enslaved men?",
+   "options": [
+    "The right to vote",
+    "The right to own land",
+    "The right to join the Union Army",
+    "The right to serve in Congress"
+   ],
+   "answer": 2,
+   "explain": "The proclamation announced that freed men would be received into the armed forces, and about 180,000 Black men served in the Army."
+  },
+  {
+   "id": "eb2-0138",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which side won the Civil War?",
+   "options": [
+    "The Union",
+    "The Confederacy",
+    "Neither side",
+    "Great Britain"
+   ],
+   "answer": 0,
+   "explain": "The Union's larger population, industry and railroads helped it defeat the Confederacy by 1865."
+  },
+  {
+   "id": "eb2-0140",
+   "period": 6,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In the 1800s, the great herds of which animal were nearly wiped out on the Great Plains?",
+   "options": [
+    "Wild horses",
+    "Elk",
+    "Gray wolves",
+    "Bison, or buffalo"
+   ],
+   "answer": 3,
+   "explain": "Tens of millions of bison once roamed the Plains. Hunters killed most of them for hides in the 1870s and 1880s."
+  },
+  {
+   "id": "eb2-0141",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which outlaw, a former Confederate guerrilla, was famous for robbing trains and banks until he was shot in 1882?",
+   "options": [
+    "Billy the Kid",
+    "Wyatt Earp",
+    "Jesse James",
+    "Wild Bill Hickok"
+   ],
+   "answer": 2,
+   "explain": "Jesse James was shot in St. Joseph, Missouri, by Robert Ford, a member of his own gang."
+  },
+  {
+   "id": "eb2-0142",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which famous 1881 gunfight took place in Tombstone, Arizona?",
+   "options": [
+    "The Battle of Wounded Knee",
+    "The Gunfight at the O.K. Corral",
+    "The Johnson County War",
+    "The Battle of Adobe Walls"
+   ],
+   "answer": 1,
+   "explain": "Wyatt Earp, his brothers and Doc Holliday fought the Clanton and McLaury group in a shootout of about 30 seconds."
+  },
+  {
+   "id": "eb2-0143",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which household machine, sold widely after electricity came to American homes in the 1920s, kept food cold?",
+   "options": [
+    "The electric refrigerator",
+    "The microwave oven",
+    "The dishwasher",
+    "The air conditioner"
+   ],
+   "answer": 0,
+   "explain": "Electric refrigerators replaced iceboxes. By 1940 about 44 percent of homes had one."
+  },
+  {
+   "id": "eb2-0144",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which sport's World Series was fixed by Chicago White Sox players in the 1919 'Black Sox' scandal?",
+   "options": [
+    "Baseball",
+    "Football",
+    "Boxing",
+    "Basketball"
+   ],
+   "answer": 0,
+   "explain": "Eight players were banned for life for taking money from gamblers to lose the 1919 World Series."
+  },
+  {
+   "id": "eb2-0146",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which president's New Deal and wartime leadership lasted from 1933 until his death in 1945?",
+   "options": [
+    "Herbert Hoover",
+    "Harry S. Truman",
+    "Franklin D. Roosevelt",
+    "Woodrow Wilson"
+   ],
+   "answer": 2,
+   "explain": "Roosevelt served just over 12 years, longer than any other president."
+  },
+  {
+   "id": "eb2-0149",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 2,
+   "q": "In July 1863, deadly riots broke out in New York City against what?",
+   "options": [
+    "The military draft",
+    "The income tax",
+    "The Emancipation Proclamation",
+    "A new railroad line"
+   ],
+   "answer": 0,
+   "explain": "The draft riots lasted four days. Mobs attacked Black New Yorkers and burned an orphanage for Black children."
+  },
+  {
+   "id": "eb2-0150",
+   "period": 7,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "The 19th Amendment was nicknamed for which suffrage leader, who died 14 years before it was ratified?",
+   "options": [
+    "Elizabeth Cady Stanton",
+    "Lucy Stone",
+    "Alice Paul",
+    "Susan B. Anthony"
+   ],
+   "answer": 3,
+   "explain": "The wording of the 'Anthony Amendment' was first introduced in Congress in 1878 and stayed the same until it passed in 1919."
+  },
+  {
+   "id": "eb2-0151",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 2,
+   "q": "Which president called his program to protect workers, consumers and nature the 'Square Deal'?",
+   "options": [
+    "Woodrow Wilson",
+    "William Howard Taft",
+    "Theodore Roosevelt",
+    "Franklin D. Roosevelt"
+   ],
+   "answer": 2,
+   "explain": "Roosevelt's Square Deal stood for control of big business, consumer protection and conservation."
+  }
+ ]
+}

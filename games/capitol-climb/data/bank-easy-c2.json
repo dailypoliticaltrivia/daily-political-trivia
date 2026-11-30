@@ -1,0 +1,1901 @@
+{
+ "bank": "ec2",
+ "questions": [
+  {
+   "id": "ec2-0001",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In which city was Martin Luther King Jr. born in 1929?",
+   "options": [
+    "Atlanta",
+    "Montgomery",
+    "Memphis",
+    "Birmingham"
+   ],
+   "answer": 0,
+   "explain": "King was born in Atlanta, Georgia, on January 15, 1929. His birth home is now part of a national historical park."
+  },
+  {
+   "id": "ec2-0004",
+   "period": 8,
+   "themes": [
+    "identity",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Martin Luther King Jr. went to Memphis in 1968 to support which group of striking workers?",
+   "options": [
+    "Auto workers",
+    "Sanitation workers",
+    "Public school teachers",
+    "Steelworkers"
+   ],
+   "answer": 1,
+   "explain": "Black sanitation workers struck over low pay and dangerous conditions, carrying signs reading \"I AM A MAN.\" King was killed during the campaign."
+  },
+  {
+   "id": "ec2-0009",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which woman is often called \"the mother of the civil rights movement\"?",
+   "options": [
+    "Harriet Tubman",
+    "Eleanor Roosevelt",
+    "Rosa Parks",
+    "Sojourner Truth"
+   ],
+   "answer": 2,
+   "explain": "Rosa Parks earned the title after her 1955 arrest sparked the Montgomery bus boycott. Congress later awarded her its Gold Medal."
+  },
+  {
+   "id": "ec2-0010",
+   "period": 9,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "mlk-memorial"
+   ],
+   "difficulty": 2,
+   "q": "In 2005, which civil rights pioneer became the first woman to lie in honor in the U.S. Capitol Rotunda?",
+   "options": [
+    "Coretta Scott King",
+    "Rosa Parks",
+    "Shirley Chisholm",
+    "Fannie Lou Hamer"
+   ],
+   "answer": 1,
+   "explain": "After Rosa Parks died in October 2005, tens of thousands of people filed past her casket in the Rotunda."
+  },
+  {
+   "id": "ec2-0016",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "mlk-memorial"
+   ],
+   "difficulty": 2,
+   "q": "The Brown family of Brown v. Board of Education lived in which state?",
+   "options": [
+    "Kansas",
+    "Alabama",
+    "Mississippi",
+    "Georgia"
+   ],
+   "answer": 0,
+   "explain": "Oliver Brown sued the school board of Topeka, Kansas, after his daughter Linda was denied entry to a nearby white school."
+  },
+  {
+   "id": "ec2-0018",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Fair Housing Act of 1968 banned discrimination in what?",
+   "options": [
+    "Hiring federal workers",
+    "Serving in the military",
+    "Running for public office",
+    "Selling and renting homes"
+   ],
+   "answer": 3,
+   "explain": "Signed a week after King's assassination, the act outlawed housing discrimination based on race, religion, or national origin."
+  },
+  {
+   "id": "ec2-0019",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Who became the first Black woman elected to Congress, in 1968?",
+   "options": [
+    "Barbara Jordan",
+    "Maxine Waters",
+    "Shirley Chisholm",
+    "Coretta Scott King"
+   ],
+   "answer": 2,
+   "explain": "Shirley Chisholm represented Brooklyn, New York, and in 1972 became the first Black candidate to seek a major party's presidential nomination."
+  },
+  {
+   "id": "ec2-0020",
+   "period": 9,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "house-floor",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Which civil rights leader, beaten at Selma in 1965, later served more than 30 years in Congress?",
+   "options": [
+    "Jesse Jackson",
+    "John Lewis",
+    "Stokely Carmichael",
+    "Ralph Abernathy"
+   ],
+   "answer": 1,
+   "explain": "John Lewis represented Atlanta in the House from 1987 until his death in 2020, when he lay in state in the Capitol Rotunda."
+  },
+  {
+   "id": "ec2-0023",
+   "period": 9,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "pentagon",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Who became the first Black U.S. secretary of state, in 2001?",
+   "options": [
+    "Condoleezza Rice",
+    "Andrew Young",
+    "Ralph Bunche",
+    "Colin Powell"
+   ],
+   "answer": 3,
+   "explain": "Colin Powell, a retired four-star general, served as secretary of state under George W. Bush. Condoleezza Rice succeeded him in 2005."
+  },
+  {
+   "id": "ec2-0025",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "In what years was the Korean War fought?",
+   "options": [
+    "1941 to 1945",
+    "1964 to 1973",
+    "1950 to 1953",
+    "1917 to 1918"
+   ],
+   "answer": 2,
+   "explain": "The war began on June 25, 1950, and the fighting stopped with an armistice on July 27, 1953."
+  },
+  {
+   "id": "ec2-0026",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The Korean War is often called by what nickname?",
+   "options": [
+    "The Great War",
+    "The Forgotten War",
+    "The Good War",
+    "The Phony War"
+   ],
+   "answer": 1,
+   "explain": "Coming between World War II and Vietnam, the Korean War got less public attention, earning the name \"The Forgotten War.\""
+  },
+  {
+   "id": "ec2-0027",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Which communist country sent hundreds of thousands of troops to fight for North Korea in late 1950?",
+   "options": [
+    "China",
+    "Vietnam",
+    "Cuba",
+    "East Germany"
+   ],
+   "answer": 0,
+   "explain": "Chinese forces crossed the Yalu River in October and November 1950 and pushed U.N. troops back south."
+  },
+  {
+   "id": "ec2-0028",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial"
+   ],
+   "difficulty": 1,
+   "q": "U.S. troops in the Korean War fought under the flag of which international organization?",
+   "options": [
+    "NATO",
+    "The League of Nations",
+    "The Red Cross",
+    "The United Nations"
+   ],
+   "answer": 3,
+   "explain": "The U.N. Security Council authorized military help for South Korea, and 16 nations sent combat troops under a U.N. command."
+  },
+  {
+   "id": "ec2-0029",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "What is the heavily guarded strip of land that still separates North and South Korea called?",
+   "options": [
+    "The Iron Curtain",
+    "The Green Line",
+    "The Maginot Line",
+    "The Demilitarized Zone"
+   ],
+   "answer": 3,
+   "explain": "The DMZ, about 2.5 miles wide, follows the 1953 armistice line across the Korean Peninsula."
+  },
+  {
+   "id": "ec2-0030",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "korean-war-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which city, the capital of South Korea, changed hands four times during the Korean War?",
+   "options": [
+    "Pyongyang",
+    "Busan",
+    "Seoul",
+    "Tokyo"
+   ],
+   "answer": 2,
+   "explain": "Seoul was captured by the North in 1950, retaken by U.N. forces, lost again in early 1951, and retaken that March."
+  },
+  {
+   "id": "ec2-0032",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "white-house"
+   ],
+   "difficulty": 2,
+   "q": "Which president was in office when the Korean War armistice was signed in 1953?",
+   "options": [
+    "Dwight D. Eisenhower",
+    "Harry Truman",
+    "John F. Kennedy",
+    "Richard Nixon"
+   ],
+   "answer": 0,
+   "explain": "Eisenhower had campaigned in 1952 on a promise to go to Korea; the armistice came six months after he took office."
+  },
+  {
+   "id": "ec2-0037",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "The Korean War is often seen as the first major armed conflict of which larger struggle?",
+   "options": [
+    "World War II",
+    "The Cold War",
+    "The War on Terror",
+    "The Spanish-American War"
+   ],
+   "answer": 1,
+   "explain": "Korea was the first time the U.S. went to war to stop the spread of communism during the Cold War."
+  },
+  {
+   "id": "ec2-0038",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Why is the Korean War sometimes said never to have officially ended?",
+   "options": [
+    "No peace treaty was ever signed",
+    "The fighting has continued nonstop",
+    "Congress never voted to end it",
+    "The United Nations still runs Korea"
+   ],
+   "answer": 0,
+   "explain": "The 1953 armistice was only a cease-fire. North and South Korea have never signed a formal peace treaty."
+  },
+  {
+   "id": "ec2-0039",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which long-running TV comedy-drama about an Army surgical hospital was set during the Korean War?",
+   "options": [
+    "Hogan's Heroes",
+    "China Beach",
+    "Gomer Pyle, U.S.M.C.",
+    "M*A*S*H"
+   ],
+   "answer": 3,
+   "explain": "M*A*S*H ran from 1972 to 1983. Its final episode was watched by more than 100 million people."
+  },
+  {
+   "id": "ec2-0040",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "After Truman's 1948 order, the Korean War became the first U.S. war in which most combat units were what?",
+   "options": [
+    "Made up of volunteers only",
+    "Led by women officers",
+    "Racially integrated",
+    "Drawn from the National Guard"
+   ],
+   "answer": 2,
+   "explain": "By the end of the Korean War, nearly all Army units had been integrated, years before most of American society."
+  },
+  {
+   "id": "ec2-0041",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "The 1950 Battle of Chosin Reservoir in Korea is remembered for what harsh condition?",
+   "options": [
+    "Desert heat",
+    "Thick jungle",
+    "Bitter subzero cold",
+    "Spring floods"
+   ],
+   "answer": 2,
+   "explain": "U.S. Marines and soldiers fought their way out of a Chinese encirclement in temperatures far below zero."
+  },
+  {
+   "id": "ec2-0042",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "korean-war-memorial"
+   ],
+   "difficulty": 1,
+   "q": "After Truman removed him, General MacArthur told Congress that \"old soldiers never die\" but do what?",
+   "options": [
+    "They rise again",
+    "They just fade away",
+    "They live in memory",
+    "They return home"
+   ],
+   "answer": 1,
+   "explain": "MacArthur ended his April 1951 farewell address to a joint meeting of Congress with the line from an old Army ballad."
+  },
+  {
+   "id": "ec2-0043",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "The United States fought in Korea mainly to do what?",
+   "options": [
+    "Keep South Korea from falling to communism",
+    "Win back land lost to Japan",
+    "Protect American oil fields",
+    "Free Korea from British rule"
+   ],
+   "answer": 0,
+   "explain": "Under the policy of containment, the U.S. and its allies defended South Korea against the communist North."
+  },
+  {
+   "id": "ec2-0044",
+   "period": 7,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "After World War II, Korea was split into zones occupied by the United States and which other country?",
+   "options": [
+    "China",
+    "Great Britain",
+    "Japan",
+    "The Soviet Union"
+   ],
+   "answer": 3,
+   "explain": "Japan had ruled Korea until 1945. The Soviets occupied the North and the Americans the South, leading to two separate governments."
+  },
+  {
+   "id": "ec2-0045",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "During which decade did the Vietnam War become a major U.S. war?",
+   "options": [
+    "The 1940s",
+    "The 1950s",
+    "The 1980s",
+    "The 1960s"
+   ],
+   "answer": 3,
+   "explain": "U.S. combat troops arrived in large numbers in 1965, and more than 500,000 were in Vietnam by 1968."
+  },
+  {
+   "id": "ec2-0047",
+   "period": 8,
+   "themes": [
+    "environment-geography",
+    "america-world"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "What was Agent Orange, used by U.S. forces in Vietnam?",
+   "options": [
+    "A secret code for air strikes",
+    "A chemical sprayed to kill jungle plants",
+    "A type of jet fighter",
+    "A spy working for the CIA"
+   ],
+   "answer": 1,
+   "explain": "The herbicide stripped leaves from forests to expose enemy positions. It was later linked to serious health problems."
+  },
+  {
+   "id": "ec2-0048",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Starting in 1969, the order in which young men were drafted for Vietnam was decided by what?",
+   "options": [
+    "A lottery based on birthdays",
+    "Alphabetical order by last name",
+    "Scores on a written exam",
+    "Height and weight"
+   ],
+   "answer": 0,
+   "explain": "In the first draft lottery, held December 1, 1969, capsules with dates of the year were drawn to set the order of call-up."
+  },
+  {
+   "id": "ec2-0049",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which European country ruled Vietnam as a colony before the 1950s?",
+   "options": [
+    "France",
+    "Great Britain",
+    "Spain",
+    "The Netherlands"
+   ],
+   "answer": 0,
+   "explain": "Vietnam was part of French Indochina. The French were defeated at Dien Bien Phu in 1954."
+  },
+  {
+   "id": "ec2-0052",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "pentagon",
+    "supreme-court",
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The Pentagon Papers, published in 1971, revealed a secret government history of which war?",
+   "options": [
+    "The Korean War",
+    "The Vietnam War",
+    "World War II",
+    "The Gulf War"
+   ],
+   "answer": 1,
+   "explain": "Daniel Ellsberg leaked the study to newspapers, and the Supreme Court ruled that they could publish it."
+  },
+  {
+   "id": "ec2-0054",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 2,
+   "q": "Near the Vietnam Veterans Memorial wall stands a bronze statue of how many young servicemen?",
+   "options": [
+    "Three",
+    "Two",
+    "Five",
+    "Seven"
+   ],
+   "answer": 0,
+   "explain": "The statue by Frederick Hart, added in 1984, shows three servicemen who seem to gaze toward the names on the wall."
+  },
+  {
+   "id": "ec2-0056",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 2,
+   "q": "What do many visitors do at the Vietnam Veterans Memorial to take a name home with them?",
+   "options": [
+    "Buy a small copy of the granite",
+    "Take a leaf from a nearby tree",
+    "Make a pencil rubbing of it on paper",
+    "Sign a book kept by park rangers"
+   ],
+   "answer": 2,
+   "explain": "Volunteers and rangers provide paper and pencils so visitors can rub the engraved names of loved ones."
+  },
+  {
+   "id": "ec2-0058",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "In March 1968, with the Vietnam War dividing the country, which president announced he would not run again?",
+   "options": [
+    "Dwight D. Eisenhower",
+    "Lyndon B. Johnson",
+    "Richard Nixon",
+    "John F. Kennedy"
+   ],
+   "answer": 1,
+   "explain": "Lyndon Johnson stunned the nation in a televised address on March 31, 1968."
+  },
+  {
+   "id": "ec2-0061",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor",
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Passed in 1973 after Vietnam, the War Powers Resolution aimed to limit whose power to send troops into combat?",
+   "options": [
+    "The Supreme Court's",
+    "The states'",
+    "The United Nations'",
+    "The president's"
+   ],
+   "answer": 3,
+   "explain": "The law requires the president to notify Congress within 48 hours and to withdraw forces after 60 days without its approval."
+  },
+  {
+   "id": "ec2-0065",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "What city was the capital of North Vietnam?",
+   "options": [
+    "Hanoi",
+    "Saigon",
+    "Hue",
+    "Da Nang"
+   ],
+   "answer": 0,
+   "explain": "Hanoi was North Vietnam's capital and remains the capital of unified Vietnam today."
+  },
+  {
+   "id": "ec2-0066",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "After the Vietnam War, the southern capital of Saigon was renamed what?",
+   "options": [
+    "Hanoi",
+    "Da Nang",
+    "Hue",
+    "Ho Chi Minh City"
+   ],
+   "answer": 3,
+   "explain": "The victorious communist government renamed Saigon in 1976 in honor of North Vietnam's late leader."
+  },
+  {
+   "id": "ec2-0067",
+   "period": 8,
+   "themes": [
+    "peopling",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Levittown, New York, became a symbol of what postwar trend?",
+   "options": [
+    "Crowded city apartment towers",
+    "Large family farms",
+    "Mass-produced suburban housing",
+    "Factory towns for steelworkers"
+   ],
+   "answer": 2,
+   "explain": "Builders put up thousands of nearly identical, affordable houses, many bought by returning veterans with help from the GI Bill."
+  },
+  {
+   "id": "ec2-0068",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In which city is the headquarters of the United Nations?",
+   "options": [
+    "Geneva",
+    "New York City",
+    "Washington, DC",
+    "London"
+   ],
+   "answer": 1,
+   "explain": "The U.N. headquarters on Manhattan's East River opened in the early 1950s."
+  },
+  {
+   "id": "ec2-0069",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Whom did John F. Kennedy defeat in the 1960 presidential election?",
+   "options": [
+    "Barry Goldwater",
+    "Richard Nixon",
+    "Adlai Stevenson",
+    "Hubert Humphrey"
+   ],
+   "answer": 1,
+   "explain": "Kennedy narrowly beat Vice President Richard Nixon, who later won the presidency in 1968."
+  },
+  {
+   "id": "ec2-0071",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "national-archives",
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "In 1976 the United States celebrated what milestone?",
+   "options": [
+    "Its 100th birthday",
+    "The end of the Cold War",
+    "Its first moon landing",
+    "Its 200th birthday"
+   ],
+   "answer": 3,
+   "explain": "The Bicentennial marked 200 years since the Declaration of Independence, with fireworks, tall ships, and celebrations nationwide."
+  },
+  {
+   "id": "ec2-0074",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "George W. Bush was the son of which earlier president?",
+   "options": [
+    "Gerald Ford",
+    "George H. W. Bush",
+    "Ronald Reagan",
+    "Richard Nixon"
+   ],
+   "answer": 1,
+   "explain": "The Bushes are the second father and son to both serve as president, after John Adams and John Quincy Adams."
+  },
+  {
+   "id": "ec2-0079",
+   "period": 9,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In the 1980 Olympic \"Miracle on Ice,\" the U.S. hockey team upset which country's team?",
+   "options": [
+    "Canada",
+    "The Soviet Union",
+    "Finland",
+    "Sweden"
+   ],
+   "answer": 1,
+   "explain": "A team of American college players beat the heavily favored Soviets at Lake Placid, New York, and went on to win gold."
+  },
+  {
+   "id": "ec2-0080",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which company did Bill Gates co-found in 1975?",
+   "options": [
+    "Microsoft",
+    "Apple",
+    "IBM",
+    "Google"
+   ],
+   "answer": 0,
+   "explain": "Gates and Paul Allen founded Microsoft, whose Windows software came to run most personal computers."
+  },
+  {
+   "id": "ec2-0081",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Steve Jobs co-founded which computer company in 1976?",
+   "options": [
+    "Apple",
+    "Microsoft",
+    "Intel",
+    "Dell"
+   ],
+   "answer": 0,
+   "explain": "Jobs and Steve Wozniak started Apple in a California garage; it later made the Macintosh and the iPhone."
+  },
+  {
+   "id": "ec2-0083",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "treasury",
+    "national-archives"
+   ],
+   "difficulty": 2,
+   "q": "Which phrase did Congress adopt as the official national motto in 1956?",
+   "options": [
+    "E Pluribus Unum",
+    "Liberty and Justice",
+    "In God We Trust",
+    "Land of the Free"
+   ],
+   "answer": 2,
+   "explain": "In God We Trust had appeared on some coins since the 1860s. A 1955 law put it on all paper money, and in 1956 Congress made it the national motto."
+  },
+  {
+   "id": "ec2-0084",
+   "period": 7,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "wwii-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Navajo Code Talkers helped the U.S. in World War II by doing what?",
+   "options": [
+    "Breaking the codes of German submarines",
+    "Sending messages in a code based on their language",
+    "Flying bombers over Japan",
+    "Building airfields in the Pacific"
+   ],
+   "answer": 1,
+   "explain": "Marine Corps Navajo Code Talkers sent battlefield messages the Japanese never broke, including at Iwo Jima."
+  },
+  {
+   "id": "ec2-0085",
+   "period": 9,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "white-house"
+   ],
+   "difficulty": 2,
+   "q": "In 2021, Deb Haaland became the first Native American to lead which cabinet department?",
+   "options": [
+    "The Defense Department",
+    "The Interior Department",
+    "The State Department",
+    "The Treasury Department"
+   ],
+   "answer": 1,
+   "explain": "The Interior Department oversees public lands and the Bureau of Indian Affairs. Haaland is a member of the Pueblo of Laguna."
+  },
+  {
+   "id": "ec2-0087",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "Today Ford's Theatre in Washington is both a museum and what?",
+   "options": [
+    "A courthouse for federal trials",
+    "A hotel for visiting officials",
+    "A church with Sunday services",
+    "A working theater that stages plays"
+   ],
+   "answer": 3,
+   "explain": "After restoration, Ford's Theatre reopened in 1968 and still presents plays as well as a museum about Lincoln."
+  },
+  {
+   "id": "ec2-0093",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Which Washington church has hosted the state funerals of several presidents, including Reagan and Ford?",
+   "options": [
+    "St. Patrick's Cathedral",
+    "Old North Church",
+    "Trinity Church",
+    "Washington National Cathedral"
+   ],
+   "answer": 3,
+   "explain": "The cathedral held state funerals for Eisenhower, Reagan, Ford, George H. W. Bush, and Jimmy Carter."
+  },
+  {
+   "id": "ec2-0095",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "What do the 13 stripes on the U.S. flag stand for?",
+   "options": [
+    "The first 13 presidents",
+    "The original 13 colonies",
+    "The 13 signers of the Constitution",
+    "The 13 battles of the Revolution"
+   ],
+   "answer": 1,
+   "explain": "The stripes honor the 13 colonies that declared independence; the 50 stars stand for today's states."
+  },
+  {
+   "id": "ec2-0096",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "If both the president and vice president can no longer serve, who becomes president?",
+   "options": [
+    "The Speaker of the House",
+    "The chief justice",
+    "The secretary of state",
+    "The Senate majority leader"
+   ],
+   "answer": 0,
+   "explain": "Under the Presidential Succession Act of 1947, the Speaker is next, followed by the Senate president pro tempore."
+  },
+  {
+   "id": "ec2-0097",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "senate-floor",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "What are the two parts of Congress?",
+   "options": [
+    "The Senate and the House of Representatives",
+    "The Cabinet and the Senate",
+    "The House and the Supreme Court",
+    "The Senate and the Electoral College"
+   ],
+   "answer": 0,
+   "explain": "A two-chamber Congress was the Great Compromise of 1787: equal votes per state in the Senate, population-based seats in the House."
+  },
+  {
+   "id": "ec2-0098",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "How many voting members does Congress have in all?",
+   "options": [
+    "435",
+    "100",
+    "538",
+    "535"
+   ],
+   "answer": 3,
+   "explain": "100 senators plus 435 representatives make 535 voting members. Non-voting delegates represent DC and the territories."
+  },
+  {
+   "id": "ec2-0100",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "What is a change or addition to the Constitution called?",
+   "options": [
+    "An executive order",
+    "An amendment",
+    "A veto",
+    "A ruling"
+   ],
+   "answer": 1,
+   "explain": "Twenty-seven amendments have been added since 1789, the first ten in 1791."
+  },
+  {
+   "id": "ec2-0101",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "senate-floor"
+   ],
+   "difficulty": 2,
+   "q": "What share of the states must ratify a proposed amendment to the Constitution?",
+   "options": [
+    "One-half",
+    "Three-fourths",
+    "Two-thirds",
+    "Four-fifths"
+   ],
+   "answer": 1,
+   "explain": "After Congress proposes an amendment by a two-thirds vote, 38 of the 50 states must ratify it."
+  },
+  {
+   "id": "ec2-0102",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "When a witness \"pleads the Fifth,\" what right are they using?",
+   "options": [
+    "The right not to testify against themselves",
+    "The right to a lawyer",
+    "The right to free speech",
+    "The right to a jury of peers"
+   ],
+   "answer": 0,
+   "explain": "The Fifth Amendment says no person can be forced to be a witness against himself in a criminal case."
+  },
+  {
+   "id": "ec2-0103",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "white-house",
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "What call sign is used for any Air Force plane carrying the president?",
+   "options": [
+    "Marine One",
+    "Eagle One",
+    "Liberty One",
+    "Air Force One"
+   ],
+   "answer": 3,
+   "explain": "The call sign has been used since the 1950s. Marine One is the call sign for the president's helicopter."
+  },
+  {
+   "id": "ec2-0104",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Which federal agency protects the president and the president's family?",
+   "options": [
+    "The FBI",
+    "The CIA",
+    "The Secret Service",
+    "The National Guard"
+   ],
+   "answer": 2,
+   "explain": "The Secret Service took on full-time presidential protection after President McKinley was assassinated in 1901."
+  },
+  {
+   "id": "ec2-0106",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Where does the president usually deliver the annual State of the Union address?",
+   "options": [
+    "The Oval Office",
+    "The House chamber of the Capitol",
+    "The steps of the Lincoln Memorial",
+    "The Supreme Court building"
+   ],
+   "answer": 1,
+   "explain": "The president speaks to a joint session of Congress in the House chamber, which has the most seats."
+  },
+  {
+   "id": "ec2-0107",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "In the Senate, what is a filibuster?",
+   "options": [
+    "Long debate used to delay or block a vote",
+    "A vote to remove a senator",
+    "A rule letting the president speak",
+    "A meeting held in secret"
+   ],
+   "answer": 0,
+   "explain": "Ending a filibuster on most bills takes 60 votes, a process called cloture."
+  },
+  {
+   "id": "ec2-0109",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "How many voting members does Washington, DC, have in Congress?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "None"
+   ],
+   "answer": 3,
+   "explain": "DC elects a non-voting delegate to the House and has no senators, because it is not a state."
+  },
+  {
+   "id": "ec2-0110",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "national-archives"
+   ],
+   "difficulty": 2,
+   "q": "Since the 23rd Amendment of 1961, how many electoral votes does Washington, DC, have?",
+   "options": [
+    "One",
+    "Zero",
+    "Three",
+    "Five"
+   ],
+   "answer": 2,
+   "explain": "DC gets as many electors as the least populous state, which is three."
+  },
+  {
+   "id": "ec2-0112",
+   "period": 8,
+   "themes": [
+    "identity",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The full name of the 1963 March on Washington called for jobs and what?",
+   "options": [
+    "Freedom",
+    "Peace",
+    "Housing",
+    "Education"
+   ],
+   "answer": 0,
+   "explain": "It was officially the March on Washington for Jobs and Freedom, organized by A. Philip Randolph and Bayard Rustin."
+  },
+  {
+   "id": "ec2-0113",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "arlington-cemetery"
+   ],
+   "difficulty": 2,
+   "q": "Where is Martin Luther King Jr. buried?",
+   "options": [
+    "Atlanta",
+    "Memphis",
+    "Montgomery",
+    "Arlington National Cemetery"
+   ],
+   "answer": 0,
+   "explain": "King and Coretta Scott King are entombed at the King Center in Atlanta, near Ebenezer Baptist Church."
+  },
+  {
+   "id": "ec2-0115",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 2,
+   "q": "What was the Supreme Court's vote in Brown v. Board of Education?",
+   "options": [
+    "5 to 4",
+    "6 to 3",
+    "9 to 0",
+    "7 to 2"
+   ],
+   "answer": 2,
+   "explain": "Chief Justice Earl Warren worked to win a unanimous decision so the ruling would carry maximum authority."
+  },
+  {
+   "id": "ec2-0116",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "national-cathedral"
+   ],
+   "difficulty": 2,
+   "q": "Martin Luther King Jr. shared the pulpit with his father at which Atlanta church?",
+   "options": [
+    "Dexter Avenue Baptist Church",
+    "Ebenezer Baptist Church",
+    "16th Street Baptist Church",
+    "Abyssinian Baptist Church"
+   ],
+   "answer": 1,
+   "explain": "King was co-pastor of Ebenezer Baptist with his father from 1960 until his death. Dexter Avenue was his earlier church in Montgomery."
+  },
+  {
+   "id": "ec2-0117",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "korean-war-memorial"
+   ],
+   "difficulty": 1,
+   "q": "In October 1950, U.N. forces briefly captured which North Korean capital?",
+   "options": [
+    "Seoul",
+    "Pyongyang",
+    "Hanoi",
+    "Busan"
+   ],
+   "answer": 1,
+   "explain": "U.N. troops took Pyongyang on October 19, 1950, but withdrew in December after China entered the war."
+  },
+  {
+   "id": "ec2-0120",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 2,
+   "q": "Early in the war, U.N. forces held on to a small corner of southeastern Korea around which port city?",
+   "options": [
+    "Seoul",
+    "Pyongyang",
+    "Busan",
+    "Incheon"
+   ],
+   "answer": 2,
+   "explain": "Troops defended the \"Pusan Perimeter\" (Busan today) in August and September 1950 until the landing at Inchon turned the tide."
+  },
+  {
+   "id": "ec2-0121",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 2,
+   "q": "In September 1950, MacArthur turned the tide with a surprise landing from the sea at which port near Seoul?",
+   "options": [
+    "Busan",
+    "Hungnam",
+    "Inchon",
+    "Haiphong"
+   ],
+   "answer": 2,
+   "explain": "The landing at Inchon, behind North Korean lines, let U.N. forces retake Seoul within two weeks."
+  },
+  {
+   "id": "ec2-0122",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "white-house"
+   ],
+   "difficulty": 2,
+   "q": "At first, Truman's administration described U.S. fighting in Korea as what, rather than a war?",
+   "options": [
+    "A peace mission",
+    "A police action",
+    "A training exercise",
+    "A rescue operation"
+   ],
+   "answer": 1,
+   "explain": "Because Congress never declared war, Korea was officially a United Nations \"police action.\""
+  },
+  {
+   "id": "ec2-0123",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor",
+    "korean-war-memorial"
+   ],
+   "difficulty": 1,
+   "q": "How did U.S. entry into the Korean War differ from entry into World War II?",
+   "options": [
+    "Congress never declared war",
+    "The draft was not used",
+    "No allies took part",
+    "The Navy stayed out of it"
+   ],
+   "answer": 0,
+   "explain": "Truman relied on a United Nations resolution and his powers as commander in chief. Congress has not declared war since 1942."
+  },
+  {
+   "id": "ec2-0124",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "pentagon",
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Operation Rolling Thunder, from 1965 to 1968, was a long campaign of what against North Vietnam?",
+   "options": [
+    "A naval blockade",
+    "Secret peace talks",
+    "Ground invasion",
+    "Bombing from the air"
+   ],
+   "answer": 3,
+   "explain": "U.S. aircraft bombed North Vietnam for more than three years, hoping to stop supplies moving south."
+  },
+  {
+   "id": "ec2-0125",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "In which city were the 1973 peace accords ending U.S. involvement in Vietnam signed?",
+   "options": [
+    "Geneva",
+    "London",
+    "Tokyo",
+    "Paris"
+   ],
+   "answer": 3,
+   "explain": "The Paris Peace Accords were signed in January 1973. Geneva was where the 1954 agreement divided Vietnam."
+  },
+  {
+   "id": "ec2-0127",
+   "period": 9,
+   "themes": [
+    "peopling",
+    "america-world"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "After 1975, Vietnamese refugees who fled across the sea in small, crowded vessels were known as what?",
+   "options": [
+    "Sea pilgrims",
+    "Boat people",
+    "Harbor folk",
+    "Wave riders"
+   ],
+   "answer": 1,
+   "explain": "Hundreds of thousands fled by sea, and many later settled in the United States, which today has a large Vietnamese American community."
+  },
+  {
+   "id": "ec2-0133",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 2,
+   "q": "The 19-foot statue inside the Jefferson Memorial is made of what material?",
+   "options": [
+    "Marble",
+    "Bronze",
+    "Granite",
+    "Limestone"
+   ],
+   "answer": 1,
+   "explain": "The bronze statue was installed in 1947. A plaster version stood in its place for the 1943 dedication because of wartime metal shortages."
+  },
+  {
+   "id": "ec2-0134",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "How do visitors reach the observation level at the top of the Washington Monument today?",
+   "options": [
+    "By elevator",
+    "By climbing the stairs",
+    "By an outdoor ladder",
+    "By a cable car"
+   ],
+   "answer": 0,
+   "explain": "An elevator carries visitors up about 500 feet in roughly a minute. The interior stairs are closed to the public."
+  },
+  {
+   "id": "ec2-0139",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "After Congress passes a bill, who signs it into law?",
+   "options": [
+    "The president",
+    "The chief justice",
+    "The Speaker of the House",
+    "The secretary of state"
+   ],
+   "answer": 0,
+   "explain": "A bill usually becomes law when the president signs it. It can also become law over a veto, or if the president does not act within 10 days while Congress is in session."
+  },
+  {
+   "id": "ec2-0140",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "How many of the nine Supreme Court justices must agree to form a majority?",
+   "options": [
+    "Six",
+    "Seven",
+    "Eight",
+    "Five"
+   ],
+   "answer": 3,
+   "explain": "With nine justices, five votes form a majority, which is why many big cases are decided 5 to 4."
+  },
+  {
+   "id": "ec2-0141",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "A state's number of electoral votes equals what?",
+   "options": [
+    "Its population in millions",
+    "Its number of counties",
+    "Its House members only",
+    "Its senators plus its representatives"
+   ],
+   "answer": 3,
+   "explain": "California has the most, 54. The smallest states have three each."
+  },
+  {
+   "id": "ec2-0143",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor"
+   ],
+   "difficulty": 2,
+   "q": "What is the minimum age to serve as a U.S. senator?",
+   "options": [
+    "25",
+    "30",
+    "35",
+    "21"
+   ],
+   "answer": 1,
+   "explain": "Senators must be at least 30, U.S. citizens for nine years, and residents of the state they represent."
+  },
+  {
+   "id": "ec2-0145",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "vietnam-memorial"
+   ],
+   "difficulty": 2,
+   "q": "Which war memorial sits on the opposite side of the Reflecting Pool from the Korean War Veterans Memorial?",
+   "options": [
+    "The Vietnam Veterans Memorial",
+    "The Marine Corps War Memorial",
+    "The Navy Memorial",
+    "The Air Force Memorial"
+   ],
+   "answer": 0,
+   "explain": "The Korean memorial lies south of the Reflecting Pool and the Vietnam wall lies north of it, both near the Lincoln Memorial."
+  },
+  {
+   "id": "ec2-0146",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial"
+   ],
+   "difficulty": 2,
+   "q": "About how many nations sent combat troops to fight under the U.N. command in Korea?",
+   "options": [
+    "2",
+    "50",
+    "100",
+    "16"
+   ],
+   "answer": 3,
+   "explain": "Sixteen nations, including Britain, Canada, Turkey, Australia, and the United States, sent combat forces; others sent medical units."
+  },
+  {
+   "id": "ec2-0147",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "The Korean War saw the first large battles between what kind of aircraft?",
+   "options": [
+    "Biplanes",
+    "Zeppelins",
+    "Jet fighters",
+    "Seaplanes"
+   ],
+   "answer": 2,
+   "explain": "American F-86 Sabres fought Soviet-built MiG-15s over northwestern Korea, an area pilots called \"MiG Alley.\""
+  },
+  {
+   "id": "ec2-0148",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial"
+   ],
+   "difficulty": 2,
+   "q": "The soldier statues at the Korean War Veterans Memorial represent which branches of the armed forces?",
+   "options": [
+    "Army only",
+    "Army, Marines, Navy, and Air Force",
+    "Marines and Coast Guard",
+    "Navy and Air Force only"
+   ],
+   "answer": 1,
+   "explain": "Most of the 19 figures are Army soldiers, along with Marines, a Navy corpsman, and an Air Force observer."
+  },
+  {
+   "id": "ec2-0149",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "What short nickname do many people use for the Vietnam Veterans Memorial?",
+   "options": [
+    "The Arch",
+    "The Wall",
+    "The Tower",
+    "The Stone"
+   ],
+   "answer": 1,
+   "explain": "Veterans and visitors commonly call it simply \"The Wall.\" Traveling replicas tour the country under names like \"The Wall That Heals.\""
+  },
+  {
+   "id": "ec2-0151",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 2,
+   "q": "The 1964 Gulf of Tonkin incident involved reported attacks on what?",
+   "options": [
+    "A U.S. Army base",
+    "The American embassy",
+    "A civilian airliner",
+    "U.S. Navy destroyers"
+   ],
+   "answer": 3,
+   "explain": "Reports of North Vietnamese attacks on U.S. destroyers led Congress to pass the Gulf of Tonkin Resolution, giving Johnson broad war powers."
+  },
+  {
+   "id": "ec2-0152",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Martin Luther King Jr. graduated in 1948 from which historically Black college in Atlanta?",
+   "options": [
+    "Howard University",
+    "Tuskegee Institute",
+    "Morehouse College",
+    "Fisk University"
+   ],
+   "answer": 2,
+   "explain": "King entered Morehouse at 15 and graduated with a degree in sociology before studying at seminary and Boston University."
+  },
+  {
+   "id": "ec2-0154",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "lincoln-memorial"
+   ],
+   "difficulty": 2,
+   "q": "The \"Let freedom ring\" passage of King's \"I Have a Dream\" speech quotes which patriotic song?",
+   "options": [
+    "The Star-Spangled Banner",
+    "My Country, 'Tis of Thee",
+    "America the Beautiful",
+    "God Bless America"
+   ],
+   "answer": 1,
+   "explain": "King quoted the song's first verse, then called for freedom to ring from mountains across the nation."
+  },
+  {
+   "id": "ec2-0155",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What nickname is given to the Smithsonian's original red sandstone building on the Mall?",
+   "options": [
+    "The Castle",
+    "The Palace",
+    "The Fortress",
+    "The Cathedral"
+   ],
+   "answer": 0,
+   "explain": "Finished in 1855, the towered Smithsonian Institution Building is known as the Castle."
+  }
+ ]
+}

@@ -1,0 +1,2273 @@
+{
+ "bank": "easy-m",
+ "questions": [
+  {
+   "id": "em-0001",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Days after taking office in 1933, Franklin Roosevelt closed every bank for several days in what was called a what?",
+   "options": [
+    "A bank holiday",
+    "A bank strike",
+    "A gold rush",
+    "A market freeze"
+   ],
+   "answer": 0,
+   "explain": "The 1933 bank holiday let officials check banks' books. Most reopened within days, and deposits flowed back in."
+  },
+  {
+   "id": "em-0002",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which real-estate board game, first sold by Parker Brothers in 1935, became a hit during the Depression?",
+   "options": [
+    "Scrabble",
+    "Clue",
+    "Monopoly",
+    "Candy Land"
+   ],
+   "answer": 2,
+   "explain": "Monopoly let players pretend to get rich at a time when few could. It is still among the best-selling board games."
+  },
+  {
+   "id": "em-0003",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In World War II scrap drives, what did Americans collect for the war effort?",
+   "options": [
+    "Paper money",
+    "Metal and rubber",
+    "Seeds and soil",
+    "Glass bottles only"
+   ],
+   "answer": 1,
+   "explain": "Children and adults gathered old pots, tires and tin cans that factories turned into weapons and equipment."
+  },
+  {
+   "id": "em-0004",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which organization put on shows to entertain American troops, with stars like Bob Hope?",
+   "options": [
+    "The NAACP",
+    "The YMCA only",
+    "The Red Cross Band",
+    "The USO"
+   ],
+   "answer": 3,
+   "explain": "The United Service Organizations, founded in 1941, brought performers to bases and battlefields around the world."
+  },
+  {
+   "id": "em-0005",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which cartoon-style message, often drawn with a man peeking over a wall, was scribbled by U.S. troops wherever they went in World War II?",
+   "options": [
+    "Uncle Sam wants you",
+    "Remember the Alamo",
+    "Loose lips sink ships",
+    "Kilroy was here"
+   ],
+   "answer": 3,
+   "explain": "The doodle of a long-nosed face peeking over a wall turned up on walls, ships and equipment all over the world."
+  },
+  {
+   "id": "em-0006",
+   "period": 7,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Americans who grew up in the Depression and fought or worked in World War II are often called what?",
+   "options": [
+    "The Lost Generation",
+    "The Greatest Generation",
+    "The Baby Boomers",
+    "The Beat Generation"
+   ],
+   "answer": 1,
+   "explain": "Journalist Tom Brokaw popularized the name with his 1998 book The Greatest Generation."
+  },
+  {
+   "id": "em-0007",
+   "period": 7,
+   "themes": [
+    "identity",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "air-and-space",
+    "wwii-memorial"
+   ],
+   "difficulty": 2,
+   "q": "During World War II, the Women Airforce Service Pilots, or WASP, did what job?",
+   "options": [
+    "Flew military planes in the U.S.",
+    "Built ships in California",
+    "Nursed soldiers in France",
+    "Broke enemy codes in Britain"
+   ],
+   "answer": 0,
+   "explain": "More than 1,000 WASP ferried and tested aircraft at home, freeing male pilots for combat. They won veteran status in 1977."
+  },
+  {
+   "id": "em-0008",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "What does V-J Day mark?",
+   "options": [
+    "Victory in June",
+    "Victory over Germany",
+    "Victory over Japan",
+    "Victory in Jerusalem"
+   ],
+   "answer": 2,
+   "explain": "Japan announced its surrender on August 14 and 15, 1945, and signed it on September 2, ending World War II."
+  },
+  {
+   "id": "em-0009",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "pentagon",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "During the Cold War, some families built underground rooms stocked with food to survive a nuclear attack. What were they called?",
+   "options": [
+    "Storm cellars",
+    "Bomb bunkers only",
+    "Fallout shelters",
+    "Root cellars"
+   ],
+   "answer": 2,
+   "explain": "Fallout shelters were meant to protect people from radioactive dust after a nuclear blast. Many public buildings had them too."
+  },
+  {
+   "id": "em-0010",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "air-and-space",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "In 1960, the Soviet Union shot down an American U-2. What kind of plane was it?",
+   "options": [
+    "A spy plane",
+    "A passenger jet",
+    "A cargo plane",
+    "A fighter jet"
+   ],
+   "answer": 0,
+   "explain": "Pilot Francis Gary Powers was captured and later traded for a Soviet spy in 1962."
+  },
+  {
+   "id": "em-0011",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Black and white activists who rode buses through the South in 1961 to challenge segregated bus stations were called what?",
+   "options": [
+    "Night Riders",
+    "Rough Riders",
+    "Peace Marchers",
+    "Freedom Riders"
+   ],
+   "answer": 3,
+   "explain": "Mobs attacked the Freedom Riders in Alabama, but their rides led to a federal order banning segregation in bus terminals."
+  },
+  {
+   "id": "em-0012",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which toy doll, made by Mattel, first went on sale in 1959?",
+   "options": [
+    "Raggedy Ann",
+    "Barbie",
+    "Cabbage Patch Kids",
+    "American Girl"
+   ],
+   "answer": 1,
+   "explain": "Ruth Handler, a co-founder of Mattel, created Barbie and named her after her daughter, Barbara."
+  },
+  {
+   "id": "em-0013",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which simple tennis-like game, released by Atari in 1972, helped launch the video game industry?",
+   "options": [
+    "Pong",
+    "Pac-Man",
+    "Tetris",
+    "Space Invaders"
+   ],
+   "answer": 0,
+   "explain": "Pong was first a coin-operated arcade game. A home version followed in 1975."
+  },
+  {
+   "id": "em-0014",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which cable channel, launched in 1981, was devoted to playing music videos?",
+   "options": [
+    "CNN",
+    "ESPN",
+    "MTV",
+    "HBO"
+   ],
+   "answer": 2,
+   "explain": "MTV's first video was 'Video Killed the Radio Star' by the Buggles."
+  },
+  {
+   "id": "em-0015",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which video-sharing website, launched in 2005, lets anyone upload videos?",
+   "options": [
+    "Netflix",
+    "YouTube",
+    "Hulu",
+    "Vimeo"
+   ],
+   "answer": 1,
+   "explain": "The first YouTube video, 'Me at the zoo,' was posted in April 2005. Google bought the site the next year."
+  },
+  {
+   "id": "em-0016",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Before it became a streaming service, Netflix was known for sending what to customers by mail?",
+   "options": [
+    "Video games",
+    "Magazines",
+    "Music CDs",
+    "DVDs"
+   ],
+   "answer": 3,
+   "explain": "Netflix mailed DVDs in red envelopes from 1998 and began streaming in 2007. It mailed its last DVD in 2023."
+  },
+  {
+   "id": "em-0017",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What was the 'Y2K' problem that worried people before January 1, 2000?",
+   "options": [
+    "A comet might hit Earth",
+    "Banks might run out of cash",
+    "Phones might stop working",
+    "Computers might misread the year 2000"
+   ],
+   "answer": 3,
+   "explain": "Many older programs stored years as two digits, so '00' might be read as 1900. Fixes made beforehand prevented most problems."
+  },
+  {
+   "id": "em-0018",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which famous movie prop from 1939, worn by Dorothy, is displayed at the National Museum of American History?",
+   "options": [
+    "A glass slipper",
+    "Ruby slippers",
+    "A golden crown",
+    "Silver boots"
+   ],
+   "answer": 1,
+   "explain": "Judy Garland wore the ruby slippers in The Wizard of Oz. A pair stolen from another museum was recovered in 2018."
+  },
+  {
+   "id": "em-0019",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1973, an oil embargo by Arab nations led to what familiar sight at American gas stations?",
+   "options": [
+    "Long lines of cars",
+    "Free gasoline",
+    "Electric car chargers",
+    "Self-driving trucks"
+   ],
+   "answer": 0,
+   "explain": "Gas prices jumped and some states limited sales to odd or even days by license plate."
+  },
+  {
+   "id": "em-0020",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Why was the inside of the White House gutted and rebuilt from 1949 to 1952?",
+   "options": [
+    "A fire had destroyed it",
+    "It was being moved",
+    "It was structurally unsafe",
+    "It was hit in a war"
+   ],
+   "answer": 2,
+   "explain": "Engineers found the old wooden frame was failing. The Trumans lived across the street in Blair House during the work."
+  },
+  {
+   "id": "em-0021",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which 1950s TV comedy starred Lucille Ball and Desi Arnaz?",
+   "options": [
+    "The Honeymooners",
+    "Leave It to Beaver",
+    "I Love Lucy",
+    "Father Knows Best"
+   ],
+   "answer": 2,
+   "explain": "I Love Lucy was the most-watched show in America for four of its six seasons, from 1951 to 1957."
+  },
+  {
+   "id": "em-0022",
+   "period": 8,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "pentagon",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In 1948 and 1949, U.S. and British planes flew food and coal into which blockaded city?",
+   "options": [
+    "West Berlin",
+    "Moscow",
+    "Vienna",
+    "Warsaw"
+   ],
+   "answer": 0,
+   "explain": "The Berlin Airlift delivered more than 2.3 million tons of supplies. The Soviets lifted the blockade in May 1949."
+  },
+  {
+   "id": "em-0023",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which vaccines, first authorized in December 2020, were the first used widely in the U.S. against COVID-19?",
+   "options": [
+    "Salk and Sabin",
+    "Merck and Bayer",
+    "Johnson and Johnson only",
+    "Pfizer and Moderna"
+   ],
+   "answer": 3,
+   "explain": "The Pfizer-BioNTech vaccine was authorized on December 11, 2020, and Moderna's a week later."
+  },
+  {
+   "id": "em-0024",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1953, Swanson began selling frozen meals on aluminum trays meant to be eaten in front of the TV. What were they called?",
+   "options": [
+    "Lunch kits",
+    "TV dinners",
+    "Box suppers",
+    "Snack packs"
+   ],
+   "answer": 1,
+   "explain": "Swanson's first TV dinner was a Thanksgiving-style turkey meal, and it sold millions in its first year."
+  },
+  {
+   "id": "em-0025",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which plastic toy, spun around the waist, became a national craze in 1958?",
+   "options": [
+    "The Hula Hoop",
+    "The Frisbee",
+    "The Slinky",
+    "The yo-yo"
+   ],
+   "answer": 0,
+   "explain": "Wham-O sold about 25 million Hula Hoops in a few months in 1958."
+  },
+  {
+   "id": "em-0026",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "The first product ever scanned with a barcode at a store checkout, in 1974, was a pack of what?",
+   "options": [
+    "Cigarettes",
+    "Breakfast cereal",
+    "Chewing gum",
+    "Batteries"
+   ],
+   "answer": 2,
+   "explain": "A 10-pack of Wrigley's Juicy Fruit gum was scanned at a supermarket in Troy, Ohio, in June 1974."
+  },
+  {
+   "id": "em-0027",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "An engineer from which company made the first call on a handheld cell phone, in 1973?",
+   "options": [
+    "Apple",
+    "Motorola",
+    "IBM",
+    "Sony"
+   ],
+   "answer": 1,
+   "explain": "Martin Cooper of Motorola called a rival at Bell Labs from a New York street. The phone weighed about 2.5 pounds."
+  },
+  {
+   "id": "em-0028",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which video rental chain had thousands of stores across the country before streaming took over?",
+   "options": [
+    "RadioShack",
+    "Tower Records",
+    "Kmart",
+    "Blockbuster"
+   ],
+   "answer": 3,
+   "explain": "At its peak around 2004 Blockbuster had about 9,000 stores. Nearly all of its stores had closed by 2014."
+  },
+  {
+   "id": "em-0029",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which free online encyclopedia, written and edited by volunteers, launched in 2001?",
+   "options": [
+    "Britannica Online",
+    "Google Books",
+    "Encarta",
+    "Wikipedia"
+   ],
+   "answer": 3,
+   "explain": "Wikipedia grew to millions of articles in hundreds of languages and became one of the most-visited websites."
+  },
+  {
+   "id": "em-0030",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which social media service, launched in 2006, first limited posts to 140 characters?",
+   "options": [
+    "Facebook",
+    "Twitter",
+    "Instagram",
+    "Snapchat"
+   ],
+   "answer": 1,
+   "explain": "Twitter doubled the limit to 280 characters in 2017 and was renamed X in 2023."
+  },
+  {
+   "id": "em-0031",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which international science project, finished in 2003, mapped the human genome?",
+   "options": [
+    "The Human Genome Project",
+    "The Manhattan Project",
+    "Project Apollo",
+    "The Hubble Project"
+   ],
+   "answer": 0,
+   "explain": "The project took 13 years and was led by the National Institutes of Health and the Energy Department with partners abroad."
+  },
+  {
+   "id": "em-0032",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In 1964, a famous report by the U.S. Surgeon General linked what habit to lung cancer?",
+   "options": [
+    "Drinking soda",
+    "Eating red meat",
+    "Smoking",
+    "Sunbathing"
+   ],
+   "answer": 2,
+   "explain": "The report led to warning labels on cigarette packs starting in 1966."
+  },
+  {
+   "id": "em-0033",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 2,
+   "q": "At the National Air and Space Museum, visitors can touch a small piece of what?",
+   "options": [
+    "A meteorite from Mars",
+    "A satellite",
+    "A Moon rock",
+    "A comet"
+   ],
+   "answer": 2,
+   "explain": "The touchable sample was brought back by Apollo 17 astronauts in 1972."
+  },
+  {
+   "id": "em-0034",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 2,
+   "q": "What was the name of the Apollo 11 command module that carried the crew to the Moon and back?",
+   "options": [
+    "Columbia",
+    "Eagle",
+    "Enterprise",
+    "Discovery"
+   ],
+   "answer": 0,
+   "explain": "Michael Collins piloted Columbia in lunar orbit while Armstrong and Aldrin landed in the Eagle. Columbia is in the Air and Space Museum."
+  },
+  {
+   "id": "em-0035",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Which Cold War spy plane, nicknamed the Blackbird, is still the fastest crewed jet-powered aircraft ever flown?",
+   "options": [
+    "The B-52",
+    "The F-16",
+    "The P-51",
+    "The SR-71"
+   ],
+   "answer": 3,
+   "explain": "The SR-71 could fly more than three times the speed of sound. One is displayed at the Udvar-Hazy Center."
+  },
+  {
+   "id": "em-0036",
+   "period": 8,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1969 uprising at which New York bar is often seen as the start of the modern gay rights movement?",
+   "options": [
+    "The Cotton Club",
+    "The Stonewall Inn",
+    "The Apollo Theater",
+    "Studio 54"
+   ],
+   "answer": 1,
+   "explain": "The Stonewall Inn became the first national monument to LGBTQ history in 2016."
+  },
+  {
+   "id": "em-0037",
+   "period": 9,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which 1990 law banned discrimination against people with disabilities in jobs and public places?",
+   "options": [
+    "The Americans with Disabilities Act",
+    "The Civil Rights Act",
+    "The Equal Pay Act",
+    "The Fair Housing Act"
+   ],
+   "answer": 0,
+   "explain": "The ADA led to ramps, accessible restrooms and other changes in buildings and transit across the country."
+  },
+  {
+   "id": "em-0038",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1941, which Yankees center fielder got a hit in a record 56 straight games?",
+   "options": [
+    "Ted Williams",
+    "Lou Gehrig",
+    "Joe DiMaggio",
+    "Babe Ruth"
+   ],
+   "answer": 2,
+   "explain": "DiMaggio's 56-game hitting streak still stands as the Major League record."
+  },
+  {
+   "id": "em-0039",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1973, which racehorse won the Triple Crown, taking the Belmont Stakes by 31 lengths?",
+   "options": [
+    "Seabiscuit",
+    "Secretariat",
+    "Man o' War",
+    "War Admiral"
+   ],
+   "answer": 1,
+   "explain": "Secretariat still holds the record times in all three Triple Crown races."
+  },
+  {
+   "id": "em-0040",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which 1937 Disney film was the first full-length animated feature made in the United States?",
+   "options": [
+    "Fantasia",
+    "Pinocchio",
+    "Bambi",
+    "Snow White and the Seven Dwarfs"
+   ],
+   "answer": 3,
+   "explain": "Many in Hollywood called it 'Disney's Folly' before it opened, but it became a huge hit."
+  },
+  {
+   "id": "em-0041",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which comic strip by Charles Schulz, starting in 1950, starred Charlie Brown and Snoopy?",
+   "options": [
+    "Garfield",
+    "Calvin and Hobbes",
+    "Blondie",
+    "Peanuts"
+   ],
+   "answer": 3,
+   "explain": "Peanuts ran for nearly 50 years and appeared in more than 2,600 newspapers."
+  },
+  {
+   "id": "em-0042",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Who created the Muppets, including Kermit the Frog?",
+   "options": [
+    "Walt Disney",
+    "Jim Henson",
+    "Fred Rogers",
+    "Charles Schulz"
+   ],
+   "answer": 1,
+   "explain": "Henson's original Kermit puppet is in the Smithsonian's National Museum of American History."
+  },
+  {
+   "id": "em-0043",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which TV series, first aired in 1966, followed Captain Kirk and the starship Enterprise?",
+   "options": [
+    "Star Trek",
+    "Lost in Space",
+    "Battlestar Galactica",
+    "The Twilight Zone"
+   ],
+   "answer": 0,
+   "explain": "The original Star Trek ran three seasons. A studio model of the Enterprise is displayed in the Air and Space Museum."
+  },
+  {
+   "id": "em-0044",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which 1995 Pixar movie was the first feature film made entirely with computer animation?",
+   "options": [
+    "Shrek",
+    "Finding Nemo",
+    "Toy Story",
+    "The Lion King"
+   ],
+   "answer": 2,
+   "explain": "Toy Story starred Woody and Buzz Lightyear and launched Pixar as a major studio."
+  },
+  {
+   "id": "em-0045",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "To save fuel during World War I, the United States first adopted what in 1918?",
+   "options": [
+    "The 40-hour workweek",
+    "Gas rationing cards",
+    "Daylight saving time",
+    "The metric system"
+   ],
+   "answer": 2,
+   "explain": "Clocks moved ahead an hour in spring to give more evening daylight. Railroads had set up standard time zones in 1883; the same 1918 law made them official."
+  },
+  {
+   "id": "em-0046",
+   "period": 9,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "On April 8, 2024, millions of Americans watched what kind of sky event cross from Texas to Maine?",
+   "options": [
+    "A total solar eclipse",
+    "A meteor shower",
+    "A comet passing",
+    "A lunar eclipse"
+   ],
+   "answer": 0,
+   "explain": "The Moon fully blocked the Sun along a path across 15 states. The previous total solar eclipse to cross the continental U.S. was in 2017."
+  },
+  {
+   "id": "em-0047",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In 2026, the United States marked which anniversary of the Declaration of Independence?",
+   "options": [
+    "The 200th",
+    "The 225th",
+    "The 300th",
+    "The 250th"
+   ],
+   "answer": 3,
+   "explain": "The Declaration was adopted on July 4, 1776, so July 4, 2026, was its 250th anniversary, the semiquincentennial."
+  },
+  {
+   "id": "em-0048",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which camera, introduced by Edwin Land in 1948, could produce a finished print within about a minute?",
+   "options": [
+    "The Kodak Brownie",
+    "The Polaroid",
+    "The Leica",
+    "The Nikon"
+   ],
+   "answer": 1,
+   "explain": "Land got the idea when his young daughter asked why she couldn't see a photo right after it was taken."
+  },
+  {
+   "id": "em-0049",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1918 flu pandemic killed about 675,000 Americans. By what misleading name was it often called?",
+   "options": [
+    "The Spanish flu",
+    "The French flu",
+    "The Russian flu",
+    "The Asian flu"
+   ],
+   "answer": 0,
+   "explain": "Spain, neutral in World War I, reported freely on the disease, so many wrongly assumed it started there."
+  },
+  {
+   "id": "em-0050",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which fast, high-kicking dance, named for a South Carolina city, was a craze of the 1920s?",
+   "options": [
+    "The Twist",
+    "The Jitterbug",
+    "The Charleston",
+    "The Waltz"
+   ],
+   "answer": 2,
+   "explain": "The Charleston became famous after a 1923 Broadway show and was danced by flappers across the country."
+  },
+  {
+   "id": "em-0051",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Chicago gangster Al Capone was finally sent to prison in 1931 for what crime?",
+   "options": [
+    "Bank robbery",
+    "Tax evasion",
+    "Murder",
+    "Bootlegging"
+   ],
+   "answer": 1,
+   "explain": "Federal agents could not prove his other crimes, so prosecutors convicted him of not paying income taxes."
+  },
+  {
+   "id": "em-0052",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which curly-haired child star was the top box-office draw in America in the mid-1930s?",
+   "options": [
+    "Judy Garland",
+    "Mary Pickford",
+    "Elizabeth Taylor",
+    "Shirley Temple"
+   ],
+   "answer": 3,
+   "explain": "Shirley Temple lifted spirits during the Depression. As an adult she served as a U.S. ambassador."
+  },
+  {
+   "id": "em-0053",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "america-world"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The World War II slogan 'Loose lips sink ships' warned Americans not to do what?",
+   "options": [
+    "Waste food or fuel",
+    "Travel by sea",
+    "Criticize the president",
+    "Talk carelessly about military plans"
+   ],
+   "answer": 3,
+   "explain": "Posters warned that spies could overhear chatter about troop or ship movements."
+  },
+  {
+   "id": "em-0054",
+   "period": 7,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which professional sports league for women was founded in 1943 while many male players were at war?",
+   "options": [
+    "The Women's National Basketball Association",
+    "The All-American Girls Professional Baseball League",
+    "The Ladies Professional Golf Association",
+    "The Women's Tennis Association"
+   ],
+   "answer": 1,
+   "explain": "The league played until 1954 and inspired the 1992 film A League of Their Own."
+  },
+  {
+   "id": "em-0055",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which canned meat, introduced by Hormel in 1937, fed millions of Allied soldiers during World War II?",
+   "options": [
+    "Spam",
+    "Vienna sausage",
+    "Corned beef hash",
+    "Deviled ham"
+   ],
+   "answer": 0,
+   "explain": "More than 100 million pounds of Spam were shipped abroad during the war."
+  },
+  {
+   "id": "em-0056",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which candy-coated chocolates were first made in 1941 and supplied to American soldiers because they did not melt easily?",
+   "options": [
+    "Hershey's Kisses",
+    "Tootsie Rolls",
+    "M&M's",
+    "Milk Duds"
+   ],
+   "answer": 2,
+   "explain": "The hard candy shell kept the chocolate from melting, so it traveled well in soldiers' rations."
+  },
+  {
+   "id": "em-0057",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "wwii-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which coiled-spring toy that 'walks' down stairs was invented by a naval engineer during World War II?",
+   "options": [
+    "The yo-yo",
+    "The Hula Hoop",
+    "The Slinky",
+    "The Frisbee"
+   ],
+   "answer": 2,
+   "explain": "Richard James got the idea in 1943 when a spring fell off a shelf. The Slinky went on sale in 1945."
+  },
+  {
+   "id": "em-0058",
+   "period": 8,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "pentagon",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "What was the name of the best-known crossing point between East and West Berlin during the Cold War?",
+   "options": [
+    "Checkpoint Charlie",
+    "Gate Seven",
+    "Bridge of Freedom",
+    "Station Alpha"
+   ],
+   "answer": 0,
+   "explain": "American and Soviet tanks faced off at Checkpoint Charlie in October 1961. A replica guardhouse stands there today."
+  },
+  {
+   "id": "em-0059",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 2,
+   "q": "How many people have walked on the Moon?",
+   "options": [
+    "2",
+    "6",
+    "24",
+    "12"
+   ],
+   "answer": 3,
+   "explain": "Twelve American astronauts walked on the Moon during six Apollo landings from 1969 to 1972."
+  },
+  {
+   "id": "em-0060",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 2,
+   "q": "Which astronaut hit golf balls on the Moon in 1971?",
+   "options": [
+    "Buzz Aldrin",
+    "Alan Shepard",
+    "Jim Lovell",
+    "Neil Armstrong"
+   ],
+   "answer": 1,
+   "explain": "During Apollo 14, Shepard swung a makeshift club and joked that one ball went 'miles and miles.'"
+  },
+  {
+   "id": "em-0061",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Which battery-powered vehicle, nicknamed the 'moon buggy,' was first driven on the Moon in 1971?",
+   "options": [
+    "The Lunar Roving Vehicle",
+    "The Mars rover",
+    "The Space Jeep",
+    "The Moon Tractor"
+   ],
+   "answer": 0,
+   "explain": "Astronauts on Apollo 15, 16 and 17 used the rovers to explore miles from their landing sites."
+  },
+  {
+   "id": "em-0062",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "air-and-space",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which orange drink mix became famous after NASA astronauts took it into space in the 1960s?",
+   "options": [
+    "Kool-Aid",
+    "Gatorade",
+    "Tang",
+    "Hi-C"
+   ],
+   "answer": 2,
+   "explain": "Tang was invented in 1957 but became a best seller after NASA crews drank it on Gemini missions in the mid-1960s."
+  },
+  {
+   "id": "em-0063",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 2,
+   "q": "In 2015, which NASA probe made the first flyby of Pluto?",
+   "options": [
+    "Voyager 1",
+    "New Horizons",
+    "Cassini",
+    "Galileo"
+   ],
+   "answer": 1,
+   "explain": "New Horizons launched in 2006 and sent back the first close-up images of Pluto in July 2015."
+  },
+  {
+   "id": "em-0064",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "In 2021, the small NASA helicopter Ingenuity made the first powered flight on which planet?",
+   "options": [
+    "Venus",
+    "Jupiter",
+    "The Moon",
+    "Mars"
+   ],
+   "answer": 3,
+   "explain": "Ingenuity rode to Mars with the Perseverance rover and flew 72 times before its mission ended in 2024."
+  },
+  {
+   "id": "em-0065",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which plastic food containers were famously sold at in-home parties in the 1950s?",
+   "options": [
+    "Pyrex",
+    "Corningware",
+    "Ziploc",
+    "Tupperware"
+   ],
+   "answer": 3,
+   "explain": "Brownie Wise built the Tupperware party into a sales system that gave many women their own income."
+  },
+  {
+   "id": "em-0066",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which dance music, with a steady beat and mirror balls, ruled American nightclubs in the late 1970s?",
+   "options": [
+    "Swing",
+    "Disco",
+    "Grunge",
+    "Bluegrass"
+   ],
+   "answer": 1,
+   "explain": "The 1977 film Saturday Night Fever, starring John Travolta, made disco a national craze."
+  },
+  {
+   "id": "em-0067",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which soft dolls, each sold with 'adoption papers,' caused shoppers to fight in stores in 1983?",
+   "options": [
+    "Cabbage Patch Kids",
+    "Beanie Babies",
+    "Barbie dolls",
+    "Raggedy Ann dolls"
+   ],
+   "answer": 0,
+   "explain": "Nearly 3 million Cabbage Patch Kids sold in 1983, and stores could not keep them on the shelves."
+  },
+  {
+   "id": "em-0068",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which machine let families record TV shows on tape at home starting in the late 1970s?",
+   "options": [
+    "The DVR",
+    "The Walkman",
+    "The VCR",
+    "The jukebox"
+   ],
+   "answer": 2,
+   "explain": "VCR stands for videocassette recorder. VHS tapes also launched the home video rental business."
+  },
+  {
+   "id": "em-0069",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which network, launched by Ted Turner in 1980, was the first 24-hour TV news channel?",
+   "options": [
+    "MSNBC",
+    "C-SPAN",
+    "CNN",
+    "PBS"
+   ],
+   "answer": 2,
+   "explain": "CNN's live coverage of the 1991 Gulf War made it a major news source around the world."
+  },
+  {
+   "id": "em-0070",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which internet service greeted millions of users in the 1990s with the words 'You've got mail!'?",
+   "options": [
+    "AOL",
+    "Yahoo",
+    "Netscape",
+    "Prodigy"
+   ],
+   "answer": 0,
+   "explain": "America Online mailed out free trial discs by the millions and had more than 20 million members by 2000."
+  },
+  {
+   "id": "em-0071",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which pocket-size Apple music player, introduced in 2001, promised '1,000 songs in your pocket'?",
+   "options": [
+    "The Walkman",
+    "The Zune",
+    "The Discman",
+    "The iPod"
+   ],
+   "answer": 3,
+   "explain": "The iPod and the iTunes store changed how people bought and listened to music."
+  },
+  {
+   "id": "em-0072",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "In 2009, pilot Chesley 'Sully' Sullenberger safely landed a crippled jetliner on which river?",
+   "options": [
+    "The Potomac River",
+    "The Hudson River",
+    "The Mississippi River",
+    "The East River"
+   ],
+   "answer": 1,
+   "explain": "Birds knocked out both engines after takeoff from LaGuardia. All 155 people aboard survived."
+  },
+  {
+   "id": "em-0073",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which stretchy toy, sold in plastic eggs starting in 1950, came out of wartime research on fake rubber?",
+   "options": [
+    "Silly Putty",
+    "Play-Doh",
+    "Slime",
+    "Gak"
+   ],
+   "answer": 0,
+   "explain": "A General Electric engineer created the goo while looking for a rubber substitute during World War II."
+  },
+  {
+   "id": "em-0074",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 2,
+   "q": "In 1999, who became the first woman to command a space shuttle mission?",
+   "options": [
+    "Sally Ride",
+    "Mae Jemison",
+    "Eileen Collins",
+    "Peggy Whitson"
+   ],
+   "answer": 2,
+   "explain": "Eileen Collins, an Air Force pilot, had also been the first woman to pilot a shuttle, in 1995."
+  },
+  {
+   "id": "em-0075",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which 1975 fad sold ordinary smooth stones in cardboard boxes as pets?",
+   "options": [
+    "The Mood Ring",
+    "The Pet Rock",
+    "The Lava Lamp",
+    "The Chia Pet"
+   ],
+   "answer": 1,
+   "explain": "Advertising man Gary Dahl sold more than a million Pet Rocks, each with a care manual, in a few months."
+  },
+  {
+   "id": "em-0076",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which cable channel, launched in 1979, was devoted entirely to sports?",
+   "options": [
+    "CNN",
+    "MTV",
+    "HBO",
+    "ESPN"
+   ],
+   "answer": 3,
+   "explain": "ESPN started in Bristol, Connecticut, and its SportsCenter show became a nightly habit for millions of fans."
+  },
+  {
+   "id": "em-0077",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which outlaw couple robbed banks across the Midwest and South until officers ambushed them in Louisiana in 1934?",
+   "options": [
+    "Jesse and Frank James",
+    "Butch and Sundance",
+    "Ma and Pa Barker",
+    "Bonnie and Clyde"
+   ],
+   "answer": 3,
+   "explain": "Bonnie Parker and Clyde Barrow became famous partly through photos and stories in Depression-era newspapers."
+  },
+  {
+   "id": "em-0078",
+   "period": 7,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "In 1940, who became the first African American to win an Academy Award, for her role in Gone with the Wind?",
+   "options": [
+    "Lena Horne",
+    "Hattie McDaniel",
+    "Dorothy Dandridge",
+    "Ethel Waters"
+   ],
+   "answer": 1,
+   "explain": "Hattie McDaniel won Best Supporting Actress but had to sit at a segregated table at the ceremony."
+  },
+  {
+   "id": "em-0079",
+   "period": 7,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Which athlete won two Olympic gold medals in track in 1932 and later became a champion golfer?",
+   "options": [
+    "Babe Didrikson",
+    "Wilma Rudolph",
+    "Jesse Owens",
+    "Althea Gibson"
+   ],
+   "answer": 0,
+   "explain": "Mildred 'Babe' Didrikson Zaharias won 10 major golf championships and helped found the LPGA."
+  },
+  {
+   "id": "em-0080",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which small, underdog racehorse cheered Depression-era fans by beating War Admiral in a famous 1938 race?",
+   "options": [
+    "Secretariat",
+    "Man o' War",
+    "Seabiscuit",
+    "Whirlaway"
+   ],
+   "answer": 2,
+   "explain": "About 40 million people listened on the radio as Seabiscuit won the match race at Pimlico in Baltimore."
+  },
+  {
+   "id": "em-0081",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which painter became famous in the late 1940s for dripping and splashing paint onto canvases laid on the floor?",
+   "options": [
+    "Andy Warhol",
+    "Norman Rockwell",
+    "Jackson Pollock",
+    "Georgia O'Keeffe"
+   ],
+   "answer": 2,
+   "explain": "Pollock's 'action painting' made him a leading figure of Abstract Expressionism."
+  },
+  {
+   "id": "em-0082",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which jazz singer was known as the 'First Lady of Song'?",
+   "options": [
+    "Ella Fitzgerald",
+    "Billie Holiday",
+    "Aretha Franklin",
+    "Diana Ross"
+   ],
+   "answer": 0,
+   "explain": "Ella Fitzgerald won 13 Grammy Awards and was famous for her scat singing."
+  },
+  {
+   "id": "em-0083",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Which jazz singer recorded 'Strange Fruit,' a 1939 song protesting lynching?",
+   "options": [
+    "Ella Fitzgerald",
+    "Bessie Smith",
+    "Marian Anderson",
+    "Billie Holiday"
+   ],
+   "answer": 3,
+   "explain": "The Library of Congress added Holiday's recording to the National Recording Registry in 2002."
+  },
+  {
+   "id": "em-0084",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which singer was nicknamed 'Ol' Blue Eyes'?",
+   "options": [
+    "Elvis Presley",
+    "Frank Sinatra",
+    "Dean Martin",
+    "Bing Crosby"
+   ],
+   "answer": 1,
+   "explain": "Frank Sinatra's career ran from the swing era of the 1940s into the 1990s."
+  },
+  {
+   "id": "em-0085",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Bing Crosby's recording of which 1942 Irving Berlin song became one of the best-selling singles ever?",
+   "options": [
+    "White Christmas",
+    "God Bless America",
+    "Jingle Bells",
+    "Over There"
+   ],
+   "answer": 0,
+   "explain": "White Christmas was especially popular with troops far from home during World War II."
+  },
+  {
+   "id": "em-0086",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Which bandleader and clarinet player was called the 'King of Swing'?",
+   "options": [
+    "Glenn Miller",
+    "Duke Ellington",
+    "Benny Goodman",
+    "Count Basie"
+   ],
+   "answer": 2,
+   "explain": "Benny Goodman's 1938 concert at Carnegie Hall helped bring jazz into concert halls."
+  },
+  {
+   "id": "em-0087",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 2016, which singer-songwriter won the Nobel Prize in Literature?",
+   "options": [
+    "Paul Simon",
+    "Bob Dylan",
+    "Bruce Springsteen",
+    "Joni Mitchell"
+   ],
+   "answer": 1,
+   "explain": "The Nobel committee praised Dylan for creating new poetic expressions within the American song tradition."
+  },
+  {
+   "id": "em-0088",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which country singer was known as the 'Man in Black'?",
+   "options": [
+    "Willie Nelson",
+    "Hank Williams",
+    "Garth Brooks",
+    "Johnny Cash"
+   ],
+   "answer": 3,
+   "explain": "Johnny Cash said he wore black for the poor, the prisoners and others who were left behind."
+  },
+  {
+   "id": "em-0089",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "At Woodstock in 1969, which guitarist played a famous electric version of 'The Star-Spangled Banner'?",
+   "options": [
+    "Eric Clapton",
+    "Carlos Santana",
+    "Chuck Berry",
+    "Jimi Hendrix"
+   ],
+   "answer": 3,
+   "explain": "Hendrix's guitar-feedback anthem became one of the most famous performances of the 1960s."
+  },
+  {
+   "id": "em-0090",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which California band became famous for 'surf music' songs like 'Surfin' U.S.A.'?",
+   "options": [
+    "The Doors",
+    "The Beach Boys",
+    "The Eagles",
+    "The Byrds"
+   ],
+   "answer": 1,
+   "explain": "The Beach Boys' harmonies made Southern California's beach life famous around the world."
+  },
+  {
+   "id": "em-0091",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which singer released the 1984 album 'Born in the U.S.A.'?",
+   "options": [
+    "Bruce Springsteen",
+    "Billy Joel",
+    "Tom Petty",
+    "John Mellencamp"
+   ],
+   "answer": 0,
+   "explain": "Springsteen, from New Jersey, became known as 'The Boss.'"
+  },
+  {
+   "id": "em-0092",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Whose daytime talk show ran nationally from 1986 to 2011 and made her one of the most famous people in America?",
+   "options": [
+    "Ellen DeGeneres",
+    "Barbara Walters",
+    "Oprah Winfrey",
+    "Martha Stewart"
+   ],
+   "answer": 2,
+   "explain": "Oprah Winfrey also started a famous book club and became one of the first Black billionaires in the U.S."
+  },
+  {
+   "id": "em-0093",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Who hosted The Tonight Show for 30 years, from 1962 to 1992?",
+   "options": [
+    "Jay Leno",
+    "David Letterman",
+    "Johnny Carson",
+    "Ed Sullivan"
+   ],
+   "answer": 2,
+   "explain": "About 50 million people watched Carson's final show in May 1992."
+  },
+  {
+   "id": "em-0094",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which TV series, created by Rod Serling in 1959, told strange science-fiction tales with twist endings?",
+   "options": [
+    "The Twilight Zone",
+    "Star Trek",
+    "The Outer Limits",
+    "Lost in Space"
+   ],
+   "answer": 0,
+   "explain": "Each episode opened with Serling's narration about a journey into 'another dimension.'"
+  },
+  {
+   "id": "em-0095",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which animated family from Springfield, first seen as a series in 1989, stars in the longest-running American scripted prime-time TV series?",
+   "options": [
+    "The Flintstones",
+    "Family Guy",
+    "The Jetsons",
+    "The Simpsons"
+   ],
+   "answer": 3,
+   "explain": "Matt Groening created Homer, Marge, Bart, Lisa and Maggie. The show has aired more than 750 episodes."
+  },
+  {
+   "id": "em-0096",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which children's TV host changed into a sweater and sneakers at the start of every show, and has a sweater at the Smithsonian?",
+   "options": [
+    "Bob Keeshan",
+    "Fred Rogers",
+    "Jim Henson",
+    "Bill Nye"
+   ],
+   "answer": 1,
+   "explain": "Mister Rogers' Neighborhood aired from 1968 to 2001. One of his hand-knit sweaters is at the National Museum of American History."
+  },
+  {
+   "id": "em-0097",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which flying plastic disc did the Wham-O company start selling in the late 1950s?",
+   "options": [
+    "The Frisbee",
+    "The boomerang",
+    "The Hula Hoop",
+    "The Slinky"
+   ],
+   "answer": 0,
+   "explain": "Wham-O first sold it as the Pluto Platter in 1957, then renamed it after the Frisbie Pie Company, whose tins students tossed."
+  },
+  {
+   "id": "em-0098",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1964, Hasbro marketed which toy soldier as an 'action figure' so boys would not think of it as a doll?",
+   "options": [
+    "Army Ant",
+    "Captain America",
+    "G.I. Joe",
+    "Major Matt Mason"
+   ],
+   "answer": 2,
+   "explain": "G.I. Joe was about 12 inches tall and came with uniforms for every branch of the military."
+  },
+  {
+   "id": "em-0099",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which line of small die-cast toy cars did Mattel launch in 1968?",
+   "options": [
+    "Matchbox",
+    "Hot Wheels",
+    "Tonka",
+    "Lionel"
+   ],
+   "answer": 1,
+   "explain": "Hot Wheels cars were designed to roll fast on orange plastic tracks."
+  },
+  {
+   "id": "em-0100",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which toy oven, introduced in 1963, baked tiny cakes using the heat of a light bulb?",
+   "options": [
+    "The Toaster Oven",
+    "The Fun Kitchen",
+    "The Little Chef",
+    "The Easy-Bake Oven"
+   ],
+   "answer": 3,
+   "explain": "Kenner sold about 500,000 Easy-Bake Ovens in the first year."
+  },
+  {
+   "id": "em-0101",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1992 U.S. Olympic basketball team, the first to include NBA stars, was nicknamed what?",
+   "options": [
+    "The Big Three",
+    "The Showtime Squad",
+    "The Fab Five",
+    "The Dream Team"
+   ],
+   "answer": 3,
+   "explain": "Michael Jordan, Magic Johnson and Larry Bird led the team to a gold medal in Barcelona."
+  },
+  {
+   "id": "em-0102",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1962, which basketball player scored a record 100 points in a single NBA game?",
+   "options": [
+    "Bill Russell",
+    "Wilt Chamberlain",
+    "Kareem Abdul-Jabbar",
+    "Michael Jordan"
+   ],
+   "answer": 1,
+   "explain": "Chamberlain scored the 100 points for the Philadelphia Warriors against the New York Knicks."
+  },
+  {
+   "id": "em-0103",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Which Boston Celtics center won a record 11 NBA championships as a player?",
+   "options": [
+    "Bill Russell",
+    "Larry Bird",
+    "Wilt Chamberlain",
+    "Kareem Abdul-Jabbar"
+   ],
+   "answer": 0,
+   "explain": "Russell later became the first Black head coach in the NBA, in 1966."
+  },
+  {
+   "id": "em-0104",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Which Pittsburgh Pirates star, the first Latin American player in the Baseball Hall of Fame, died in 1972 while flying aid to Nicaragua?",
+   "options": [
+    "Willie Mays",
+    "Juan Marichal",
+    "Roberto Clemente",
+    "Sandy Koufax"
+   ],
+   "answer": 2,
+   "explain": "Clemente, from Puerto Rico, got his 3,000th hit in his last regular-season at bat."
+  },
+  {
+   "id": "em-0105",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which New York Jets quarterback guaranteed his team would win Super Bowl III in 1969, and then did?",
+   "options": [
+    "Johnny Unitas",
+    "Bart Starr",
+    "Joe Namath",
+    "Joe Montana"
+   ],
+   "answer": 2,
+   "explain": "The Jets' upset of the Baltimore Colts helped the newer AFL earn respect."
+  },
+  {
+   "id": "em-0106",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Super Bowl trophy is named after which Green Bay Packers coach?",
+   "options": [
+    "Vince Lombardi",
+    "George Halas",
+    "Tom Landry",
+    "Don Shula"
+   ],
+   "answer": 0,
+   "explain": "Lombardi's Packers won the first two Super Bowls, in 1967 and 1968."
+  },
+  {
+   "id": "em-0107",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 2023, who passed Kareem Abdul-Jabbar to become the NBA's all-time leading scorer?",
+   "options": [
+    "Kobe Bryant",
+    "Stephen Curry",
+    "Kevin Durant",
+    "LeBron James"
+   ],
+   "answer": 3,
+   "explain": "Abdul-Jabbar had held the record since 1984."
+  },
+  {
+   "id": "em-0108",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which three-digit emergency phone number was first used in the United States in 1968?",
+   "options": [
+    "411",
+    "911",
+    "311",
+    "999"
+   ],
+   "answer": 1,
+   "explain": "The first 911 call was made in Haleyville, Alabama, in February 1968."
+  },
+  {
+   "id": "em-0109",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which small sticky notes, made by 3M, went on sale nationwide in 1980?",
+   "options": [
+    "Post-it Notes",
+    "Scotch Tape",
+    "Index cards",
+    "Sticky labels"
+   ],
+   "answer": 0,
+   "explain": "A 3M scientist's weak, reusable glue found a use when a colleague wanted bookmarks that would stay put."
+  }
+ ]
+}

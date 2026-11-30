@@ -1,0 +1,2091 @@
+{
+ "bank": "easy-a2",
+ "questions": [
+  {
+   "id": "ea2-0001",
+   "period": 1,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Christopher Columbus was born in Genoa, in what is now which country?",
+   "options": [
+    "Spain",
+    "Portugal",
+    "Italy",
+    "Greece"
+   ],
+   "answer": 2,
+   "explain": "Columbus was born in the Italian port city of Genoa around 1451, though he sailed for Spain."
+  },
+  {
+   "id": "ea2-0002",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Columbus believed he had reached the Indies, so what name did he give the people he met?",
+   "options": [
+    "Indians",
+    "Natives",
+    "Aztecs",
+    "Caribs"
+   ],
+   "answer": 0,
+   "explain": "Columbus thought he was near the East Indies of Asia, so he called the Taino people he met 'Indians.'"
+  },
+  {
+   "id": "ea2-0003",
+   "period": 1,
+   "themes": [
+    "peopling",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Scientists believe the first people in the Americas came long ago from which continent?",
+   "options": [
+    "Africa",
+    "Europe",
+    "Australia",
+    "Asia"
+   ],
+   "answer": 3,
+   "explain": "The first Americans are thought to have crossed from Siberia to Alaska during the last Ice Age."
+  },
+  {
+   "id": "ea2-0004",
+   "period": 1,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "The Aztec capital, Tenochtitlan, stood where which modern city is today?",
+   "options": [
+    "Lima",
+    "Mexico City",
+    "Havana",
+    "Panama City"
+   ],
+   "answer": 1,
+   "explain": "Tenochtitlan was built on an island in Lake Texcoco; Mexico City was built on its ruins."
+  },
+  {
+   "id": "ea2-0005",
+   "period": 1,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "The mountaintop city of Machu Picchu in Peru was built by which civilization?",
+   "options": [
+    "The Aztecs",
+    "The Inca",
+    "The Maya",
+    "The Olmecs"
+   ],
+   "answer": 1,
+   "explain": "The Inca built Machu Picchu in the Andes in the 1400s."
+  },
+  {
+   "id": "ea2-0006",
+   "period": 1,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Which civilization of southern Mexico and Central America built the pyramids of Chichen Itza?",
+   "options": [
+    "The Inca",
+    "The Aztecs",
+    "The Apache",
+    "The Maya"
+   ],
+   "answer": 3,
+   "explain": "The Maya built Chichen Itza on the Yucatan Peninsula; it is one of their best-known cities."
+  },
+  {
+   "id": "ea2-0008",
+   "period": 1,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Many Plains peoples lived in cone-shaped tents of poles and bison hides called what?",
+   "options": [
+    "Igloos",
+    "Longhouses",
+    "Tipis",
+    "Pueblos"
+   ],
+   "answer": 2,
+   "explain": "Tipis could be taken down and moved quickly, which suited peoples who followed the bison herds."
+  },
+  {
+   "id": "ea2-0009",
+   "period": 1,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "The Iroquois lived in large, bark-covered homes shared by many families. What were these called?",
+   "options": [
+    "Tipis",
+    "Igloos",
+    "Adobes",
+    "Longhouses"
+   ],
+   "answer": 3,
+   "explain": "An Iroquois longhouse could be over 100 feet long and housed several related families."
+  },
+  {
+   "id": "ea2-0010",
+   "period": 1,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 2,
+   "q": "Many Native farmers grew corn, beans and squash together. What is this trio of crops called?",
+   "options": [
+    "The Three Graces",
+    "The Three Sisters",
+    "The Three Fields",
+    "The Three Seasons"
+   ],
+   "answer": 1,
+   "explain": "The Three Sisters helped one another grow: corn held up the beans, and squash shaded the soil."
+  },
+  {
+   "id": "ea2-0011",
+   "period": 1,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What were the Spanish soldier-explorers who conquered much of the Americas called?",
+   "options": [
+    "Musketeers",
+    "Crusaders",
+    "Conquistadors",
+    "Samurai"
+   ],
+   "answer": 2,
+   "explain": "Conquistador is Spanish for 'conqueror'; Cortes and Pizarro are the best known."
+  },
+  {
+   "id": "ea2-0014",
+   "period": 1,
+   "themes": [
+    "peopling",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Founded by the Spanish around 1610, which is the oldest state capital city in the United States?",
+   "options": [
+    "Boston, Massachusetts",
+    "Richmond, Virginia",
+    "Santa Fe, New Mexico",
+    "Austin, Texas"
+   ],
+   "answer": 2,
+   "explain": "Santa Fe became the capital of Spanish New Mexico around 1610, ten years before the Pilgrims landed."
+  },
+  {
+   "id": "ea2-0015",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "According to a famous legend, the Dutch bought Manhattan Island in 1626 for goods worth about how much?",
+   "options": [
+    "$2,400",
+    "$24",
+    "$24,000",
+    "$2.4 million"
+   ],
+   "answer": 1,
+   "explain": "Records say the goods were worth 60 guilders, which a 19th-century writer turned into the famous figure of $24."
+  },
+  {
+   "id": "ea2-0016",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology",
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Workers who agreed to labor for several years in exchange for passage to the colonies were called what?",
+   "options": [
+    "Sharecroppers",
+    "Apprentice sailors",
+    "Hired hands",
+    "Indentured servants"
+   ],
+   "answer": 3,
+   "explain": "Many early Virginians came as indentured servants, working four to seven years before going free."
+  },
+  {
+   "id": "ea2-0018",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "environment-geography"
+   ],
+   "stops": [
+    "library-of-congress",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which colonial region included New York, New Jersey and Pennsylvania?",
+   "options": [
+    "The Middle Colonies",
+    "New England",
+    "The Southern Colonies",
+    "The Chesapeake"
+   ],
+   "answer": 0,
+   "explain": "The Middle Colonies had fertile farmland and a mix of peoples and religions."
+  },
+  {
+   "id": "ea2-0019",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Founded in 1636, what is the oldest college in the United States?",
+   "options": [
+    "Yale",
+    "Princeton",
+    "William & Mary",
+    "Harvard"
+   ],
+   "answer": 3,
+   "explain": "Massachusetts Puritans founded Harvard College in 1636, mainly to train ministers."
+  },
+  {
+   "id": "ea2-0020",
+   "period": 2,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city became the capital of the Massachusetts Bay Colony?",
+   "options": [
+    "Plymouth",
+    "Boston",
+    "Salem",
+    "Hartford"
+   ],
+   "answer": 1,
+   "explain": "Puritans founded Boston in 1630, and it became the colony's capital and largest town."
+  },
+  {
+   "id": "ea2-0021",
+   "period": 2,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 2,
+   "q": "The name Pennsylvania means what?",
+   "options": [
+    "Penn's hills",
+    "Penn's woods",
+    "Penn's rivers",
+    "Penn's freedom"
+   ],
+   "answer": 1,
+   "explain": "Sylvania is Latin for woodland; the name honored William Penn's father, Admiral Sir William Penn."
+  },
+  {
+   "id": "ea2-0022",
+   "period": 2,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which 1215 English charter, whose 1297 version is displayed at the National Archives, limited the king's power?",
+   "options": [
+    "The English Bill of Rights",
+    "The Mayflower Compact",
+    "The Act of Union",
+    "The Magna Carta"
+   ],
+   "answer": 3,
+   "explain": "The Magna Carta said even the king must follow the law, an idea the American founders built on."
+  },
+  {
+   "id": "ea2-0025",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Benjamin Franklin was born in Boston but made his name as a printer in which city?",
+   "options": [
+    "New York",
+    "Charleston",
+    "Baltimore",
+    "Philadelphia"
+   ],
+   "answer": 3,
+   "explain": "Franklin ran away to Philadelphia at 17 and built a printing business there."
+  },
+  {
+   "id": "ea2-0026",
+   "period": 2,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Mountain men and fur traders prized the pelts of which animal, used to make fashionable hats?",
+   "options": [
+    "The bison",
+    "The beaver",
+    "The bear",
+    "The wolf"
+   ],
+   "answer": 1,
+   "explain": "Beaver felt hats were popular in Europe, and the fur trade drew traders deep into North America."
+  },
+  {
+   "id": "ea2-0028",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Which order is famously linked to the 1775 Battle of Bunker Hill?",
+   "options": [
+    "Don't fire until you see the whites of their eyes",
+    "Damn the torpedoes, full speed ahead",
+    "Remember the Alamo",
+    "Give me liberty or give me death"
+   ],
+   "answer": 0,
+   "explain": "The order is reportedly from Israel Putnam or William Prescott, telling short-supplied troops to save their gunpowder."
+  },
+  {
+   "id": "ea2-0031",
+   "period": 3,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "pentagon"
+   ],
+   "difficulty": 2,
+   "q": "Deborah Sampson is remembered for doing what during the Revolution?",
+   "options": [
+    "Sewing the first flag for George Washington",
+    "Disguising herself as a man to serve as a soldier",
+    "Spying on the British in New York City",
+    "Writing a famous pamphlet for independence"
+   ],
+   "answer": 1,
+   "explain": "Deborah Sampson enlisted as Robert Shurtleff in 1782 and was wounded before her secret was found out."
+  },
+  {
+   "id": "ea2-0032",
+   "period": 3,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 2,
+   "q": "In 1775, Virginia's royal governor promised freedom to enslaved people who did what?",
+   "options": [
+    "Joined the Continental Army",
+    "Moved to Canada",
+    "Bought land in the West",
+    "Joined the British army"
+   ],
+   "answer": 3,
+   "explain": "Lord Dunmore's Proclamation offered freedom to enslaved people of rebel owners who fought for the British."
+  },
+  {
+   "id": "ea2-0034",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "national-archives",
+    "pentagon"
+   ],
+   "difficulty": 2,
+   "q": "In what year did the Revolutionary War officially end?",
+   "options": [
+    "1783",
+    "1776",
+    "1781",
+    "1789"
+   ],
+   "answer": 0,
+   "explain": "Fighting largely stopped after Yorktown in 1781, but the war officially ended with the Treaty of Paris in 1783."
+  },
+  {
+   "id": "ea2-0035",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 2,
+   "q": "Which two men edited Thomas Jefferson's draft of the Declaration before it went to Congress?",
+   "options": [
+    "George Washington and James Madison",
+    "Alexander Hamilton and John Jay",
+    "Patrick Henry and Samuel Adams",
+    "John Adams and Benjamin Franklin"
+   ],
+   "answer": 3,
+   "explain": "Adams and Franklin served with Jefferson on the Committee of Five and made small changes to his draft."
+  },
+  {
+   "id": "ea2-0038",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which founding document begins 'When in the Course of human events'?",
+   "options": [
+    "The Constitution",
+    "The Bill of Rights",
+    "The Federalist Papers",
+    "The Declaration of Independence"
+   ],
+   "answer": 3,
+   "explain": "Jefferson opened the Declaration with this line, explaining why the colonies must state their reasons for separating."
+  },
+  {
+   "id": "ea2-0039",
+   "period": 3,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which national holiday celebrates the adoption of the Declaration of Independence?",
+   "options": [
+    "Independence Day",
+    "Constitution Day",
+    "Flag Day",
+    "Presidents' Day"
+   ],
+   "answer": 0,
+   "explain": "Americans celebrate Independence Day on July 4 with parades and fireworks."
+  },
+  {
+   "id": "ea2-0040",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which amendment lets a person refuse to testify against himself or herself, as in 'pleading the Fifth'?",
+   "options": [
+    "The First Amendment",
+    "The Second Amendment",
+    "The Fifth Amendment",
+    "The Tenth Amendment"
+   ],
+   "answer": 2,
+   "explain": "The Fifth Amendment protects people from being forced to be witnesses against themselves."
+  },
+  {
+   "id": "ea2-0041",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "national-archives"
+   ],
+   "difficulty": 2,
+   "q": "The Third Amendment forbids the government from doing what in peacetime?",
+   "options": [
+    "Taxing people's homes",
+    "Searching homes for weapons",
+    "Seizing homes to build roads",
+    "Housing soldiers in people's homes"
+   ],
+   "answer": 3,
+   "explain": "Colonists hated being forced to quarter British troops, so the Third Amendment bans it without the owner's consent."
+  },
+  {
+   "id": "ea2-0044",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "How is the Constitution formally changed?",
+   "options": [
+    "By adding amendments",
+    "By a vote of the Supreme Court",
+    "By an order from the president",
+    "By a vote of the Senate alone"
+   ],
+   "answer": 0,
+   "explain": "Amendments must be proposed, usually by two-thirds of Congress, and ratified by three-fourths of the states."
+  },
+  {
+   "id": "ea2-0045",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "According to the Constitution, a president must be at least how old?",
+   "options": [
+    "35",
+    "25",
+    "30",
+    "40"
+   ],
+   "answer": 0,
+   "explain": "Article II sets the minimum age for president at 35."
+  },
+  {
+   "id": "ea2-0048",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "What is the president's power to reject a bill passed by Congress called?",
+   "options": [
+    "The filibuster",
+    "Impeachment",
+    "Judicial review",
+    "The veto"
+   ],
+   "answer": 3,
+   "explain": "Veto is Latin for 'I forbid'; Congress can override a veto with a two-thirds vote in each house."
+  },
+  {
+   "id": "ea2-0051",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Dividing power between the national government and the state governments is called what?",
+   "options": [
+    "Socialism",
+    "Monarchy",
+    "Anarchy",
+    "Federalism"
+   ],
+   "answer": 3,
+   "explain": "Under federalism, states keep many powers, such as running schools and elections."
+  },
+  {
+   "id": "ea2-0052",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Who was the oldest delegate at the 1787 Constitutional Convention, at age 81?",
+   "options": [
+    "George Washington",
+    "Benjamin Franklin",
+    "James Madison",
+    "Roger Sherman"
+   ],
+   "answer": 1,
+   "explain": "Franklin was 81 and in poor health but urged delegates to compromise and sign."
+  },
+  {
+   "id": "ea2-0053",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "The Three-Fifths Compromise of 1787 decided how to count whom for representation?",
+   "options": [
+    "Women",
+    "Enslaved people",
+    "Native Americans",
+    "Immigrants"
+   ],
+   "answer": 1,
+   "explain": "Each enslaved person counted as three-fifths of a person, giving slaveholding states more seats in the House."
+  },
+  {
+   "id": "ea2-0054",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Constitution Day, September 17, marks the anniversary of what?",
+   "options": [
+    "The end of the Revolutionary War",
+    "Washington's first inauguration",
+    "The first meeting of Congress",
+    "The signing of the Constitution"
+   ],
+   "answer": 3,
+   "explain": "Delegates signed the Constitution in Philadelphia on September 17, 1787."
+  },
+  {
+   "id": "ea2-0055",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "George Washington was the only president to win what in the Electoral College?",
+   "options": [
+    "Every electoral vote",
+    "A third term in office",
+    "A tie broken by the House",
+    "Only a small majority"
+   ],
+   "answer": 0,
+   "explain": "Washington received a vote from every elector in both 1789 and 1792."
+  },
+  {
+   "id": "ea2-0056",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "How many terms did George Washington serve as president?",
+   "options": [
+    "One",
+    "Three",
+    "Two",
+    "Four"
+   ],
+   "answer": 2,
+   "explain": "Washington stepped down after two terms in 1797, starting a two-term tradition that held until FDR."
+  },
+  {
+   "id": "ea2-0058",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "washington-monument",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "In a story invented by an early biographer, young George Washington admits, 'I cannot tell a lie,' about cutting down what?",
+   "options": [
+    "An apple tree",
+    "A cherry tree",
+    "An oak tree",
+    "A maple tree"
+   ],
+   "answer": 1,
+   "explain": "Mason Locke Weems made up the cherry tree story for an 1806 edition of his Washington biography."
+  },
+  {
+   "id": "ea2-0060",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Before the name became official in 1901, the White House was often called what?",
+   "options": [
+    "The President's House",
+    "The Federal Palace",
+    "The Capitol Lodge",
+    "Liberty Hall"
+   ],
+   "answer": 0,
+   "explain": "It was also called the Executive Mansion; Theodore Roosevelt made 'White House' official in 1901."
+  },
+  {
+   "id": "ea2-0065",
+   "period": 3,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "library-of-congress",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which invention is credited to Benjamin Franklin?",
+   "options": [
+    "The telegraph",
+    "The cotton gin",
+    "Bifocal glasses",
+    "The steamboat"
+   ],
+   "answer": 2,
+   "explain": "Franklin is credited with bifocals, which let one pair of glasses help both near and far sight."
+  },
+  {
+   "id": "ea2-0066",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "President John Adams came from which state?",
+   "options": [
+    "Massachusetts",
+    "Virginia",
+    "New York",
+    "Pennsylvania"
+   ],
+   "answer": 0,
+   "explain": "John Adams was born in Braintree, now Quincy, Massachusetts."
+  },
+  {
+   "id": "ea2-0067",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Alexander Hamilton was born on an island in which region?",
+   "options": [
+    "The British Isles",
+    "The Mediterranean",
+    "The Pacific",
+    "The Caribbean"
+   ],
+   "answer": 3,
+   "explain": "Hamilton was born on the island of Nevis in the Caribbean and came to New York as a teenager."
+  },
+  {
+   "id": "ea2-0069",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Four of the first five presidents came from which state?",
+   "options": [
+    "Massachusetts",
+    "Virginia",
+    "New York",
+    "Pennsylvania"
+   ],
+   "answer": 1,
+   "explain": "Washington, Jefferson, Madison and Monroe were all Virginians; only John Adams was not."
+  },
+  {
+   "id": "ea2-0070",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Jefferson came from which state?",
+   "options": [
+    "Massachusetts",
+    "Pennsylvania",
+    "New York",
+    "Virginia"
+   ],
+   "answer": 3,
+   "explain": "Jefferson was born in Virginia in 1743 and lived most of his life at Monticello."
+  },
+  {
+   "id": "ea2-0072",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "national-cathedral"
+   ],
+   "difficulty": 2,
+   "q": "Thomas Jefferson wrote Virginia's 1786 law protecting what?",
+   "options": [
+    "Freedom of the press",
+    "The right to vote",
+    "Religious freedom",
+    "Trial by jury"
+   ],
+   "answer": 2,
+   "explain": "The Virginia Statute for Religious Freedom was one of three achievements Jefferson chose for his tombstone."
+  },
+  {
+   "id": "ea2-0074",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "treasury",
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which founder appears on the front of the $2 bill?",
+   "options": [
+    "John Adams",
+    "Thomas Jefferson",
+    "Benjamin Franklin",
+    "James Madison"
+   ],
+   "answer": 1,
+   "explain": "Thomas Jefferson's portrait has been on the $2 bill since 1869."
+  },
+  {
+   "id": "ea2-0075",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In the election of 1800, Thomas Jefferson defeated which sitting president?",
+   "options": [
+    "George Washington",
+    "James Madison",
+    "John Adams",
+    "Alexander Hamilton"
+   ],
+   "answer": 2,
+   "explain": "Jefferson's win over Adams was the first peaceful transfer of power between rival parties."
+  },
+  {
+   "id": "ea2-0080",
+   "period": 4,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Sally Hemings was an enslaved woman at which founder's home, where historians believe she had several of his children?",
+   "options": [
+    "George Washington's Mount Vernon",
+    "James Madison's Montpelier",
+    "Andrew Jackson's Hermitage",
+    "Thomas Jefferson's Monticello"
+   ],
+   "answer": 3,
+   "explain": "DNA evidence and historical records lead most historians to conclude Jefferson fathered Hemings's children."
+  },
+  {
+   "id": "ea2-0081",
+   "period": 4,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "library-of-congress"
+   ],
+   "difficulty": 2,
+   "q": "What was the name of the Lewis and Clark expedition team?",
+   "options": [
+    "The Army of the West",
+    "The Pioneer Brigade",
+    "The Corps of Discovery",
+    "The Western Rangers"
+   ],
+   "answer": 2,
+   "explain": "About 30 to 40 people made up the Corps of Discovery, which crossed the West from 1804 to 1806."
+  },
+  {
+   "id": "ea2-0083",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 2,
+   "q": "Who was the fifth president of the United States?",
+   "options": [
+    "John Quincy Adams",
+    "Andrew Jackson",
+    "James Madison",
+    "James Monroe"
+   ],
+   "answer": 3,
+   "explain": "James Monroe served two terms, from 1817 to 1825."
+  },
+  {
+   "id": "ea2-0084",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 2,
+   "q": "Who was the seventh president of the United States?",
+   "options": [
+    "John Quincy Adams",
+    "Andrew Jackson",
+    "Martin Van Buren",
+    "James K. Polk"
+   ],
+   "answer": 1,
+   "explain": "Andrew Jackson served two terms, from 1829 to 1837."
+  },
+  {
+   "id": "ea2-0085",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 2,
+   "q": "What was the name of Andrew Jackson's home near Nashville, Tennessee?",
+   "options": [
+    "Monticello",
+    "The Hermitage",
+    "Mount Vernon",
+    "Montpelier"
+   ],
+   "answer": 1,
+   "explain": "Jackson's plantation, the Hermitage, is now a museum, and he is buried there."
+  },
+  {
+   "id": "ea2-0086",
+   "period": 4,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "In 1832, Andrew Jackson vetoed a bill to renew the charter of what?",
+   "options": [
+    "The Erie Canal Company",
+    "The U.S. Mint",
+    "The Post Office",
+    "The Second Bank of the United States"
+   ],
+   "answer": 3,
+   "explain": "Jackson called the Bank a 'monster' that helped the rich, and his 'Bank War' destroyed it."
+  },
+  {
+   "id": "ea2-0087",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "treasury",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president appears on the front of the $20 bill?",
+   "options": [
+    "Andrew Jackson",
+    "Thomas Jefferson",
+    "Ulysses S. Grant",
+    "Alexander Hamilton"
+   ],
+   "answer": 0,
+   "explain": "Andrew Jackson has been on the $20 bill since 1928."
+  },
+  {
+   "id": "ea2-0088",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 2,
+   "q": "After his presidency, John Quincy Adams served 17 years in which body?",
+   "options": [
+    "The Senate",
+    "The Supreme Court",
+    "The House of Representatives",
+    "The cabinet"
+   ],
+   "answer": 2,
+   "explain": "Adams was elected to the House in 1830 and fought slavery there until he died in 1848."
+  },
+  {
+   "id": "ea2-0090",
+   "period": 4,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "pentagon",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which war was mocked by its critics as 'Mr. Madison's War'?",
+   "options": [
+    "The Revolutionary War",
+    "The War of 1812",
+    "The Mexican-American War",
+    "The French and Indian War"
+   ],
+   "answer": 1,
+   "explain": "New England Federalists opposed the War of 1812 and blamed President James Madison for it."
+  },
+  {
+   "id": "ea2-0091",
+   "period": 4,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "pentagon",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Battle of New Orleans in January 1815 was fought after what had already happened?",
+   "options": [
+    "The British had burned New Orleans",
+    "Jackson had become president",
+    "A peace treaty had been signed",
+    "Congress had declared war on France"
+   ],
+   "answer": 2,
+   "explain": "The Treaty of Ghent was signed on December 24, 1814, but news had not reached New Orleans."
+  },
+  {
+   "id": "ea2-0092",
+   "period": 4,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "From which country did the United States acquire Florida in a treaty signed in 1819?",
+   "options": [
+    "Spain",
+    "France",
+    "Britain",
+    "Mexico"
+   ],
+   "answer": 0,
+   "explain": "Spain gave up Florida in the Adams-Onis Treaty of 1819, which took effect in 1821."
+  },
+  {
+   "id": "ea2-0093",
+   "period": 4,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Before joining the United States, Texas was an independent country called what?",
+   "options": [
+    "The Republic of Texas",
+    "The Texas Territory",
+    "New Spain",
+    "The Bear Flag Republic"
+   ],
+   "answer": 0,
+   "explain": "The Republic of Texas lasted from 1836 until it was annexed as a state in 1845."
+  },
+  {
+   "id": "ea2-0094",
+   "period": 4,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Alamo, scene of the famous 1836 battle, is in which Texas city?",
+   "options": [
+    "Houston",
+    "Dallas",
+    "San Antonio",
+    "El Paso"
+   ],
+   "answer": 2,
+   "explain": "The Alamo was an old Spanish mission in San Antonio."
+  },
+  {
+   "id": "ea2-0095",
+   "period": 4,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Which Mexican general led the attack on the Alamo in 1836?",
+   "options": [
+    "Pancho Villa",
+    "Antonio Lopez de Santa Anna",
+    "Benito Juarez",
+    "Miguel Hidalgo"
+   ],
+   "answer": 1,
+   "explain": "Santa Anna captured the Alamo but was defeated and taken prisoner at San Jacinto weeks later."
+  },
+  {
+   "id": "ea2-0099",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "John Chapman, a frontier nurseryman who planted apple trees in Ohio and Indiana, is better known by what nickname?",
+   "options": [
+    "Paul Bunyan",
+    "Pecos Bill",
+    "Davy Crockett",
+    "Johnny Appleseed"
+   ],
+   "answer": 3,
+   "explain": "John Chapman planted apple nurseries across the Ohio Valley in the early 1800s and became a folk hero."
+  },
+  {
+   "id": "ea2-0102",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "library-of-congress",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Telegraph messages were sent using a system of dots and dashes called what?",
+   "options": [
+    "Braille",
+    "Semaphore",
+    "Shorthand",
+    "Morse code"
+   ],
+   "answer": 3,
+   "explain": "Samuel Morse and Alfred Vail developed the code to send messages by electric pulses."
+  },
+  {
+   "id": "ea2-0103",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Washington Irving wrote which story about a Headless Horseman?",
+   "options": [
+    "The Legend of Sleepy Hollow",
+    "The Last of the Mohicans",
+    "The Fall of the House of Usher",
+    "The Scarlet Letter"
+   ],
+   "answer": 0,
+   "explain": "Irving's tale of Ichabod Crane and the Headless Horseman was published in 1820."
+  },
+  {
+   "id": "ea2-0106",
+   "period": 4,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "national-cathedral",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The temperance movement of the 1800s campaigned against what?",
+   "options": [
+    "Slavery",
+    "Drinking alcohol",
+    "Child labor",
+    "Immigration"
+   ],
+   "answer": 1,
+   "explain": "Temperance reformers blamed alcohol for poverty and violence and urged people to stop drinking."
+  },
+  {
+   "id": "ea2-0107",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 2,
+   "q": "Horace Mann of Massachusetts is remembered as a champion of what?",
+   "options": [
+    "Women's right to vote",
+    "Prison reform",
+    "Free public schools",
+    "National parks"
+   ],
+   "answer": 2,
+   "explain": "Horace Mann pushed for tax-supported public schools and trained teachers in the 1830s and 1840s."
+  },
+  {
+   "id": "ea2-0108",
+   "period": 4,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "By 1820, which city had become the largest in the United States?",
+   "options": [
+    "New York City",
+    "Philadelphia",
+    "Boston",
+    "Baltimore"
+   ],
+   "answer": 0,
+   "explain": "New York had become the nation's largest city by the early 1800s, and the Erie Canal (1825) boosted its growth further."
+  },
+  {
+   "id": "ea2-0117",
+   "period": 3,
+   "themes": [
+    "identity",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "frederick-douglass-house"
+   ],
+   "difficulty": 2,
+   "q": "In 1808, a new law took effect banning what?",
+   "options": [
+    "Slavery in the northern states",
+    "Bringing enslaved Africans into the U.S.",
+    "Buying land from Native nations",
+    "Trade with Britain and France"
+   ],
+   "answer": 1,
+   "explain": "The Constitution let Congress ban the slave trade from 1808, and it did; slavery inside the country continued."
+  },
+  {
+   "id": "ea2-0118",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "By the 1840s, which crop was the South's most valuable export?",
+   "options": [
+    "Tobacco",
+    "Rice",
+    "Sugar",
+    "Cotton"
+   ],
+   "answer": 3,
+   "explain": "Cotton grown by enslaved people was the nation's leading export, and the South was called the land of 'King Cotton.'"
+  },
+  {
+   "id": "ea2-0119",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "library-of-congress",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Columbus's 1492 voyage from Spain crossed which ocean?",
+   "options": [
+    "The Atlantic",
+    "The Pacific",
+    "The Indian",
+    "The Arctic"
+   ],
+   "answer": 0,
+   "explain": "Columbus left Spain in August 1492, stopped in the Canary Islands, then crossed the Atlantic in about five weeks, reaching the Caribbean in October."
+  },
+  {
+   "id": "ea2-0120",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "peopling"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which European country colonized Brazil?",
+   "options": [
+    "Spain",
+    "France",
+    "Portugal",
+    "The Netherlands"
+   ],
+   "answer": 2,
+   "explain": "Pedro Alvares Cabral claimed Brazil for Portugal in 1500, which is why Brazilians speak Portuguese."
+  },
+  {
+   "id": "ea2-0121",
+   "period": 2,
+   "themes": [
+    "america-world",
+    "peopling"
+   ],
+   "stops": [
+    "library-of-congress",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Quebec and Montreal were founded by settlers from which country?",
+   "options": [
+    "Spain",
+    "The Netherlands",
+    "England",
+    "France"
+   ],
+   "answer": 3,
+   "explain": "Quebec (1608) and Montreal (1642) were the main towns of New France."
+  },
+  {
+   "id": "ea2-0122",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which European country colonized most of Mexico, Central America and South America?",
+   "options": [
+    "Portugal",
+    "Spain",
+    "France",
+    "England"
+   ],
+   "answer": 1,
+   "explain": "Spain built a huge empire in the Americas in the 1500s, and Spanish is still the main language across most of the region."
+  },
+  {
+   "id": "ea2-0124",
+   "period": 1,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Pueblo peoples of the Southwest built homes from sun-dried clay bricks called what?",
+   "options": [
+    "Adobe",
+    "Sod",
+    "Granite",
+    "Thatch"
+   ],
+   "answer": 0,
+   "explain": "Adobe bricks of mud and straw kept homes cool in the desert heat; Taos Pueblo is still lived in today."
+  },
+  {
+   "id": "ea2-0125",
+   "period": 1,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Inuit hunters of the Arctic sometimes built temporary shelters from snow blocks. What are these called?",
+   "options": [
+    "Igloos",
+    "Tipis",
+    "Wigwams",
+    "Hogans"
+   ],
+   "answer": 0,
+   "explain": "Igloos were used mainly in the central Canadian Arctic as winter hunting shelters."
+  },
+  {
+   "id": "ea2-0126",
+   "period": 1,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Many Algonquian peoples of the Northeast lived in dome-shaped homes of bent saplings and bark called what?",
+   "options": [
+    "Igloos",
+    "Pueblos",
+    "Wigwams",
+    "Tipis"
+   ],
+   "answer": 2,
+   "explain": "A wigwam's frame of bent poles was covered with bark or mats woven from reeds."
+  },
+  {
+   "id": "ea2-0127",
+   "period": 1,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Which sport, still played today, was first played by Native nations of the Northeast and Great Lakes?",
+   "options": [
+    "Baseball",
+    "Lacrosse",
+    "Football",
+    "Basketball"
+   ],
+   "answer": 1,
+   "explain": "Native peoples played stickball games like lacrosse long before Europeans arrived, sometimes with hundreds of players."
+  },
+  {
+   "id": "ea2-0129",
+   "period": 2,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Williamsburg was the capital of which colony for most of the 1700s?",
+   "options": [
+    "Maryland",
+    "North Carolina",
+    "Virginia",
+    "Pennsylvania"
+   ],
+   "answer": 2,
+   "explain": "Williamsburg replaced Jamestown as Virginia's capital in 1699; Richmond took over in 1780."
+  },
+  {
+   "id": "ea2-0130",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "pentagon",
+    "arlington-cemetery"
+   ],
+   "difficulty": 2,
+   "q": "Which South Carolina militia leader was nicknamed 'the Swamp Fox'?",
+   "options": [
+    "Francis Marion",
+    "Nathanael Greene",
+    "Daniel Morgan",
+    "Henry Knox"
+   ],
+   "answer": 0,
+   "explain": "Francis Marion struck British troops by surprise and then vanished into the swamps."
+  },
+  {
+   "id": "ea2-0131",
+   "period": 3,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "Before his military career, what work did young George Washington do?",
+   "options": [
+    "Printer",
+    "Blacksmith",
+    "Lawyer",
+    "Surveyor"
+   ],
+   "answer": 3,
+   "explain": "Washington became a licensed surveyor at 17 and mapped land in western Virginia."
+  },
+  {
+   "id": "ea2-0132",
+   "period": 3,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Abigail Adams was married to which president?",
+   "options": [
+    "John Quincy Adams",
+    "John Adams",
+    "Thomas Jefferson",
+    "James Madison"
+   ],
+   "answer": 1,
+   "explain": "Abigail and John Adams wrote more than 1,100 letters to each other; John Quincy Adams was their son."
+  },
+  {
+   "id": "ea2-0133",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Paine, author of Common Sense, was born in which country?",
+   "options": [
+    "Scotland",
+    "England",
+    "France",
+    "Ireland"
+   ],
+   "answer": 1,
+   "explain": "Thomas Paine arrived in Philadelphia from England in late 1774, little more than a year before he published Common Sense in January 1776."
+  },
+  {
+   "id": "ea2-0134",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "The signed Declaration of Independence at the National Archives is written on what?",
+   "options": [
+    "Papyrus",
+    "Silk",
+    "Copper",
+    "Parchment"
+   ],
+   "answer": 3,
+   "explain": "The official signed copy was handwritten on parchment, made from animal skin, and has faded over time."
+  },
+  {
+   "id": "ea2-0135",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "The U.S. Constitution is the world's oldest what still in use?",
+   "options": [
+    "Written national constitution",
+    "Democratic monarchy",
+    "Unwritten legal code",
+    "Parliamentary charter"
+   ],
+   "answer": 0,
+   "explain": "The Constitution took effect in 1789 and is the oldest written national constitution still in force."
+  },
+  {
+   "id": "ea2-0136",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "capitol-rotunda"
+   ],
+   "difficulty": 2,
+   "q": "Which branch of government does Article I of the Constitution create?",
+   "options": [
+    "The executive branch",
+    "The judicial branch",
+    "The legislative branch",
+    "The military branch"
+   ],
+   "answer": 2,
+   "explain": "Article I creates Congress and lists its powers, a sign of how important the framers thought it was."
+  },
+  {
+   "id": "ea2-0137",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Treaties with other nations must be approved by a two-thirds vote of which body?",
+   "options": [
+    "The House",
+    "The Supreme Court",
+    "The cabinet",
+    "The Senate"
+   ],
+   "answer": 3,
+   "explain": "The president makes treaties, but two-thirds of the senators present must approve them."
+  },
+  {
+   "id": "ea2-0139",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Under the Constitution, which part of the government has the power to coin money?",
+   "options": [
+    "The states",
+    "The Supreme Court",
+    "Congress",
+    "Private banks"
+   ],
+   "answer": 2,
+   "explain": "Article I gives Congress the power to coin money and regulate its value."
+  },
+  {
+   "id": "ea2-0140",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "How often does the Constitution require a census, or count of the population?",
+   "options": [
+    "Every ten years",
+    "Every four years",
+    "Every five years",
+    "Every twenty years"
+   ],
+   "answer": 0,
+   "explain": "The first census was taken in 1790, and the count is used to share out House seats."
+  },
+  {
+   "id": "ea2-0141",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "The presidential oath in Article II promises to 'preserve, protect and defend' what?",
+   "options": [
+    "The Constitution of the United States",
+    "The flag of the United States",
+    "The borders of the United States",
+    "The people of the United States"
+   ],
+   "answer": 0,
+   "explain": "Every president takes the same oath, which is written word for word in the Constitution."
+  },
+  {
+   "id": "ea2-0143",
+   "period": 3,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 2,
+   "q": "The first U.S. Mint opened in 1792 in which city?",
+   "options": [
+    "New York City",
+    "Philadelphia",
+    "Boston",
+    "Washington, D.C."
+   ],
+   "answer": 1,
+   "explain": "Philadelphia was the capital in 1792, and the Mint there is still making coins."
+  },
+  {
+   "id": "ea2-0145",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 2,
+   "q": "Which achievement did Thomas Jefferson leave off the tombstone he designed for himself?",
+   "options": [
+    "Writing the Declaration",
+    "Founding the University of Virginia",
+    "Serving as president",
+    "Writing Virginia's religious freedom law"
+   ],
+   "answer": 2,
+   "explain": "Jefferson asked to be remembered for the Declaration, the Virginia Statute for Religious Freedom and the University of Virginia."
+  },
+  {
+   "id": "ea2-0146",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Besides politics, Thomas Jefferson was skilled in which field, designing his own home and a university campus?",
+   "options": [
+    "Architecture",
+    "Shipbuilding",
+    "Medicine",
+    "Portrait painting"
+   ],
+   "answer": 0,
+   "explain": "Jefferson designed Monticello and the University of Virginia, using classical styles from Rome and Greece."
+  },
+  {
+   "id": "ea2-0147",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "national-archives"
+   ],
+   "difficulty": 2,
+   "q": "About how old was Thomas Jefferson when he wrote the Declaration of Independence?",
+   "options": [
+    "23",
+    "53",
+    "70",
+    "33"
+   ],
+   "answer": 3,
+   "explain": "Jefferson was born in April 1743, so he was 33 when he drafted the Declaration in June 1776."
+  },
+  {
+   "id": "ea2-0148",
+   "period": 4,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "pentagon"
+   ],
+   "difficulty": 2,
+   "q": "President Jefferson sent the young U.S. Navy to fight pirates from which region?",
+   "options": [
+    "The Caribbean",
+    "North Africa",
+    "China",
+    "Ireland"
+   ],
+   "answer": 1,
+   "explain": "In the First Barbary War (1801-1805), the U.S. fought North African states that seized American ships, including Tripoli."
+  },
+  {
+   "id": "ea2-0149",
+   "period": 4,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "national-cathedral",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1816, Richard Allen founded which church, the first independent Black denomination in the United States?",
+   "options": [
+    "The Southern Baptist Convention",
+    "The African Methodist Episcopal Church",
+    "The Church of the Brethren",
+    "The Presbyterian Church"
+   ],
+   "answer": 1,
+   "explain": "Richard Allen, a formerly enslaved Philadelphian, became the first bishop of the AME Church."
+  },
+  {
+   "id": "ea2-0150",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "In Washington Irving's story, Rip Van Winkle falls asleep for how many years?",
+   "options": [
+    "5",
+    "50",
+    "100",
+    "20"
+   ],
+   "answer": 3,
+   "explain": "Rip sleeps for 20 years in the Catskill Mountains and wakes to find the Revolution has come and gone."
+  },
+  {
+   "id": "ea2-0151",
+   "period": 4,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Lewis and Clark began their journey in 1804 near which city?",
+   "options": [
+    "St. Louis",
+    "Chicago",
+    "New Orleans",
+    "Pittsburgh"
+   ],
+   "answer": 0,
+   "explain": "The expedition left Camp Dubois near St. Louis in May 1804 and headed up the Missouri River."
+  },
+  {
+   "id": "ea2-0152",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1839, Charles Goodyear found a way to make which material stronger and more useful?",
+   "options": [
+    "Steel",
+    "Glass",
+    "Rubber",
+    "Cotton"
+   ],
+   "answer": 2,
+   "explain": "Goodyear's vulcanization made rubber hold its shape in heat and cold; the tire company was later named for him."
+  },
+  {
+   "id": "ea2-0153",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The short-lived Bear Flag Republic of 1846 was in which present-day state?",
+   "options": [
+    "Texas",
+    "Oregon",
+    "Colorado",
+    "California"
+   ],
+   "answer": 3,
+   "explain": "American settlers rebelled against Mexican rule in 1846; California's state flag still shows the bear."
+  }
+ ]
+}

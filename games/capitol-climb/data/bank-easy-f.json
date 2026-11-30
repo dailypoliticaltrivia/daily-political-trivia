@@ -1,0 +1,3200 @@
+{
+ "bank": "easy-f",
+ "questions": [
+  {
+   "id": "ef-0001",
+   "period": 1,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which grain, first grown by Native peoples in Mexico thousands of years ago, became a staple food across the Americas?",
+   "options": [
+    "Corn",
+    "Barley",
+    "Oats",
+    "Rye"
+   ],
+   "answer": 0,
+   "explain": "Native farmers in Mexico bred corn (maize) from a wild grass, and it spread north and south to become a staple across the Americas."
+  },
+  {
+   "id": "ef-0002",
+   "period": 1,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which Native American crop, first grown in the Andes of South America, became a major food in Europe and Ireland?",
+   "options": [
+    "The carrot",
+    "The potato",
+    "The onion",
+    "The cabbage"
+   ],
+   "answer": 1,
+   "explain": "The potato was first grown in the Andes and was carried to Europe by the Spanish in the 1500s, where it became a staple food."
+  },
+  {
+   "id": "ef-0003",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Plymouth Rock in Massachusetts is traditionally pointed to as the landing place of which group?",
+   "options": [
+    "The Vikings",
+    "The Puritans of Boston",
+    "The Pilgrims",
+    "The Jamestown settlers"
+   ],
+   "answer": 2,
+   "explain": "Tradition holds that the Pilgrims stepped ashore at Plymouth Rock in 1620, though records from the time do not mention the rock."
+  },
+  {
+   "id": "ef-0004",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Squanto, who helped the Pilgrims survive, taught them to grow which crop?",
+   "options": [
+    "Tobacco",
+    "Rice",
+    "Wheat",
+    "Corn"
+   ],
+   "answer": 3,
+   "explain": "Squanto (Tisquantum), a Patuxet man, showed the Pilgrims how to plant corn, fertilizing it with fish."
+  },
+  {
+   "id": "ef-0005",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which invention of Benjamin Franklin protects buildings by safely guiding a strike into the ground?",
+   "options": [
+    "The weather vane",
+    "The lightning rod",
+    "The storm cellar",
+    "The fire escape"
+   ],
+   "answer": 1,
+   "explain": "Franklin invented the lightning rod in the 1750s. A pointed metal rod on the roof carries a strike safely down to the earth."
+  },
+  {
+   "id": "ef-0006",
+   "period": 3,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "What are the three colors of the American flag?",
+   "options": [
+    "Red, white and green",
+    "Blue, white and gold",
+    "Red, blue and gold",
+    "Red, white and blue"
+   ],
+   "answer": 3,
+   "explain": "The flag is red, white and blue: 13 red and white stripes and a blue field holding white stars."
+  },
+  {
+   "id": "ef-0007",
+   "period": 3,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "What popular nickname is often given to the American flag?",
+   "options": [
+    "Old Glory",
+    "Old Ironsides",
+    "Big Ben",
+    "Lady Liberty"
+   ],
+   "answer": 0,
+   "explain": "Old Glory is a nickname for the flag, taken from a flag owned by sea captain William Driver in the 1800s."
+  },
+  {
+   "id": "ef-0008",
+   "period": 3,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "washington-monument",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which nighttime tradition is most closely tied to Fourth of July celebrations?",
+   "options": [
+    "Lighting candles in windows",
+    "Carving pumpkins",
+    "Fireworks displays",
+    "Dropping a lit ball"
+   ],
+   "answer": 2,
+   "explain": "Fireworks have marked Independence Day since the first anniversary in 1777, when Philadelphia lit up the sky."
+  },
+  {
+   "id": "ef-0009",
+   "period": 3,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Flag Day, observed every June 14, marks the anniversary of what?",
+   "options": [
+    "Congress adopting the flag in 1777",
+    "The first flag on the Moon",
+    "The flag reaching 50 stars",
+    "Francis Scott Key's poem"
+   ],
+   "answer": 0,
+   "explain": "On June 14, 1777, the Continental Congress resolved that the flag would have 13 stripes and 13 stars."
+  },
+  {
+   "id": "ef-0011",
+   "period": 3,
+   "themes": [
+    "environment-geography",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What is the main food of the bald eagle?",
+   "options": [
+    "Grass",
+    "Berries",
+    "Fish",
+    "Insects"
+   ],
+   "answer": 2,
+   "explain": "Bald eagles live near water and eat mostly fish, which they snatch from the surface with their talons."
+  },
+  {
+   "id": "ef-0012",
+   "period": 3,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Which agency makes the coins Americans use every day?",
+   "options": [
+    "The Postal Service",
+    "The Federal Trade Commission",
+    "The Census Bureau",
+    "The U.S. Mint"
+   ],
+   "answer": 3,
+   "explain": "Congress created the U.S. Mint in 1792. It makes coins, while the Bureau of Engraving and Printing makes paper money."
+  },
+  {
+   "id": "ef-0013",
+   "period": 3,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "The U.S. dollar, made official money by the Coinage Act of 1792, is divided into how many cents?",
+   "options": [
+    "10",
+    "100",
+    "12",
+    "1,000"
+   ],
+   "answer": 1,
+   "explain": "The Coinage Act of 1792 set up a decimal money system, with 100 cents to the dollar."
+  },
+  {
+   "id": "ef-0015",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "In what year did the great rush of gold seekers reach California, giving its miners the nickname \"forty-niners\"?",
+   "options": [
+    "1849",
+    "1812",
+    "1865",
+    "1898"
+   ],
+   "answer": 0,
+   "explain": "Gold was found at Sutter's Mill in January 1848, and the great rush of fortune seekers came in 1849."
+  },
+  {
+   "id": "ef-0016",
+   "period": 4,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which nickname for the United States government, a bearded man in a star-spangled hat, became popular after the War of 1812?",
+   "options": [
+    "John Bull",
+    "Brother Jonathan",
+    "Uncle Sam",
+    "Johnny Reb"
+   ],
+   "answer": 2,
+   "explain": "Uncle Sam began as a nickname around the War of 1812, possibly from \"U.S.\" stamped on army supplies."
+  },
+  {
+   "id": "ef-0017",
+   "period": 4,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Who wrote the 1850 novel The Scarlet Letter, set in Puritan Boston?",
+   "options": [
+    "Nathaniel Hawthorne",
+    "Herman Melville",
+    "Mark Twain",
+    "Jack London"
+   ],
+   "answer": 0,
+   "explain": "Nathaniel Hawthorne's The Scarlet Letter follows Hester Prynne, forced to wear a red letter A in Puritan Massachusetts."
+  },
+  {
+   "id": "ef-0018",
+   "period": 5,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which novel by Herman Melville tells of Captain Ahab's hunt for a great white whale?",
+   "options": [
+    "Treasure Island",
+    "Moby-Dick",
+    "The Old Man and the Sea",
+    "Robinson Crusoe"
+   ],
+   "answer": 1,
+   "explain": "Herman Melville published Moby-Dick in 1851. Captain Ahab hunts the whale that took his leg."
+  },
+  {
+   "id": "ef-0019",
+   "period": 5,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Louisa May Alcott's 1868 novel Little Women follows which family of four sisters?",
+   "options": [
+    "The Bennet sisters",
+    "The Ingalls sisters",
+    "The March sisters",
+    "The Bronte sisters"
+   ],
+   "answer": 2,
+   "explain": "Little Women follows Meg, Jo, Beth and Amy March in Massachusetts during the Civil War."
+  },
+  {
+   "id": "ef-0021",
+   "period": 5,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What invention ended the Pony Express in 1861 by carrying messages coast to coast in moments?",
+   "options": [
+    "The transcontinental railroad",
+    "The transcontinental telegraph",
+    "The telephone",
+    "Airmail"
+   ],
+   "answer": 1,
+   "explain": "The telegraph line linking the coasts was finished in October 1861, and the Pony Express shut down two days later."
+  },
+  {
+   "id": "ef-0022",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "arlington-cemetery",
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Memorial Day honors which group of Americans?",
+   "options": [
+    "All living military veterans",
+    "Former presidents of the nation",
+    "Workers who built the nation",
+    "Service members who died in military service"
+   ],
+   "answer": 3,
+   "explain": "Memorial Day honors those who died serving in the armed forces. Veterans Day, in November, honors all who have served."
+  },
+  {
+   "id": "ef-0023",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "In which month is Memorial Day observed?",
+   "options": [
+    "May",
+    "June",
+    "July",
+    "November"
+   ],
+   "answer": 0,
+   "explain": "Since 1971 Memorial Day has fallen on the last Monday in May, which also marks the unofficial start of summer."
+  },
+  {
+   "id": "ef-0024",
+   "period": 6,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Old Faithful, a famous geyser that erupts on a regular schedule, is in which national park?",
+   "options": [
+    "Yosemite",
+    "Grand Canyon",
+    "Yellowstone",
+    "Everglades"
+   ],
+   "answer": 2,
+   "explain": "Old Faithful in Yellowstone National Park shoots hot water high into the air roughly every hour and a half."
+  },
+  {
+   "id": "ef-0025",
+   "period": 6,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Grand Canyon is in which state?",
+   "options": [
+    "Arizona",
+    "Utah",
+    "Colorado",
+    "New Mexico"
+   ],
+   "answer": 0,
+   "explain": "The Grand Canyon lies in northern Arizona and became a national park in 1919."
+  },
+  {
+   "id": "ef-0026",
+   "period": 6,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which river carved the Grand Canyon over millions of years?",
+   "options": [
+    "The Mississippi River",
+    "The Colorado River",
+    "The Missouri River",
+    "The Rio Grande"
+   ],
+   "answer": 1,
+   "explain": "The Colorado River cut the canyon, which is more than a mile deep in places."
+  },
+  {
+   "id": "ef-0027",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Which bridge, opened in 1883, connected Brooklyn and Manhattan across the East River?",
+   "options": [
+    "The Golden Gate Bridge",
+    "The George Washington Bridge",
+    "The Brooklyn Bridge",
+    "The Verrazzano Bridge"
+   ],
+   "answer": 2,
+   "explain": "The Brooklyn Bridge opened in 1883 and was then the longest suspension bridge in the world."
+  },
+  {
+   "id": "ef-0028",
+   "period": 6,
+   "themes": [
+    "america-world",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What does the Statue of Liberty hold high in her raised right hand?",
+   "options": [
+    "A sword",
+    "A scroll",
+    "A flag",
+    "A torch"
+   ],
+   "answer": 3,
+   "explain": "Lady Liberty raises a torch in her right hand and holds a tablet inscribed July 4, 1776, in her left."
+  },
+  {
+   "id": "ef-0029",
+   "period": 6,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Statue of Liberty stands on an island in the harbor of which city?",
+   "options": [
+    "Boston",
+    "New York City",
+    "Philadelphia",
+    "Baltimore"
+   ],
+   "answer": 1,
+   "explain": "The statue stands on Liberty Island in New York Harbor, near Ellis Island."
+  },
+  {
+   "id": "ef-0030",
+   "period": 6,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Why is the Statue of Liberty green today?",
+   "options": [
+    "It was painted green in 1950",
+    "It was cast from green glass",
+    "Moss grows on its stone",
+    "Its copper skin weathered over time"
+   ],
+   "answer": 3,
+   "explain": "The statue was a shiny copper color in 1886. Weather slowly formed a green coating called a patina, which also protects the metal."
+  },
+  {
+   "id": "ef-0031",
+   "period": 6,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which French engineer, later famous for a tower in Paris, designed the inner iron frame of the Statue of Liberty?",
+   "options": [
+    "Gustave Eiffel",
+    "Louis Pasteur",
+    "Jules Verne",
+    "Claude Monet"
+   ],
+   "answer": 0,
+   "explain": "Gustave Eiffel designed the statue's iron skeleton, while sculptor Frederic Auguste Bartholdi designed its outer copper form."
+  },
+  {
+   "id": "ef-0032",
+   "period": 6,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "What animal, popularized by cartoonist Thomas Nast, is the symbol of the Republican Party?",
+   "options": [
+    "The donkey",
+    "The eagle",
+    "The elephant",
+    "The bear"
+   ],
+   "answer": 2,
+   "explain": "Thomas Nast's cartoons in the 1870s made the elephant the Republican symbol."
+  },
+  {
+   "id": "ef-0033",
+   "period": 6,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "What animal is the traditional symbol of the Democratic Party?",
+   "options": [
+    "The donkey",
+    "The elephant",
+    "The bull",
+    "The fox"
+   ],
+   "answer": 0,
+   "explain": "The donkey has stood for the Democrats since the 1800s, and Thomas Nast's cartoons helped make it stick."
+  },
+  {
+   "id": "ef-0034",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which sport did James Naismith invent in 1891 using a soccer ball and two peach baskets?",
+   "options": [
+    "Volleyball",
+    "Basketball",
+    "Football",
+    "Hockey"
+   ],
+   "answer": 1,
+   "explain": "Naismith, a gym teacher in Springfield, Massachusetts, invented basketball as an indoor winter game."
+  },
+  {
+   "id": "ef-0035",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which sport has long been called America's \"national pastime\"?",
+   "options": [
+    "Football",
+    "Basketball",
+    "Baseball",
+    "Golf"
+   ],
+   "answer": 2,
+   "explain": "Baseball grew popular in the 1800s and was called the national pastime as early as the 1850s."
+  },
+  {
+   "id": "ef-0036",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Kentucky Derby, run every year since 1875, is a famous what?",
+   "options": [
+    "Car race",
+    "Boat race",
+    "Foot race",
+    "Horse race"
+   ],
+   "answer": 3,
+   "explain": "The Kentucky Derby at Churchill Downs in Louisville is usually held on the first Saturday in May and is the oldest continuously held major sporting event in the country."
+  },
+  {
+   "id": "ef-0037",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Levi Strauss became famous for selling which sturdy clothing, patented in 1873, to miners and workers in the West?",
+   "options": [
+    "Leather boots",
+    "Blue jeans",
+    "Cowboy hats",
+    "Wool coats"
+   ],
+   "answer": 1,
+   "explain": "Levi Strauss and tailor Jacob Davis patented riveted denim work pants in 1873, the first blue jeans."
+  },
+  {
+   "id": "ef-0038",
+   "period": 6,
+   "themes": [
+    "environment-geography",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Arbor Day, first held in Nebraska in 1872, encourages people to do what?",
+   "options": [
+    "Clean up rivers",
+    "Visit national parks",
+    "Recycle paper",
+    "Plant trees"
+   ],
+   "answer": 3,
+   "explain": "J. Sterling Morton started Arbor Day in Nebraska in 1872, and about a million trees were planted that first day."
+  },
+  {
+   "id": "ef-0039",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "In American folklore, Paul Bunyan was a giant who worked as what?",
+   "options": [
+    "A lumberjack",
+    "A sailor",
+    "A blacksmith",
+    "A miner"
+   ],
+   "answer": 0,
+   "explain": "Paul Bunyan is a tall-tale giant lumberjack, often shown with his companion Babe the Blue Ox."
+  },
+  {
+   "id": "ef-0040",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Edison's laboratory was in Menlo Park in which state?",
+   "options": [
+    "New York",
+    "Ohio",
+    "New Jersey",
+    "Michigan"
+   ],
+   "answer": 2,
+   "explain": "Edison opened his Menlo Park, New Jersey, lab in 1876. It was the first lab built to churn out inventions."
+  },
+  {
+   "id": "ef-0041",
+   "period": 7,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city was largely destroyed by an earthquake and the fires that followed in 1906?",
+   "options": [
+    "San Francisco",
+    "Los Angeles",
+    "Seattle",
+    "Chicago"
+   ],
+   "answer": 0,
+   "explain": "The April 1906 earthquake and fires destroyed much of San Francisco and killed about 3,000 people."
+  },
+  {
+   "id": "ef-0042",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which yearly New York City event, begun in 1924, features giant balloons floating down the street on Thanksgiving morning?",
+   "options": [
+    "The Tournament of Roses",
+    "The Macy's parade",
+    "The St. Patrick's Day parade",
+    "Mardi Gras"
+   ],
+   "answer": 1,
+   "explain": "The Macy's Thanksgiving Day Parade began in 1924, and its giant character balloons first appeared in 1927."
+  },
+  {
+   "id": "ef-0043",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Indianapolis 500, first held in 1911, is a famous race for what?",
+   "options": [
+    "Horses",
+    "Bicycles",
+    "Cars",
+    "Runners"
+   ],
+   "answer": 2,
+   "explain": "The Indianapolis 500 is a 500-mile auto race run each May at the Indianapolis Motor Speedway."
+  },
+  {
+   "id": "ef-0044",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which superhero, from the planet Krypton, first appeared in comic books in 1938?",
+   "options": [
+    "Batman",
+    "Spider-Man",
+    "Captain America",
+    "Superman"
+   ],
+   "answer": 3,
+   "explain": "Superman, created by Jerry Siegel and Joe Shuster, debuted in Action Comics No. 1 in 1938."
+  },
+  {
+   "id": "ef-0045",
+   "period": 7,
+   "themes": [
+    "environment-geography",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which cartoon animal has warned Americans to prevent wildfires since 1944?",
+   "options": [
+    "Woodsy Owl",
+    "Smokey Bear",
+    "Yogi Bear",
+    "McGruff the Dog"
+   ],
+   "answer": 1,
+   "explain": "The U.S. Forest Service created Smokey Bear in 1944, and his 1947 slogan \"Only you can prevent forest fires\" was updated to \"wildfires\" in 2001."
+  },
+  {
+   "id": "ef-0046",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What is the color of the Golden Gate Bridge called?",
+   "options": [
+    "Fire Engine Red",
+    "Golden Yellow",
+    "Navy Blue",
+    "International Orange"
+   ],
+   "answer": 3,
+   "explain": "The bridge is painted International Orange, chosen because it stands out in fog and blends with the hills."
+  },
+  {
+   "id": "ef-0047",
+   "period": 7,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "In 1937, Amelia Earhart vanished over which ocean while trying to fly around the world?",
+   "options": [
+    "The Pacific",
+    "The Atlantic",
+    "The Indian",
+    "The Arctic"
+   ],
+   "answer": 0,
+   "explain": "Earhart and navigator Fred Noonan disappeared near Howland Island in the Pacific on July 2, 1937."
+  },
+  {
+   "id": "ef-0048",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Route 66, the famous highway opened in 1926, ran from Chicago to which city?",
+   "options": [
+    "Denver",
+    "Dallas",
+    "Los Angeles",
+    "Seattle"
+   ],
+   "answer": 2,
+   "explain": "Route 66 ran about 2,400 miles from Chicago to Los Angeles and became a symbol of the open road."
+  },
+  {
+   "id": "ef-0049",
+   "period": 7,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Fort Knox in Kentucky is famous for storing large amounts of what?",
+   "options": [
+    "Gold",
+    "Oil",
+    "Paper money",
+    "Grain"
+   ],
+   "answer": 0,
+   "explain": "The Treasury's Bullion Depository at Fort Knox, opened in 1937, holds a large share of the nation's gold reserves."
+  },
+  {
+   "id": "ef-0051",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "In 1947, test pilot Chuck Yeager became the first person to fly faster than what?",
+   "options": [
+    "The speed of light",
+    "A rocket to the Moon",
+    "The speed of sound",
+    "A satellite in orbit"
+   ],
+   "answer": 2,
+   "explain": "Yeager broke the sound barrier in the Bell X-1 in October 1947. The plane is now at the National Air and Space Museum."
+  },
+  {
+   "id": "ef-0052",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "What does NASA, created in 1958, stand for?",
+   "options": [
+    "National Air and Sky Association",
+    "North American Space Agency",
+    "National Astronaut Science Academy",
+    "National Aeronautics and Space Administration"
+   ],
+   "answer": 3,
+   "explain": "Congress created the National Aeronautics and Space Administration in 1958 after Sputnik."
+  },
+  {
+   "id": "ef-0053",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "What did the Apollo 11 astronauts leave standing on the Moon in 1969?",
+   "options": [
+    "A small house",
+    "An American flag",
+    "A statue of an eagle",
+    "A golden spike"
+   ],
+   "answer": 1,
+   "explain": "Armstrong and Aldrin planted an American flag near their lander, the Eagle, at Tranquility Base."
+  },
+  {
+   "id": "ef-0055",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Disneyland, Walt Disney's first theme park, opened in 1955 in which state?",
+   "options": [
+    "California",
+    "Florida",
+    "Texas",
+    "New York"
+   ],
+   "answer": 0,
+   "explain": "Disneyland opened in Anaheim, California, in July 1955. Walt Disney World in Florida followed in 1971."
+  },
+  {
+   "id": "ef-0056",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Motown Records, home of the Supremes and Stevie Wonder, was founded in which city?",
+   "options": [
+    "Chicago",
+    "Memphis",
+    "Detroit",
+    "Atlanta"
+   ],
+   "answer": 2,
+   "explain": "Berry Gordy founded Motown in Detroit, the \"Motor City,\" in 1959."
+  },
+  {
+   "id": "ef-0057",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city is famous as the home of country music and the Grand Ole Opry?",
+   "options": [
+    "Nashville",
+    "Austin",
+    "New Orleans",
+    "Memphis"
+   ],
+   "answer": 0,
+   "explain": "Nashville, Tennessee, home of the Grand Ole Opry radio show since 1925, is nicknamed Music City."
+  },
+  {
+   "id": "ef-0058",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Super Bowl, first played in 1967, is the championship game of which sport?",
+   "options": [
+    "Baseball",
+    "Football",
+    "Basketball",
+    "Hockey"
+   ],
+   "answer": 1,
+   "explain": "The Super Bowl decides the National Football League champion and is the most watched TV broadcast of the year."
+  },
+  {
+   "id": "ef-0059",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which author wrote To Kill a Mockingbird, the 1960 novel about lawyer Atticus Finch?",
+   "options": [
+    "Toni Morrison",
+    "John Steinbeck",
+    "Harper Lee",
+    "Maya Angelou"
+   ],
+   "answer": 2,
+   "explain": "Harper Lee's To Kill a Mockingbird won the Pulitzer Prize in 1961."
+  },
+  {
+   "id": "ef-0060",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Dr. Seuss wrote which 1957 children's book about a mischievous cat on a rainy day?",
+   "options": [
+    "Where the Wild Things Are",
+    "Goodnight Moon",
+    "Charlotte's Web",
+    "The Cat in the Hat"
+   ],
+   "answer": 3,
+   "explain": "Dr. Seuss (Theodor Geisel) wrote The Cat in the Hat using just a couple hundred easy words for beginning readers."
+  },
+  {
+   "id": "ef-0061",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "What do the 50 stars on the American flag represent?",
+   "options": [
+    "The first 50 years",
+    "The 50 states",
+    "The 50 signers of the Declaration",
+    "The 50 largest cities"
+   ],
+   "answer": 1,
+   "explain": "Each white star stands for one state. The current 50-star flag was adopted on July 4, 1960."
+  },
+  {
+   "id": "ef-0062",
+   "period": 8,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "The 50th star on the American flag was added for which state?",
+   "options": [
+    "Alaska",
+    "Arizona",
+    "Puerto Rico",
+    "Hawaii"
+   ],
+   "answer": 3,
+   "explain": "Hawaii became the 50th state in August 1959, and the 50-star flag became official on July 4, 1960."
+  },
+  {
+   "id": "ef-0063",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "At a military funeral, the flag that covered the casket is folded and given to whom?",
+   "options": [
+    "The family of the deceased",
+    "The cemetery director",
+    "The local mayor",
+    "The oldest soldier present"
+   ],
+   "answer": 0,
+   "explain": "The flag is folded into a triangle by an honor guard and presented to the next of kin."
+  },
+  {
+   "id": "ef-0064",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The giant pandas that came to the National Zoo in Washington in 1972 were a gift from which country?",
+   "options": [
+    "Japan",
+    "India",
+    "China",
+    "Russia"
+   ],
+   "answer": 2,
+   "explain": "China sent two giant pandas to the National Zoo in 1972, after President Nixon's visit to China."
+  },
+  {
+   "id": "ef-0065",
+   "period": 8,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Gateway Arch, finished in 1965, stands in which city?",
+   "options": [
+    "St. Louis",
+    "Chicago",
+    "Kansas City",
+    "Omaha"
+   ],
+   "answer": 0,
+   "explain": "The 630-foot Gateway Arch in St. Louis honors the city's role as the gateway to the West."
+  },
+  {
+   "id": "ef-0066",
+   "period": 8,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Gateway Arch in St. Louis is a monument to what?",
+   "options": [
+    "The Gold Rush",
+    "Westward expansion",
+    "The Civil War",
+    "The Wright brothers"
+   ],
+   "answer": 1,
+   "explain": "The arch is part of Gateway Arch National Park, honoring St. Louis as the starting point for pioneers heading west."
+  },
+  {
+   "id": "ef-0067",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which 1977 science fiction movie featured Luke Skywalker, Princess Leia and Darth Vader?",
+   "options": [
+    "Star Trek",
+    "Close Encounters",
+    "Star Wars",
+    "Alien"
+   ],
+   "answer": 2,
+   "explain": "George Lucas's Star Wars (1977) became one of the highest-grossing films of all time."
+  },
+  {
+   "id": "ef-0068",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which children's TV show, first aired in 1969, is set on a city street with Big Bird and the Muppets?",
+   "options": [
+    "Mister Rogers' Neighborhood",
+    "Captain Kangaroo",
+    "The Electric Company",
+    "Sesame Street"
+   ],
+   "answer": 3,
+   "explain": "Sesame Street premiered on public television in November 1969 to help young children get ready for school."
+  },
+  {
+   "id": "ef-0069",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which music style was born at block parties in the Bronx, New York, in the 1970s?",
+   "options": [
+    "Bluegrass",
+    "Hip-hop",
+    "Disco",
+    "Swing"
+   ],
+   "answer": 1,
+   "explain": "DJs like Kool Herc started hip-hop at Bronx parties in the 1970s, and it became a worldwide style."
+  },
+  {
+   "id": "ef-0071",
+   "period": 9,
+   "themes": [
+    "environment-geography",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "In 2016, which animal was named the national mammal of the United States?",
+   "options": [
+    "The bison",
+    "The grizzly bear",
+    "The bald eagle",
+    "The gray wolf"
+   ],
+   "answer": 0,
+   "explain": "The National Bison Legacy Act of 2016 made the American bison the national mammal."
+  },
+  {
+   "id": "ef-0072",
+   "period": 9,
+   "themes": [
+    "identity",
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Many states and cities now observe which day on the second Monday of October, alongside or instead of Columbus Day?",
+   "options": [
+    "Native Heritage Day",
+    "First Nations Day",
+    "Indigenous Peoples' Day",
+    "Discovery Day"
+   ],
+   "answer": 2,
+   "explain": "Indigenous Peoples' Day honors Native Americans and their history, and in 2021 it was first recognized by a presidential proclamation."
+  },
+  {
+   "id": "ef-0073",
+   "period": 9,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In which month is Juneteenth celebrated?",
+   "options": [
+    "June",
+    "July",
+    "January",
+    "April"
+   ],
+   "answer": 0,
+   "explain": "Juneteenth, June 19, marks the day in 1865 when news of freedom reached enslaved people in Galveston, Texas."
+  },
+  {
+   "id": "ef-0074",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which musical by Lin-Manuel Miranda, a hit on Broadway in 2015, tells the life of a Founding Father through hip-hop?",
+   "options": [
+    "Rent",
+    "Hamilton",
+    "Wicked",
+    "Les Miserables"
+   ],
+   "answer": 1,
+   "explain": "Hamilton tells the life of Alexander Hamilton, the first treasury secretary, and won 11 Tony Awards in 2016."
+  },
+  {
+   "id": "ef-0075",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city's Times Square is famous for dropping a lit ball at midnight on New Year's Eve?",
+   "options": [
+    "Chicago",
+    "Las Vegas",
+    "New York City",
+    "Boston"
+   ],
+   "answer": 2,
+   "explain": "The ball has dropped in Times Square in New York City every New Year's Eve since 1907, except for 1942 and 1943."
+  },
+  {
+   "id": "ef-0076",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "On Groundhog Day, February 2, what is the groundhog said to predict?",
+   "options": [
+    "How much rain spring will bring",
+    "Whether crops will grow well",
+    "How hot summer will be",
+    "How much longer winter will last"
+   ],
+   "answer": 3,
+   "explain": "By tradition, if the groundhog sees its shadow, six more weeks of winter follow. The most famous is in Punxsutawney, Pennsylvania."
+  },
+  {
+   "id": "ef-0077",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "When reciting the Pledge of Allegiance, people traditionally face what?",
+   "options": [
+    "The Capitol",
+    "The flag",
+    "The east",
+    "A copy of the Constitution"
+   ],
+   "answer": 1,
+   "explain": "The flag code says to face the flag, stand at attention and place the right hand over the heart."
+  },
+  {
+   "id": "ef-0078",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "According to the U.S. flag code, the flag should never be allowed to do what?",
+   "options": [
+    "Fly at night",
+    "Fly in the rain",
+    "Fly beside a state flag",
+    "Touch the ground"
+   ],
+   "answer": 3,
+   "explain": "The flag code says the flag should never touch the ground. A flag can fly at night if it is lit."
+  },
+  {
+   "id": "ef-0079",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Michael Jordan won six championships with the Chicago Bulls in which sport?",
+   "options": [
+    "Basketball",
+    "Baseball",
+    "Football",
+    "Hockey"
+   ],
+   "answer": 0,
+   "explain": "Michael Jordan led the Chicago Bulls to NBA titles in 1991-93 and 1996-98."
+  },
+  {
+   "id": "ef-0080",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In the 1990s, what did the letters \"www\" at the start of web addresses stand for?",
+   "options": [
+    "Wide World Window",
+    "Web Writing Wire",
+    "World Wide Web",
+    "World Web Works"
+   ],
+   "answer": 2,
+   "explain": "The World Wide Web, invented by Tim Berners-Lee in 1989, made the internet easy to browse with linked pages."
+  },
+  {
+   "id": "ef-0081",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "NASA's rovers Spirit, Opportunity, Curiosity and Perseverance have explored which planet?",
+   "options": [
+    "Mars",
+    "Venus",
+    "Jupiter",
+    "Mercury"
+   ],
+   "answer": 0,
+   "explain": "NASA has landed rovers on Mars since 1997, and the four named here since 2004, studying its rocks for signs of ancient water and life."
+  },
+  {
+   "id": "ef-0083",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Thanksgiving falls on which day of the week?",
+   "options": [
+    "Monday",
+    "Friday",
+    "Thursday",
+    "Sunday"
+   ],
+   "answer": 2,
+   "explain": "Since a 1941 law, Thanksgiving has been the fourth Thursday in November."
+  },
+  {
+   "id": "ef-0084",
+   "period": 6,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Labor Day falls in which month?",
+   "options": [
+    "May",
+    "August",
+    "October",
+    "September"
+   ],
+   "answer": 3,
+   "explain": "Labor Day is the first Monday in September and often marks the unofficial end of summer."
+  },
+  {
+   "id": "ef-0085",
+   "period": 3,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "At the start of many American sporting events, what song is traditionally sung?",
+   "options": [
+    "Yankee Doodle",
+    "The national anthem",
+    "Happy Birthday",
+    "Auld Lang Syne"
+   ],
+   "answer": 1,
+   "explain": "\"The Star-Spangled Banner\" has opened ballgames since at least the 1918 World Series and became the national anthem in 1931."
+  },
+  {
+   "id": "ef-0086",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which Mark Twain hero floats down the Mississippi River on a raft with Jim, a man escaping slavery?",
+   "options": [
+    "Oliver Twist",
+    "Ichabod Crane",
+    "Rip Van Winkle",
+    "Huckleberry Finn"
+   ],
+   "answer": 3,
+   "explain": "In Adventures of Huckleberry Finn (1884), Huck and Jim drift down the Mississippi on a raft."
+  },
+  {
+   "id": "ef-0087",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which small device, first sold in 1954, let teenagers carry music anywhere and helped spread rock and roll?",
+   "options": [
+    "The transistor radio",
+    "The CD player",
+    "The iPod",
+    "The cassette Walkman"
+   ],
+   "answer": 0,
+   "explain": "The first pocket transistor radio, the Regency TR-1, went on sale in 1954."
+  },
+  {
+   "id": "ef-0088",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What did millions of American homes add in the 1920s that let families hear news, music and ball games live?",
+   "options": [
+    "A television",
+    "A telephone answering machine",
+    "A radio",
+    "A record player"
+   ],
+   "answer": 2,
+   "explain": "Commercial radio began in 1920, and by 1930 about 40 percent of American households had a set."
+  },
+  {
+   "id": "ef-0089",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which online company, started by Jeff Bezos in 1994, began by selling books?",
+   "options": [
+    "Amazon",
+    "eBay",
+    "Netflix",
+    "Google"
+   ],
+   "answer": 0,
+   "explain": "Amazon started as an online bookstore in Seattle and grew into one of the largest retailers in the world."
+  },
+  {
+   "id": "ef-0090",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which company, founded in 1998 by two Stanford students, became the most-used internet search engine?",
+   "options": [
+    "Yahoo",
+    "Google",
+    "Facebook",
+    "Microsoft"
+   ],
+   "answer": 1,
+   "explain": "Larry Page and Sergey Brin founded Google in 1998, and \"to google\" became a verb."
+  },
+  {
+   "id": "ef-0092",
+   "period": 7,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The National World War II Memorial, opened in 2004, stands on which part of Washington?",
+   "options": [
+    "Capitol Hill",
+    "Arlington Ridge",
+    "Georgetown",
+    "The National Mall"
+   ],
+   "answer": 3,
+   "explain": "The WWII Memorial sits on the National Mall between the Washington Monument and the Lincoln Memorial."
+  },
+  {
+   "id": "ef-0093",
+   "period": 4,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "library-of-congress",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "The Library of Congress was rebuilt after the British burned the Capitol in 1814 by buying whose large book collection?",
+   "options": [
+    "Benjamin Franklin's",
+    "Thomas Jefferson's",
+    "John Hancock's",
+    "Noah Webster's"
+   ],
+   "answer": 1,
+   "explain": "In 1815 Congress bought Jefferson's library of about 6,500 books to replace the collection lost in the fire."
+  },
+  {
+   "id": "ef-0094",
+   "period": 3,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which three founding documents are displayed in the Rotunda of the National Archives?",
+   "options": [
+    "Mayflower Compact, Magna Carta and Constitution",
+    "Declaration, Federalist Papers and Treaty of Paris",
+    "Bill of Rights, Emancipation Proclamation and Monroe Doctrine",
+    "Declaration, Constitution and Bill of Rights"
+   ],
+   "answer": 3,
+   "explain": "The National Archives displays the Charters of Freedom: the Declaration of Independence, the Constitution and the Bill of Rights."
+  },
+  {
+   "id": "ef-0095",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1984 and 1996 Summer Olympics were held in which two American cities?",
+   "options": [
+    "Los Angeles and Atlanta",
+    "New York and Chicago",
+    "Boston and Miami",
+    "Seattle and Denver"
+   ],
+   "answer": 0,
+   "explain": "Los Angeles hosted the 1984 Summer Games and Atlanta hosted the 1996 Summer Games."
+  },
+  {
+   "id": "ef-0096",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "New York's 1930 Chrysler Building, with its shiny steel spire, is a famous example of which design style?",
+   "options": [
+    "Gothic",
+    "Colonial",
+    "Art Deco",
+    "Victorian"
+   ],
+   "answer": 2,
+   "explain": "The 1930 Chrysler Building is a landmark of Art Deco, with a stainless steel crown of stacked arches."
+  },
+  {
+   "id": "ef-0097",
+   "period": 7,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which waterfalls on the New York-Ontario border became a famous honeymoon spot?",
+   "options": [
+    "Niagara Falls",
+    "Yosemite Falls",
+    "Multnomah Falls",
+    "Angel Falls"
+   ],
+   "answer": 0,
+   "explain": "Niagara Falls on the U.S.-Canada border has drawn honeymooners and tourists since the 1800s."
+  },
+  {
+   "id": "ef-0098",
+   "period": 8,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which national park in Florida protects a vast \"river of grass\" wetland?",
+   "options": [
+    "Yellowstone",
+    "The Everglades",
+    "The Smoky Mountains",
+    "Acadia"
+   ],
+   "answer": 1,
+   "explain": "Everglades National Park, established in 1947, protects subtropical wetlands home to alligators and wading birds."
+  },
+  {
+   "id": "ef-0099",
+   "period": 6,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Giant sequoias and coast redwoods, the world's largest and tallest trees, grow mainly in which state?",
+   "options": [
+    "Oregon",
+    "Washington",
+    "California",
+    "Montana"
+   ],
+   "answer": 2,
+   "explain": "Giant sequoias grow on California's Sierra Nevada slopes, and coast redwoods along the northern California coast."
+  },
+  {
+   "id": "ef-0100",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which musician, known for Thriller, the best-selling album of all time, was called the \"King of Pop\"?",
+   "options": [
+    "Prince",
+    "Stevie Wonder",
+    "Lionel Richie",
+    "Michael Jackson"
+   ],
+   "answer": 3,
+   "explain": "Michael Jackson's 1982 album Thriller became the best-selling album ever."
+  },
+  {
+   "id": "ef-0101",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Space Needle, built for a 1962 World's Fair, is a landmark of which city?",
+   "options": [
+    "Portland",
+    "Seattle",
+    "Denver",
+    "Minneapolis"
+   ],
+   "answer": 1,
+   "explain": "Seattle built the 605-foot Space Needle for the Century 21 Exposition, its 1962 World's Fair."
+  },
+  {
+   "id": "ef-0102",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city is most famous for its Mardi Gras parades?",
+   "options": [
+    "Miami",
+    "Memphis",
+    "Houston",
+    "New Orleans"
+   ],
+   "answer": 3,
+   "explain": "New Orleans has held Mardi Gras parades for well over a century, with floats, masks and thrown beads."
+  },
+  {
+   "id": "ef-0103",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Mother's Day, made a national observance in 1914, falls in which month?",
+   "options": [
+    "May",
+    "June",
+    "March",
+    "April"
+   ],
+   "answer": 0,
+   "explain": "A 1914 law set Mother's Day on the second Sunday in May, after a campaign led by Anna Jarvis."
+  },
+  {
+   "id": "ef-0104",
+   "period": 6,
+   "themes": [
+    "america-world",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "What date is written on the tablet the Statue of Liberty holds?",
+   "options": [
+    "July 4, 1886",
+    "September 17, 1787",
+    "July 4, 1776",
+    "October 28, 1886"
+   ],
+   "answer": 2,
+   "explain": "The tablet in Lady Liberty's left hand is inscribed JULY IV MDCCLXXVI, the date of the Declaration of Independence."
+  },
+  {
+   "id": "ef-0105",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "peopling"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which author wrote the Little House books about her pioneer childhood on the frontier?",
+   "options": [
+    "Laura Ingalls Wilder",
+    "Willa Cather",
+    "Pearl S. Buck",
+    "Louisa May Alcott"
+   ],
+   "answer": 0,
+   "explain": "Laura Ingalls Wilder published Little House in the Big Woods in 1932 and wrote eight more books about her pioneer family."
+  },
+  {
+   "id": "ef-0106",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Andy Warhol's famous 1962 Pop Art paintings show cans of what food?",
+   "options": [
+    "Beans",
+    "Soup",
+    "Coffee",
+    "Peaches"
+   ],
+   "answer": 1,
+   "explain": "Warhol's 32 Campbell's Soup Cans paintings of 1962 helped launch Pop Art, which used everyday products as subjects."
+  },
+  {
+   "id": "ef-0107",
+   "period": 3,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Benjamin Franklin is credited with inventing bifocals, a kind of what?",
+   "options": [
+    "Hearing aid",
+    "Pocket watch",
+    "Eyeglasses",
+    "Telescope"
+   ],
+   "answer": 2,
+   "explain": "Bifocals have lenses split in two, for seeing near and far. Franklin described wearing his own pair in a 1785 letter."
+  },
+  {
+   "id": "ef-0108",
+   "period": 9,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What uniform number, worn by Jackie Robinson, has been retired by every Major League Baseball team?",
+   "options": [
+    "7",
+    "3",
+    "24",
+    "42"
+   ],
+   "answer": 3,
+   "explain": "In 1997, 50 years after Robinson broke the color barrier, baseball retired No. 42 for every team. Players all wear it on Jackie Robinson Day."
+  },
+  {
+   "id": "ef-0109",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Serena Williams won 23 Grand Slam singles titles in which sport?",
+   "options": [
+    "Golf",
+    "Tennis",
+    "Track",
+    "Swimming"
+   ],
+   "answer": 1,
+   "explain": "Serena Williams won 23 Grand Slam singles titles between 1999 and 2017, the most of any woman in the Open Era."
+  },
+  {
+   "id": "ef-0110",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Michael Phelps won a record 23 Olympic gold medals in which sport?",
+   "options": [
+    "Gymnastics",
+    "Diving",
+    "Rowing",
+    "Swimming"
+   ],
+   "answer": 3,
+   "explain": "Phelps won 28 Olympic medals, 23 of them gold, from 2004 to 2016, more than any other athlete."
+  },
+  {
+   "id": "ef-0111",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The National Baseball Hall of Fame, opened in 1939, is in Cooperstown in which state?",
+   "options": [
+    "New York",
+    "Ohio",
+    "Massachusetts",
+    "Pennsylvania"
+   ],
+   "answer": 0,
+   "explain": "The Hall of Fame opened in Cooperstown, New York, in 1939. Babe Ruth was one of its first five members."
+  },
+  {
+   "id": "ef-0112",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Kwanzaa, first celebrated in 1966, is a week-long holiday honoring what?",
+   "options": [
+    "The end of the Civil War",
+    "The founding of the NAACP",
+    "African American culture and heritage",
+    "The first Thanksgiving harvest"
+   ],
+   "answer": 2,
+   "explain": "Maulana Karenga created Kwanzaa in 1966. It runs from December 26 to January 1 and celebrates African heritage and values."
+  },
+  {
+   "id": "ef-0113",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Each December, the National Christmas Tree is lit near which building?",
+   "options": [
+    "The White House",
+    "The Capitol",
+    "The Pentagon",
+    "The Supreme Court"
+   ],
+   "answer": 0,
+   "explain": "The National Christmas Tree lighting began in 1923 and takes place on the Ellipse, just south of the White House."
+  },
+  {
+   "id": "ef-0114",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "On St. Patrick's Day, which city famously dyes its river green?",
+   "options": [
+    "Boston",
+    "Chicago",
+    "Pittsburgh",
+    "Cleveland"
+   ],
+   "answer": 1,
+   "explain": "Chicago has dyed the Chicago River green for St. Patrick's Day since 1962."
+  },
+  {
+   "id": "ef-0115",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Tournament of Roses Parade in Pasadena, California, is held on which holiday?",
+   "options": [
+    "Independence Day",
+    "Thanksgiving Day",
+    "New Year's Day",
+    "Memorial Day"
+   ],
+   "answer": 2,
+   "explain": "Pasadena first held the Rose Parade on New Year's Day 1890, and the Rose Bowl football game follows it."
+  },
+  {
+   "id": "ef-0116",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Elvis Presley's home, Graceland, is in which city?",
+   "options": [
+    "Nashville",
+    "Tupelo",
+    "New Orleans",
+    "Memphis"
+   ],
+   "answer": 3,
+   "explain": "Elvis bought Graceland in Memphis, Tennessee, in 1957. It is now a museum visited by hundreds of thousands each year."
+  },
+  {
+   "id": "ef-0117",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which singer was crowned the \"Queen of Soul\"?",
+   "options": [
+    "Diana Ross",
+    "Aretha Franklin",
+    "Ella Fitzgerald",
+    "Whitney Houston"
+   ],
+   "answer": 1,
+   "explain": "Aretha Franklin earned the title with hits like \"Respect\" (1967), and in 1987 she became the first woman in the Rock and Roll Hall of Fame."
+  },
+  {
+   "id": "ef-0118",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1974, Hank Aaron broke Babe Ruth's record for what?",
+   "options": [
+    "Career stolen bases",
+    "Most games played",
+    "Highest batting average",
+    "Career home runs"
+   ],
+   "answer": 3,
+   "explain": "Aaron hit his 715th home run on April 8, 1974, passing Babe Ruth, despite receiving hate mail and threats."
+  },
+  {
+   "id": "ef-0119",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In the 1973 \"Battle of the Sexes,\" Billie Jean King beat Bobby Riggs in which sport?",
+   "options": [
+    "Tennis",
+    "Golf",
+    "Bowling",
+    "Table tennis"
+   ],
+   "answer": 0,
+   "explain": "Billie Jean King beat Bobby Riggs in straight sets before an estimated 90 million TV viewers worldwide, a milestone for women in sports."
+  },
+  {
+   "id": "ef-0120",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Barbed wire, patented in the 1870s, changed the Great Plains by letting ranchers and farmers do what cheaply?",
+   "options": [
+    "Water their crops",
+    "Light their homes",
+    "Fence in their land",
+    "Ship their cattle"
+   ],
+   "answer": 2,
+   "explain": "Joseph Glidden patented a popular barbed wire in 1874. Cheap fencing ended much of the open range in the West."
+  },
+  {
+   "id": "ef-0121",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Lou Gehrig, who called himself \"the luckiest man on the face of the earth\" in a 1939 farewell speech, played for which team?",
+   "options": [
+    "The New York Yankees",
+    "The Boston Red Sox",
+    "The Chicago Cubs",
+    "The Brooklyn Dodgers"
+   ],
+   "answer": 0,
+   "explain": "Gehrig played first base for the Yankees from 1923 to 1939 and retired after being diagnosed with ALS."
+  },
+  {
+   "id": "ef-0122",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Wilma Rudolph, who overcame polio as a child, won three gold medals at the 1960 Olympics in which sport?",
+   "options": [
+    "Swimming",
+    "Track and field",
+    "Gymnastics",
+    "Figure skating"
+   ],
+   "answer": 1,
+   "explain": "At the 1960 Rome Olympics, Wilma Rudolph won the 100 meters, the 200 meters and the 4x100 relay."
+  },
+  {
+   "id": "ef-0123",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1975, Arthur Ashe became the first Black man to win the men's singles title at Wimbledon in which sport?",
+   "options": [
+    "Golf",
+    "Squash",
+    "Tennis",
+    "Badminton"
+   ],
+   "answer": 2,
+   "explain": "Arthur Ashe beat Jimmy Connors to win Wimbledon in 1975. He also won the first U.S. Open in 1968."
+  },
+  {
+   "id": "ef-0124",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1999, the U.S. women's national team won the World Cup before a huge crowd near Los Angeles in which sport?",
+   "options": [
+    "Basketball",
+    "Softball",
+    "Volleyball",
+    "Soccer"
+   ],
+   "answer": 3,
+   "explain": "The U.S. women beat China on penalty kicks at the Rose Bowl in July 1999, before more than 90,000 fans."
+  },
+  {
+   "id": "ef-0125",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Simone Biles, winner of many Olympic and world titles, is a star of which sport?",
+   "options": [
+    "Swimming",
+    "Gymnastics",
+    "Figure skating",
+    "Diving"
+   ],
+   "answer": 1,
+   "explain": "Simone Biles has won more world championship medals than any other gymnast, along with several Olympic gold medals."
+  },
+  {
+   "id": "ef-0126",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Tiger Woods won the Masters in 1997 at age 21, starting a famous career in which sport?",
+   "options": [
+    "Tennis",
+    "Baseball",
+    "Hockey",
+    "Golf"
+   ],
+   "answer": 3,
+   "explain": "Woods won the 1997 Masters by 12 strokes and went on to win 15 major golf championships."
+  },
+  {
+   "id": "ef-0127",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which writer told her own childhood story in the 1969 memoir I Know Why the Caged Bird Sings?",
+   "options": [
+    "Maya Angelou",
+    "Toni Morrison",
+    "Zora Neale Hurston",
+    "Alice Walker"
+   ],
+   "answer": 0,
+   "explain": "Maya Angelou's memoir describes growing up in Arkansas and California, and she later read a poem at a 1993 inauguration."
+  },
+  {
+   "id": "ef-0128",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which author wrote The Call of the Wild, the 1903 novel about a sled dog named Buck?",
+   "options": [
+    "Mark Twain",
+    "Bret Harte",
+    "Jack London",
+    "Stephen Crane"
+   ],
+   "answer": 2,
+   "explain": "Jack London set The Call of the Wild during the Klondike Gold Rush in Canada's Yukon, where he had gone looking for gold."
+  },
+  {
+   "id": "ef-0129",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "In E. B. White's 1952 book Charlotte's Web, what kind of animal is Charlotte?",
+   "options": [
+    "A spider",
+    "A pig",
+    "A goose",
+    "A rat"
+   ],
+   "answer": 0,
+   "explain": "Charlotte the spider saves her friend Wilbur the pig by weaving words like \"Some Pig\" into her web."
+  },
+  {
+   "id": "ef-0130",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which author wrote The Wonderful Wizard of Oz, the 1900 book about Dorothy and her trip down the yellow brick road?",
+   "options": [
+    "Lewis Carroll",
+    "L. Frank Baum",
+    "J. M. Barrie",
+    "Roald Dahl"
+   ],
+   "answer": 1,
+   "explain": "L. Frank Baum published The Wonderful Wizard of Oz in 1900, and it became the basis for the 1939 film."
+  },
+  {
+   "id": "ef-0131",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "In Mark Twain's novel, Tom Sawyer tricks his friends into doing which chore for him?",
+   "options": [
+    "Chopping firewood",
+    "Milking the cows",
+    "Whitewashing a fence",
+    "Sweeping the church"
+   ],
+   "answer": 2,
+   "explain": "In The Adventures of Tom Sawyer (1876), Tom makes painting the fence look like such fun that friends pay him to do it."
+  },
+  {
+   "id": "ef-0132",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Grant Wood's famous 1930 painting American Gothic shows a farmer holding what tool?",
+   "options": [
+    "A shovel",
+    "A rake",
+    "An axe",
+    "A pitchfork"
+   ],
+   "answer": 3,
+   "explain": "American Gothic shows a stern Iowa farmer with a pitchfork beside a woman, in front of a house with a Gothic window."
+  },
+  {
+   "id": "ef-0134",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Federal income tax returns are usually due on which date?",
+   "options": [
+    "January 1",
+    "July 4",
+    "December 31",
+    "April 15"
+   ],
+   "answer": 3,
+   "explain": "Since 1955, the usual deadline for filing federal income tax returns has been April 15."
+  },
+  {
+   "id": "ef-0135",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "pentagon",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Patriot Day, observed every September 11, remembers what?",
+   "options": [
+    "The 2001 terrorist attacks",
+    "The signing of the Constitution",
+    "The end of the Korean War",
+    "The founding of the Army"
+   ],
+   "answer": 0,
+   "explain": "Patriot Day honors the nearly 3,000 people killed in the attacks on New York, the Pentagon and Flight 93 on September 11, 2001."
+  },
+  {
+   "id": "ef-0136",
+   "period": 7,
+   "themes": [
+    "environment-geography",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which federal agency, created in 1916, runs places like Yellowstone and the Grand Canyon?",
+   "options": [
+    "The Forest Service",
+    "The Fish and Wildlife Service",
+    "The National Park Service",
+    "The Army Corps of Engineers"
+   ],
+   "answer": 2,
+   "explain": "The National Park Service was created in 1916 to manage the national parks and monuments for public enjoyment."
+  },
+  {
+   "id": "ef-0137",
+   "period": 6,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Naturalist John Muir is famous for helping protect which California valley, with its giant granite cliffs?",
+   "options": [
+    "Yosemite",
+    "Death Valley",
+    "Napa Valley",
+    "Sonoma Valley"
+   ],
+   "answer": 0,
+   "explain": "Muir's writing helped win Yosemite National Park in 1890. He founded the Sierra Club in 1892."
+  },
+  {
+   "id": "ef-0138",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Iditarod, held each March since 1973, is a long-distance race of what kind in Alaska?",
+   "options": [
+    "Snowmobile race",
+    "Sled dog race",
+    "Ski race",
+    "Kayak race"
+   ],
+   "answer": 1,
+   "explain": "Iditarod mushers and their dog teams race about 1,000 miles from near Anchorage to Nome."
+  },
+  {
+   "id": "ef-0140",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "ZIP codes, introduced in 1963, help the Postal Service do what?",
+   "options": [
+    "Count people for the census",
+    "Set prices for stamps",
+    "Draw voting districts",
+    "Sort and deliver mail faster"
+   ],
+   "answer": 3,
+   "explain": "The Zone Improvement Plan of 1963 gave each area a five-digit code so mail could be sorted quickly."
+  },
+  {
+   "id": "ef-0141",
+   "period": 3,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "How many points does each star on the American flag have?",
+   "options": [
+    "Six",
+    "Five",
+    "Four",
+    "Seven"
+   ],
+   "answer": 1,
+   "explain": "Every star on the flag is a white five-pointed star on a blue field."
+  },
+  {
+   "id": "ef-0142",
+   "period": 3,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "What color is the rectangle behind the stars on the American flag?",
+   "options": [
+    "Red",
+    "White",
+    "Gold",
+    "Blue"
+   ],
+   "answer": 3,
+   "explain": "The stars sit on a blue field, called the canton or union, in the flag's upper corner."
+  },
+  {
+   "id": "ef-0143",
+   "period": 3,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "On the Great Seal of the United States, the eagle holds an olive branch for peace and what for war?",
+   "options": [
+    "Arrows",
+    "A sword",
+    "A shield",
+    "A cannon"
+   ],
+   "answer": 0,
+   "explain": "The eagle clutches an olive branch with 13 leaves in one talon and 13 arrows in the other."
+  },
+  {
+   "id": "ef-0144",
+   "period": 9,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which flower was named the national floral emblem of the United States in 1986?",
+   "options": [
+    "The lily",
+    "The tulip",
+    "The rose",
+    "The daisy"
+   ],
+   "answer": 2,
+   "explain": "Congress named the rose the national flower in 1986."
+  },
+  {
+   "id": "ef-0145",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which songwriter, an immigrant from Russia, wrote \"God Bless America\"?",
+   "options": [
+    "Irving Berlin",
+    "George Gershwin",
+    "Cole Porter",
+    "John Philip Sousa"
+   ],
+   "answer": 0,
+   "explain": "Irving Berlin wrote \"God Bless America\" in 1918 and revised it in 1938, when Kate Smith made it famous."
+  },
+  {
+   "id": "ef-0146",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which folk singer wrote \"This Land Is Your Land\" in 1940?",
+   "options": [
+    "Pete Seeger",
+    "Woody Guthrie",
+    "Bob Dylan",
+    "Johnny Cash"
+   ],
+   "answer": 1,
+   "explain": "Woody Guthrie, who rode the rails during the Dust Bowl years, wrote \"This Land Is Your Land\" in 1940."
+  },
+  {
+   "id": "ef-0147",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What nickname is given to the Academy Awards, first presented in 1929?",
+   "options": [
+    "The Emmys",
+    "The Grammys",
+    "The Oscars",
+    "The Tonys"
+   ],
+   "answer": 2,
+   "explain": "The Academy Awards honor achievement in film, and the golden statuette has been called Oscar since the 1930s."
+  },
+  {
+   "id": "ef-0148",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Walt Disney World, which opened in 1971, is in which state?",
+   "options": [
+    "California",
+    "Texas",
+    "Georgia",
+    "Florida"
+   ],
+   "answer": 3,
+   "explain": "Walt Disney World opened near Orlando, Florida, in October 1971, 16 years after Disneyland."
+  },
+  {
+   "id": "ef-0149",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Little League World Series for young players is held each August in Williamsport in which state?",
+   "options": [
+    "Ohio",
+    "Pennsylvania",
+    "New York",
+    "Indiana"
+   ],
+   "answer": 1,
+   "explain": "Little League began in Williamsport, Pennsylvania, in 1939, and its World Series has been played there since 1947."
+  },
+  {
+   "id": "ef-0151",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Father's Day, made a permanent national holiday in 1972, falls in which month?",
+   "options": [
+    "May",
+    "July",
+    "August",
+    "June"
+   ],
+   "answer": 3,
+   "explain": "Father's Day falls on the third Sunday in June. A 1972 law made it a permanent national observance."
+  },
+  {
+   "id": "ef-0152",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city is nicknamed \"the Big Apple\"?",
+   "options": [
+    "Chicago",
+    "New York City",
+    "Boston",
+    "Philadelphia"
+   ],
+   "answer": 1,
+   "explain": "A sportswriter popularized \"the Big Apple\" for New York City in the 1920s, and a 1970s tourism campaign made it the city's best-known nickname."
+  },
+  {
+   "id": "ef-0153",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city is nicknamed \"the Windy City\"?",
+   "options": [
+    "Boston",
+    "Denver",
+    "Detroit",
+    "Chicago"
+   ],
+   "answer": 3,
+   "explain": "Chicago has been called the Windy City since at least the 1870s. The name may refer to its lake breezes or to its boastful promoters."
+  },
+  {
+   "id": "ef-0154",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Rock and Roll Hall of Fame, opened in 1995, is in which city?",
+   "options": [
+    "Memphis",
+    "Cleveland",
+    "Nashville",
+    "Detroit"
+   ],
+   "answer": 1,
+   "explain": "The Rock and Roll Hall of Fame and Museum opened on the shore of Lake Erie in Cleveland, Ohio, in 1995."
+  },
+  {
+   "id": "ef-0155",
+   "period": 5,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which large park in the middle of Manhattan, designed by Frederick Law Olmsted and Calvert Vaux, first opened in the late 1850s?",
+   "options": [
+    "Prospect Park",
+    "Golden Gate Park",
+    "Central Park",
+    "Fairmount Park"
+   ],
+   "answer": 2,
+   "explain": "Central Park was the first major landscaped public park in an American city. Its first section opened to the public in 1858."
+  },
+  {
+   "id": "ef-0156",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "NASA's Mission Control, which guides astronauts in flight, is in which Texas city?",
+   "options": [
+    "Dallas",
+    "Austin",
+    "San Antonio",
+    "Houston"
+   ],
+   "answer": 3,
+   "explain": "Since 1965, crewed flights have been run from the Johnson Space Center in Houston, which is why astronauts radio \"Houston\" from space."
+  },
+  {
+   "id": "ef-0157",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "NASA launched the Apollo Moon missions from the Kennedy Space Center in which state?",
+   "options": [
+    "California",
+    "Florida",
+    "Texas",
+    "New Mexico"
+   ],
+   "answer": 1,
+   "explain": "The Apollo Saturn V rockets lifted off from Launch Complex 39 at the Kennedy Space Center on Florida's Atlantic coast."
+  },
+  {
+   "id": "ef-0158",
+   "period": 4,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which state is nicknamed the Lone Star State, after the single star on its flag?",
+   "options": [
+    "Alaska",
+    "Arizona",
+    "Texas",
+    "Nevada"
+   ],
+   "answer": 2,
+   "explain": "Texas flew a flag with a single star as an independent republic from 1836 to 1845, and its state flag keeps the lone star."
+  },
+  {
+   "id": "ef-0159",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which Nevada city, which boomed after the 1930s, is famous for its casinos and the neon-lit Strip?",
+   "options": [
+    "Reno",
+    "Carson City",
+    "Henderson",
+    "Las Vegas"
+   ],
+   "answer": 3,
+   "explain": "Nevada legalized casino gambling in 1931, and Las Vegas grew from a railroad town into a world-famous resort city."
+  },
+  {
+   "id": "ef-0160",
+   "period": 5,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which state is nicknamed the Golden State?",
+   "options": [
+    "California",
+    "Colorado",
+    "Nevada",
+    "Arizona"
+   ],
+   "answer": 0,
+   "explain": "California's nickname recalls the 1849 Gold Rush and its golden poppies. It became the official state nickname in 1968."
+  },
+  {
+   "id": "ef-0161",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Grammy Awards, first presented in 1959, honor achievement in which field?",
+   "options": [
+    "Film",
+    "Music",
+    "Television",
+    "Theater"
+   ],
+   "answer": 1,
+   "explain": "The Recording Academy has given Grammy Awards for music since 1959. The Oscars cover film, the Emmys television and the Tonys theater."
+  }
+ ]
+}

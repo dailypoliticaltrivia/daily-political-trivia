@@ -1,0 +1,3163 @@
+{
+ "bank": "easy-e",
+ "questions": [
+  {
+   "id": "ee-0001",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "washington-monument",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Mount Vernon, George Washington's plantation home, is in which state?",
+   "options": [
+    "Virginia",
+    "Maryland",
+    "Pennsylvania",
+    "New York"
+   ],
+   "answer": 0,
+   "explain": "Mount Vernon sits on the Potomac River in Virginia, a short trip south of Washington, D.C."
+  },
+  {
+   "id": "ee-0002",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "washington-monument",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president set a two-term tradition by stepping down after eight years in office?",
+   "options": [
+    "Thomas Jefferson",
+    "James Madison",
+    "George Washington",
+    "John Adams"
+   ],
+   "answer": 2,
+   "explain": "Washington retired in 1797 after two terms, a custom that held until FDR and became law with the 22nd Amendment in 1951."
+  },
+  {
+   "id": "ee-0003",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "washington-monument",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Before he was president, George Washington commanded which army?",
+   "options": [
+    "The British Army",
+    "The Continental Army",
+    "The Union Army",
+    "The French Army"
+   ],
+   "answer": 1,
+   "explain": "The Second Continental Congress chose Washington to command the Continental Army in 1775."
+  },
+  {
+   "id": "ee-0004",
+   "period": 3,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "washington-monument",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which is the only U.S. state named after a president?",
+   "options": [
+    "Virginia",
+    "Georgia",
+    "Maryland",
+    "Washington"
+   ],
+   "answer": 3,
+   "explain": "Washington State honors George Washington. Virginia was named for Elizabeth I, Georgia for George II and Maryland for Queen Henrietta Maria."
+  },
+  {
+   "id": "ee-0005",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "washington-monument",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "The nation's capital city, the District of Columbia, is named partly after which president?",
+   "options": [
+    "John Adams",
+    "Thomas Jefferson",
+    "James Madison",
+    "George Washington"
+   ],
+   "answer": 3,
+   "explain": "The city was named Washington after the first president, who chose the site on the Potomac River."
+  },
+  {
+   "id": "ee-0006",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "washington-monument",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which president never belonged to a political party?",
+   "options": [
+    "John Adams",
+    "George Washington",
+    "Thomas Jefferson",
+    "Andrew Jackson"
+   ],
+   "answer": 1,
+   "explain": "Washington stayed above party politics and warned against the dangers of political factions in his Farewell Address."
+  },
+  {
+   "id": "ee-0007",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "washington-monument",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Presidents' Day, a federal holiday that grew out of Washington's birthday, falls in which month?",
+   "options": [
+    "February",
+    "January",
+    "July",
+    "November"
+   ],
+   "answer": 0,
+   "explain": "Washington was born on February 22, 1732, and the holiday is now held on the third Monday in February."
+  },
+  {
+   "id": "ee-0008",
+   "period": 3,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "George Washington's home at Mount Vernon overlooks which river?",
+   "options": [
+    "The Hudson",
+    "The Delaware",
+    "The Potomac",
+    "The Ohio"
+   ],
+   "answer": 2,
+   "explain": "Mount Vernon sits on a bluff above the Potomac River, the same river that runs past Washington, D.C."
+  },
+  {
+   "id": "ee-0009",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who served as vice president under John Adams?",
+   "options": [
+    "Alexander Hamilton",
+    "Aaron Burr",
+    "Thomas Jefferson",
+    "James Madison"
+   ],
+   "answer": 2,
+   "explain": "Under the original rules, the runner-up became vice president, so Adams's rival Jefferson served as his vice president from 1797 to 1801."
+  },
+  {
+   "id": "ee-0010",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "treasury",
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Jefferson's home, Monticello, is pictured on the back of which coin?",
+   "options": [
+    "The nickel",
+    "The penny",
+    "The dime",
+    "The quarter"
+   ],
+   "answer": 0,
+   "explain": "The Jefferson nickel, first issued in 1938, shows Jefferson on the front and Monticello on the back."
+  },
+  {
+   "id": "ee-0011",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "america-world"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which explorers did President Jefferson send west to explore the Louisiana Purchase?",
+   "options": [
+    "Daniel Boone and Davy Crockett",
+    "Zebulon Pike and John Fremont",
+    "Hernando de Soto and Coronado",
+    "Lewis and Clark"
+   ],
+   "answer": 3,
+   "explain": "Meriwether Lewis and William Clark led the Corps of Discovery from 1804 to 1806, reaching the Pacific Ocean."
+  },
+  {
+   "id": "ee-0012",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which two former presidents both died on July 4, 1826, the 50th anniversary of the Declaration?",
+   "options": [
+    "George Washington and John Adams",
+    "John Adams and Thomas Jefferson",
+    "Thomas Jefferson and James Madison",
+    "James Monroe and John Adams"
+   ],
+   "answer": 1,
+   "explain": "Adams and Jefferson, old allies and rivals, died hours apart on the Declaration's 50th birthday."
+  },
+  {
+   "id": "ee-0013",
+   "period": 4,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which president's 1823 doctrine warned European powers not to start new colonies in the Americas?",
+   "options": [
+    "James Monroe",
+    "James Madison",
+    "John Quincy Adams",
+    "Andrew Jackson"
+   ],
+   "answer": 0,
+   "explain": "The Monroe Doctrine became a lasting principle of U.S. foreign policy toward the Western Hemisphere."
+  },
+  {
+   "id": "ee-0014",
+   "period": 4,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Before he was president, Andrew Jackson became a hero by winning which 1815 battle?",
+   "options": [
+    "The Battle of Yorktown",
+    "The Battle of Gettysburg",
+    "The Battle of New Orleans",
+    "The Battle of Bunker Hill"
+   ],
+   "answer": 2,
+   "explain": "Jackson's troops defeated a British army at New Orleans in January 1815, making him a national hero."
+  },
+  {
+   "id": "ee-0015",
+   "period": 4,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1840 campaign slogan 'Tippecanoe and Tyler Too' helped elect which president?",
+   "options": [
+    "Martin Van Buren",
+    "William Henry Harrison",
+    "Andrew Jackson",
+    "Zachary Taylor"
+   ],
+   "answer": 1,
+   "explain": "'Tippecanoe' was Harrison's nickname from his 1811 victory over Tecumseh's confederacy at Tippecanoe, and John Tyler was his running mate."
+  },
+  {
+   "id": "ee-0016",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which general and future president was nicknamed 'Old Rough and Ready'?",
+   "options": [
+    "Andrew Jackson",
+    "Ulysses S. Grant",
+    "Winfield Scott",
+    "Zachary Taylor"
+   ],
+   "answer": 3,
+   "explain": "Zachary Taylor won fame in the Mexican-American War and was elected president in 1848."
+  },
+  {
+   "id": "ee-0017",
+   "period": 5,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "lincoln-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who was Abraham Lincoln's wife?",
+   "options": [
+    "Mary Ann Lincoln",
+    "Sarah Bush Lincoln",
+    "Nancy Hanks Lincoln",
+    "Mary Todd Lincoln"
+   ],
+   "answer": 3,
+   "explain": "Mary Todd married Lincoln in 1842 in Springfield, Illinois. Nancy Hanks was his mother and Sarah Bush his stepmother."
+  },
+  {
+   "id": "ee-0018",
+   "period": 5,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "lincoln-memorial",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which president began a famous 1863 speech with the words 'Four score and seven years ago'?",
+   "options": [
+    "Ulysses S. Grant",
+    "Abraham Lincoln",
+    "Andrew Johnson",
+    "James Buchanan"
+   ],
+   "answer": 1,
+   "explain": "Lincoln opened the Gettysburg Address with those words, meaning 87 years since 1776."
+  },
+  {
+   "id": "ee-0019",
+   "period": 5,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "lincoln-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who is the tallest president in U.S. history, at about 6 feet 4 inches?",
+   "options": [
+    "Abraham Lincoln",
+    "George Washington",
+    "Thomas Jefferson",
+    "James Madison"
+   ],
+   "answer": 0,
+   "explain": "Lincoln stood about 6 feet 4 inches and is generally listed as the tallest president. Madison, at about 5 feet 4, was the shortest."
+  },
+  {
+   "id": "ee-0020",
+   "period": 5,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "lincoln-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which president was nicknamed 'The Rail-Splitter' for chopping wood into fence rails as a young man?",
+   "options": [
+    "Andrew Jackson",
+    "Ulysses S. Grant",
+    "Abraham Lincoln",
+    "Andrew Johnson"
+   ],
+   "answer": 2,
+   "explain": "Supporters used the 'Rail-Splitter' nickname in 1860 to stress Lincoln's frontier roots and hard work."
+  },
+  {
+   "id": "ee-0021",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "lincoln-memorial",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which leader warned in 1858 that 'a house divided against itself cannot stand'?",
+   "options": [
+    "Frederick Douglass",
+    "Jefferson Davis",
+    "Abraham Lincoln",
+    "Stephen Douglas"
+   ],
+   "answer": 2,
+   "explain": "Lincoln used the biblical line in 1858 to argue the nation could not stay half slave and half free."
+  },
+  {
+   "id": "ee-0022",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "lincoln-memorial",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Which president ended his Second Inaugural Address calling for 'malice toward none' and 'charity for all'?",
+   "options": [
+    "Abraham Lincoln",
+    "Ulysses S. Grant",
+    "Andrew Johnson",
+    "Rutherford B. Hayes"
+   ],
+   "answer": 0,
+   "explain": "Lincoln gave that address on March 4, 1865, about six weeks before he was assassinated."
+  },
+  {
+   "id": "ee-0023",
+   "period": 5,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Whose portrait is on the fifty-dollar bill?",
+   "options": [
+    "Andrew Jackson",
+    "Benjamin Franklin",
+    "Abraham Lincoln",
+    "Ulysses S. Grant"
+   ],
+   "answer": 3,
+   "explain": "Ulysses S. Grant, the Union general and 18th president, has been on the $50 bill since 1913."
+  },
+  {
+   "id": "ee-0024",
+   "period": 6,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "How many U.S. presidents have been assassinated?",
+   "options": [
+    "Two",
+    "Four",
+    "Three",
+    "Five"
+   ],
+   "answer": 1,
+   "explain": "Lincoln (1865), Garfield (1881), McKinley (1901) and Kennedy (1963) were all killed in office."
+  },
+  {
+   "id": "ee-0025",
+   "period": 7,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Mount Rushmore shows George Washington, Thomas Jefferson, Abraham Lincoln and which other president?",
+   "options": [
+    "Theodore Roosevelt",
+    "Franklin D. Roosevelt",
+    "Andrew Jackson",
+    "Ulysses S. Grant"
+   ],
+   "answer": 0,
+   "explain": "Sculptor Gutzon Borglum chose Theodore Roosevelt to stand for the nation's growth and conservation."
+  },
+  {
+   "id": "ee-0026",
+   "period": 7,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which president, a famous conservationist, protected about 230 million acres of public land?",
+   "options": [
+    "Woodrow Wilson",
+    "William Howard Taft",
+    "Theodore Roosevelt",
+    "Calvin Coolidge"
+   ],
+   "answer": 2,
+   "explain": "Theodore Roosevelt set aside national forests, parks, monuments and bird refuges across the country."
+  },
+  {
+   "id": "ee-0027",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who was the youngest person ever to become president, at age 42?",
+   "options": [
+    "John F. Kennedy",
+    "Theodore Roosevelt",
+    "Bill Clinton",
+    "Ulysses S. Grant"
+   ],
+   "answer": 1,
+   "explain": "Theodore Roosevelt took office at 42 in 1901 after McKinley was killed. John F. Kennedy was the youngest elected, at 43."
+  },
+  {
+   "id": "ee-0028",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which president proposed the League of Nations after World War I?",
+   "options": [
+    "Theodore Roosevelt",
+    "Warren G. Harding",
+    "Herbert Hoover",
+    "Woodrow Wilson"
+   ],
+   "answer": 3,
+   "explain": "Wilson made the League part of his Fourteen Points, but the Senate refused to let the U.S. join."
+  },
+  {
+   "id": "ee-0029",
+   "period": 7,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The giant dam on the Colorado River, finished in 1936, is named after which president?",
+   "options": [
+    "Calvin Coolidge",
+    "Franklin D. Roosevelt",
+    "Woodrow Wilson",
+    "Herbert Hoover"
+   ],
+   "answer": 3,
+   "explain": "Hoover Dam, on the Arizona-Nevada border, was named for Herbert Hoover, who helped work out the water deal behind it."
+  },
+  {
+   "id": "ee-0030",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president told Americans in 1933 that 'the only thing we have to fear is fear itself'?",
+   "options": [
+    "Herbert Hoover",
+    "Franklin D. Roosevelt",
+    "Harry S. Truman",
+    "Woodrow Wilson"
+   ],
+   "answer": 1,
+   "explain": "FDR said it in his first inaugural address, during the worst of the Great Depression. The line is carved at his memorial."
+  },
+  {
+   "id": "ee-0031",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "wwii-memorial",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Which president called the Pearl Harbor attack 'a date which will live in infamy'?",
+   "options": [
+    "Franklin D. Roosevelt",
+    "Harry S. Truman",
+    "Dwight D. Eisenhower",
+    "Herbert Hoover"
+   ],
+   "answer": 0,
+   "explain": "FDR asked Congress to declare war on Japan on December 8, 1941, the day after the attack."
+  },
+  {
+   "id": "ee-0032",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury",
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Whose portrait has appeared on the dime since 1946?",
+   "options": [
+    "Thomas Jefferson",
+    "John F. Kennedy",
+    "Franklin D. Roosevelt",
+    "Theodore Roosevelt"
+   ],
+   "answer": 2,
+   "explain": "The Roosevelt dime came out in 1946, the year after FDR died. He had helped found the March of Dimes."
+  },
+  {
+   "id": "ee-0033",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president signed the Social Security Act in 1935?",
+   "options": [
+    "Herbert Hoover",
+    "Harry S. Truman",
+    "Franklin D. Roosevelt",
+    "Calvin Coolidge"
+   ],
+   "answer": 2,
+   "explain": "Social Security, part of FDR's New Deal, created old-age pensions and unemployment insurance."
+  },
+  {
+   "id": "ee-0034",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1912, Theodore Roosevelt ran for president again for a new party nicknamed after which animal?",
+   "options": [
+    "The bull moose",
+    "The elephant",
+    "The donkey",
+    "The bald eagle"
+   ],
+   "answer": 0,
+   "explain": "Roosevelt said he felt 'as strong as a bull moose,' and the Progressive Party took the nickname. He came in second."
+  },
+  {
+   "id": "ee-0035",
+   "period": 7,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "white-house",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Which president pushed to build the Panama Canal, which opened in 1914?",
+   "options": [
+    "William McKinley",
+    "Woodrow Wilson",
+    "Grover Cleveland",
+    "Theodore Roosevelt"
+   ],
+   "answer": 3,
+   "explain": "Theodore Roosevelt backed Panama's independence in 1903 and began U.S. construction of the canal in 1904."
+  },
+  {
+   "id": "ee-0036",
+   "period": 7,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "First Lady Eleanor Roosevelt was the niece of which president?",
+   "options": [
+    "Woodrow Wilson",
+    "Theodore Roosevelt",
+    "William McKinley",
+    "Grover Cleveland"
+   ],
+   "answer": 1,
+   "explain": "Eleanor's father, Elliott, was Theodore Roosevelt's brother. She married her distant cousin Franklin in 1905."
+  },
+  {
+   "id": "ee-0037",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president spoke to Americans over the radio in informal talks called 'fireside chats'?",
+   "options": [
+    "Franklin D. Roosevelt",
+    "Herbert Hoover",
+    "Calvin Coolidge",
+    "Harry S. Truman"
+   ],
+   "answer": 0,
+   "explain": "FDR gave about 30 fireside chats from 1933 to 1944, explaining the New Deal and the war."
+  },
+  {
+   "id": "ee-0038",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president kept a sign on his desk reading 'The buck stops here'?",
+   "options": [
+    "Dwight D. Eisenhower",
+    "John F. Kennedy",
+    "Harry S. Truman",
+    "Franklin D. Roosevelt"
+   ],
+   "answer": 2,
+   "explain": "Truman's desk sign meant the president cannot pass responsibility on to anyone else."
+  },
+  {
+   "id": "ee-0039",
+   "period": 8,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "President Harry Truman came from which state?",
+   "options": [
+    "Kansas",
+    "Missouri",
+    "Ohio",
+    "Texas"
+   ],
+   "answer": 1,
+   "explain": "Truman grew up in Independence, Missouri, and served as a U.S. senator from Missouri before becoming vice president."
+  },
+  {
+   "id": "ee-0040",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which president's campaign used the famous slogan 'I Like Ike'?",
+   "options": [
+    "Harry S. Truman",
+    "Richard Nixon",
+    "Gerald Ford",
+    "Dwight D. Eisenhower"
+   ],
+   "answer": 3,
+   "explain": "'Ike' was Dwight Eisenhower's lifelong nickname, and 'I Like Ike' helped him win in 1952 and 1956."
+  },
+  {
+   "id": "ee-0041",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which First Lady led a restoration of the White House and gave a televised tour of it in 1962?",
+   "options": [
+    "Lady Bird Johnson",
+    "Mamie Eisenhower",
+    "Bess Truman",
+    "Jacqueline Kennedy"
+   ],
+   "answer": 3,
+   "explain": "Jacqueline Kennedy's tour was watched by about 80 million people and brought historic furnishings back to the house."
+  },
+  {
+   "id": "ee-0042",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Whose portrait has been on the half-dollar coin since 1964?",
+   "options": [
+    "Franklin D. Roosevelt",
+    "John F. Kennedy",
+    "Dwight D. Eisenhower",
+    "Benjamin Franklin"
+   ],
+   "answer": 1,
+   "explain": "The Kennedy half-dollar was rushed into production after his assassination in November 1963."
+  },
+  {
+   "id": "ee-0043",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Which president created the Peace Corps in 1961?",
+   "options": [
+    "John F. Kennedy",
+    "Dwight D. Eisenhower",
+    "Lyndon B. Johnson",
+    "Jimmy Carter"
+   ],
+   "answer": 0,
+   "explain": "Kennedy's Peace Corps sends American volunteers abroad to help with teaching, health and farming."
+  },
+  {
+   "id": "ee-0044",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "arlington-cemetery",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who was the youngest person ever elected president, at age 43?",
+   "options": [
+    "Theodore Roosevelt",
+    "Bill Clinton",
+    "John F. Kennedy",
+    "Barack Obama"
+   ],
+   "answer": 2,
+   "explain": "Kennedy won in 1960 at 43. Theodore Roosevelt was younger, 42, but took office after an assassination rather than an election."
+  },
+  {
+   "id": "ee-0045",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "white-house",
+    "mlk-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which president called his program of social reforms the 'Great Society'?",
+   "options": [
+    "John F. Kennedy",
+    "Franklin D. Roosevelt",
+    "Lyndon B. Johnson",
+    "Richard Nixon"
+   ],
+   "answer": 2,
+   "explain": "LBJ's Great Society included Medicare, Medicaid and the War on Poverty in the mid-1960s."
+  },
+  {
+   "id": "ee-0046",
+   "period": 8,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "President Lyndon B. Johnson came from which state?",
+   "options": [
+    "Texas",
+    "Oklahoma",
+    "Arkansas",
+    "Georgia"
+   ],
+   "answer": 0,
+   "explain": "LBJ grew up in the Texas Hill Country and served Texas in both the House and the Senate."
+  },
+  {
+   "id": "ee-0047",
+   "period": 8,
+   "themes": [
+    "environment-geography",
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which First Lady, known as 'Lady Bird,' led a campaign to beautify highways with wildflowers?",
+   "options": [
+    "Pat Nixon",
+    "Betty Ford",
+    "Jacqueline Kennedy",
+    "Lady Bird Johnson"
+   ],
+   "answer": 3,
+   "explain": "Claudia 'Lady Bird' Johnson championed the Highway Beautification Act of 1965."
+  },
+  {
+   "id": "ee-0048",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president told reporters in 1973, 'I am not a crook'?",
+   "options": [
+    "Gerald Ford",
+    "Richard Nixon",
+    "Lyndon B. Johnson",
+    "Jimmy Carter"
+   ],
+   "answer": 1,
+   "explain": "Nixon said it at a press conference during the Watergate scandal. He resigned in August 1974."
+  },
+  {
+   "id": "ee-0049",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Who was president when Apollo 11 landed astronauts on the Moon in July 1969?",
+   "options": [
+    "Richard Nixon",
+    "John F. Kennedy",
+    "Lyndon B. Johnson",
+    "Gerald Ford"
+   ],
+   "answer": 0,
+   "explain": "Nixon spoke by phone with Neil Armstrong and Buzz Aldrin while they stood on the Moon."
+  },
+  {
+   "id": "ee-0050",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which two candidates took part in the first televised general-election presidential debates, in 1960?",
+   "options": [
+    "Dwight Eisenhower and Adlai Stevenson",
+    "Lyndon Johnson and Barry Goldwater",
+    "John F. Kennedy and Richard Nixon",
+    "Harry Truman and Thomas Dewey"
+   ],
+   "answer": 2,
+   "explain": "About 70 million people watched the first Kennedy-Nixon debate on September 26, 1960."
+  },
+  {
+   "id": "ee-0051",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Who is the only person to serve as president without ever being elected president or vice president?",
+   "options": [
+    "Lyndon B. Johnson",
+    "Gerald Ford",
+    "Harry S. Truman",
+    "Chester Arthur"
+   ],
+   "answer": 1,
+   "explain": "Ford was appointed vice president in 1973 and became president when Nixon resigned in 1974."
+  },
+  {
+   "id": "ee-0052",
+   "period": 8,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "During which president's term were 52 Americans held hostage in Iran for 444 days?",
+   "options": [
+    "Gerald Ford",
+    "Ronald Reagan",
+    "Richard Nixon",
+    "Jimmy Carter"
+   ],
+   "answer": 3,
+   "explain": "The hostages were seized in November 1979 under Carter and freed in January 1981, minutes after Reagan took office."
+  },
+  {
+   "id": "ee-0053",
+   "period": 8,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Before becoming president, Jimmy Carter was governor of which state?",
+   "options": [
+    "Alabama",
+    "Florida",
+    "South Carolina",
+    "Georgia"
+   ],
+   "answer": 3,
+   "explain": "Carter was governor of Georgia from 1971 to 1975 and won the presidency in 1976."
+  },
+  {
+   "id": "ee-0054",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "arlington-cemetery",
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Who was Dwight Eisenhower's vice president for eight years?",
+   "options": [
+    "Lyndon B. Johnson",
+    "Richard Nixon",
+    "Gerald Ford",
+    "Hubert Humphrey"
+   ],
+   "answer": 1,
+   "explain": "Richard Nixon served as Eisenhower's vice president from 1953 to 1961 and was elected president in 1968."
+  },
+  {
+   "id": "ee-0055",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "First Lady Jacqueline Kennedy made which style of small, round hat famous?",
+   "options": [
+    "The pillbox hat",
+    "The cowboy hat",
+    "The beret",
+    "The top hat"
+   ],
+   "answer": 0,
+   "explain": "Jacqueline Kennedy wore a pillbox hat to the 1961 inauguration, setting a fashion trend."
+  },
+  {
+   "id": "ee-0056",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "white-house",
+    "mlk-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which president declared a 'War on Poverty' in 1964?",
+   "options": [
+    "John F. Kennedy",
+    "Richard Nixon",
+    "Lyndon B. Johnson",
+    "Jimmy Carter"
+   ],
+   "answer": 2,
+   "explain": "LBJ announced the War on Poverty in his January 1964 State of the Union address."
+  },
+  {
+   "id": "ee-0057",
+   "period": 8,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Who was John F. Kennedy's wife and First Lady?",
+   "options": [
+    "Ethel Kennedy",
+    "Rose Kennedy",
+    "Jacqueline Kennedy",
+    "Joan Kennedy"
+   ],
+   "answer": 2,
+   "explain": "Jacqueline Bouvier married John F. Kennedy in 1953 and was First Lady from 1961 to 1963."
+  },
+  {
+   "id": "ee-0058",
+   "period": 8,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Before becoming president, John F. Kennedy was a senator from which state?",
+   "options": [
+    "Massachusetts",
+    "New York",
+    "Connecticut",
+    "Rhode Island"
+   ],
+   "answer": 0,
+   "explain": "Kennedy represented Massachusetts in the House from 1947 to 1953 and in the Senate from 1953 until 1960."
+  },
+  {
+   "id": "ee-0059",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which president was a Hollywood movie actor before entering politics?",
+   "options": [
+    "Gerald Ford",
+    "Jimmy Carter",
+    "George H. W. Bush",
+    "Ronald Reagan"
+   ],
+   "answer": 3,
+   "explain": "Ronald Reagan acted in more than 50 films and led the Screen Actors Guild before turning to politics."
+  },
+  {
+   "id": "ee-0060",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Before becoming president, Ronald Reagan was governor of which state?",
+   "options": [
+    "Illinois",
+    "California",
+    "Arizona",
+    "Nevada"
+   ],
+   "answer": 1,
+   "explain": "Reagan served two terms as governor of California, from 1967 to 1975."
+  },
+  {
+   "id": "ee-0061",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president was nicknamed 'The Great Communicator' for his speaking skill?",
+   "options": [
+    "Ronald Reagan",
+    "Jimmy Carter",
+    "Richard Nixon",
+    "George H. W. Bush"
+   ],
+   "answer": 0,
+   "explain": "Reagan's ease on camera and his speeches earned him the nickname during the 1980s."
+  },
+  {
+   "id": "ee-0062",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who was Ronald Reagan's vice president and later became president himself?",
+   "options": [
+    "Dan Quayle",
+    "Walter Mondale",
+    "George H. W. Bush",
+    "Bob Dole"
+   ],
+   "answer": 2,
+   "explain": "George H. W. Bush was vice president from 1981 to 1989 and won the presidency in 1988."
+  },
+  {
+   "id": "ee-0063",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which president is remembered for the 1988 campaign pledge 'Read my lips: no new taxes'?",
+   "options": [
+    "Ronald Reagan",
+    "George H. W. Bush",
+    "Bill Clinton",
+    "Bob Dole"
+   ],
+   "answer": 1,
+   "explain": "Bush made the promise at the 1988 Republican convention, then agreed to a tax increase in 1990."
+  },
+  {
+   "id": "ee-0064",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Before becoming president, Bill Clinton was governor of which state?",
+   "options": [
+    "Tennessee",
+    "Louisiana",
+    "Missouri",
+    "Arkansas"
+   ],
+   "answer": 3,
+   "explain": "Bill Clinton served as governor of Arkansas for about 12 years before winning the 1992 election."
+  },
+  {
+   "id": "ee-0065",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which instrument did Bill Clinton famously play on a late-night TV show in 1992?",
+   "options": [
+    "The trumpet",
+    "The piano",
+    "The guitar",
+    "The saxophone"
+   ],
+   "answer": 3,
+   "explain": "Clinton played the saxophone on 'The Arsenio Hall Show' during his 1992 campaign."
+  },
+  {
+   "id": "ee-0066",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which former First Lady later won election to the U.S. Senate from New York?",
+   "options": [
+    "Eleanor Roosevelt",
+    "Hillary Clinton",
+    "Laura Bush",
+    "Nancy Reagan"
+   ],
+   "answer": 1,
+   "explain": "Hillary Clinton won a Senate seat in 2000 while still First Lady and later served as Secretary of State."
+  },
+  {
+   "id": "ee-0067",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who was Bill Clinton's vice president?",
+   "options": [
+    "Al Gore",
+    "Joe Lieberman",
+    "Dick Cheney",
+    "Dan Quayle"
+   ],
+   "answer": 0,
+   "explain": "Al Gore served as vice president from 1993 to 2001 and ran for president himself in 2000."
+  },
+  {
+   "id": "ee-0068",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Who was George W. Bush's vice president?",
+   "options": [
+    "Al Gore",
+    "Dan Quayle",
+    "Dick Cheney",
+    "Mike Pence"
+   ],
+   "answer": 2,
+   "explain": "Dick Cheney, a former Secretary of Defense, was vice president from 2001 to 2009."
+  },
+  {
+   "id": "ee-0069",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Before becoming president, George W. Bush was governor of which state?",
+   "options": [
+    "Florida",
+    "Connecticut",
+    "Texas",
+    "Oklahoma"
+   ],
+   "answer": 2,
+   "explain": "George W. Bush was governor of Texas from 1995 to 2000. His brother Jeb was governor of Florida."
+  },
+  {
+   "id": "ee-0070",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "First Lady Laura Bush, a former school librarian, was best known for promoting what cause?",
+   "options": [
+    "Reading and literacy",
+    "Physical fitness",
+    "Highway beautification",
+    "Saying no to drugs"
+   ],
+   "answer": 0,
+   "explain": "Laura Bush founded the National Book Festival in 2001 with the Library of Congress."
+  },
+  {
+   "id": "ee-0071",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Barack Obama is the only president born in which state?",
+   "options": [
+    "Alaska",
+    "California",
+    "Illinois",
+    "Hawaii"
+   ],
+   "answer": 3,
+   "explain": "Obama was born in Honolulu in 1961, two years after Hawaii became a state."
+  },
+  {
+   "id": "ee-0072",
+   "period": 9,
+   "themes": [
+    "environment-geography",
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which First Lady planted a vegetable garden on the White House South Lawn in 2009?",
+   "options": [
+    "Laura Bush",
+    "Michelle Obama",
+    "Hillary Clinton",
+    "Jill Biden"
+   ],
+   "answer": 1,
+   "explain": "Michelle Obama planted the Kitchen Garden with local schoolchildren to encourage healthy eating."
+  },
+  {
+   "id": "ee-0073",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Who was the first African American First Lady?",
+   "options": [
+    "Michelle Obama",
+    "Coretta Scott King",
+    "Condoleezza Rice",
+    "Kamala Harris"
+   ],
+   "answer": 0,
+   "explain": "Michelle Obama was First Lady from 2009 to 2017. Kamala Harris later became the first Black vice president."
+  },
+  {
+   "id": "ee-0074",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "What is the title of Michelle Obama's best-selling 2018 memoir?",
+   "options": [
+    "Dreams from My Father",
+    "Living History",
+    "Becoming",
+    "Spoken from the Heart"
+   ],
+   "answer": 2,
+   "explain": "Becoming sold millions of copies. Dreams from My Father is Barack Obama's memoir and Living History is Hillary Clinton's."
+  },
+  {
+   "id": "ee-0075",
+   "period": 9,
+   "themes": [
+    "identity",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Michelle Obama's 'Let's Move!' campaign aimed to reduce what among children?",
+   "options": [
+    "Reading failure",
+    "Childhood obesity",
+    "Drug use",
+    "School dropouts"
+   ],
+   "answer": 1,
+   "explain": "Let's Move!, launched in 2010, promoted exercise and healthier school food."
+  },
+  {
+   "id": "ee-0076",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which chant became the slogan of Barack Obama's 2008 campaign?",
+   "options": [
+    "Morning in America",
+    "Keep America great",
+    "It's the economy",
+    "Yes we can"
+   ],
+   "answer": 3,
+   "explain": "'Yes we can' was the chant at Obama rallies in 2008, his first presidential race."
+  },
+  {
+   "id": "ee-0077",
+   "period": 9,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which president won the Nobel Peace Prize in 2009, during his first year in office?",
+   "options": [
+    "Jimmy Carter",
+    "Bill Clinton",
+    "George W. Bush",
+    "Barack Obama"
+   ],
+   "answer": 3,
+   "explain": "Obama was awarded the prize in October 2009. Jimmy Carter won it in 2002, long after leaving office."
+  },
+  {
+   "id": "ee-0078",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Joe Biden represented which state in the U.S. Senate for 36 years?",
+   "options": [
+    "Pennsylvania",
+    "Delaware",
+    "Maryland",
+    "New Jersey"
+   ],
+   "answer": 1,
+   "explain": "Biden was born in Pennsylvania but represented Delaware in the Senate from 1973 to 2009."
+  },
+  {
+   "id": "ee-0079",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who served as Donald Trump's vice president during his first term?",
+   "options": [
+    "Mike Pence",
+    "JD Vance",
+    "Dick Cheney",
+    "Paul Ryan"
+   ],
+   "answer": 0,
+   "explain": "Mike Pence, a former governor of Indiana, was vice president from 2017 to 2021."
+  },
+  {
+   "id": "ee-0080",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Who was sworn in as vice president in January 2025?",
+   "options": [
+    "Mike Pence",
+    "Tim Walz",
+    "JD Vance",
+    "Marco Rubio"
+   ],
+   "answer": 2,
+   "explain": "JD Vance, a former senator from Ohio, became vice president on January 20, 2025."
+  },
+  {
+   "id": "ee-0081",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In 2025, who became the second president to serve two terms that were not back to back?",
+   "options": [
+    "Joe Biden",
+    "Barack Obama",
+    "Donald Trump",
+    "George W. Bush"
+   ],
+   "answer": 2,
+   "explain": "Donald Trump, the 45th and 47th president, joined Grover Cleveland, the 22nd and 24th."
+  },
+  {
+   "id": "ee-0082",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which number president did Donald Trump become when he took office in January 2025?",
+   "options": [
+    "The 47th",
+    "The 45th",
+    "The 46th",
+    "The 48th"
+   ],
+   "answer": 0,
+   "explain": "Trump was the 45th president from 2017 to 2021, Biden the 46th, and Trump returned as the 47th."
+  },
+  {
+   "id": "ee-0083",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house",
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Which president lived to be 100, the longest life of any U.S. president?",
+   "options": [
+    "Gerald Ford",
+    "George H. W. Bush",
+    "Ronald Reagan",
+    "Jimmy Carter"
+   ],
+   "answer": 3,
+   "explain": "Jimmy Carter turned 100 on October 1, 2024, and died on December 29, 2024."
+  },
+  {
+   "id": "ee-0084",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which former president became famous for building homes as a volunteer for Habitat for Humanity?",
+   "options": [
+    "Gerald Ford",
+    "Jimmy Carter",
+    "Bill Clinton",
+    "George H. W. Bush"
+   ],
+   "answer": 1,
+   "explain": "Jimmy and Rosalynn Carter helped build and repair thousands of homes with Habitat for Humanity for over 35 years."
+  },
+  {
+   "id": "ee-0085",
+   "period": 9,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Which president launched the invasion of Iraq in 2003?",
+   "options": [
+    "George W. Bush",
+    "Bill Clinton",
+    "George H. W. Bush",
+    "Barack Obama"
+   ],
+   "answer": 0,
+   "explain": "George W. Bush ordered the invasion in March 2003. His father had led the 1991 Gulf War."
+  },
+  {
+   "id": "ee-0086",
+   "period": 9,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Under which president did U.S. forces kill Osama bin Laden in 2011?",
+   "options": [
+    "George W. Bush",
+    "Bill Clinton",
+    "Barack Obama",
+    "Donald Trump"
+   ],
+   "answer": 2,
+   "explain": "Navy SEALs killed bin Laden in Abbottabad, Pakistan, in May 2011 on Obama's orders."
+  },
+  {
+   "id": "ee-0087",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who was president when the COVID-19 pandemic reached the United States in early 2020?",
+   "options": [
+    "Barack Obama",
+    "Donald Trump",
+    "Joe Biden",
+    "George W. Bush"
+   ],
+   "answer": 1,
+   "explain": "The first U.S. COVID-19 case was confirmed in January 2020, during Donald Trump's first term."
+  },
+  {
+   "id": "ee-0088",
+   "period": 9,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Who was president when the Berlin Wall fell in November 1989?",
+   "options": [
+    "Ronald Reagan",
+    "Bill Clinton",
+    "Jimmy Carter",
+    "George H. W. Bush"
+   ],
+   "answer": 3,
+   "explain": "George H. W. Bush had taken office in January 1989, ten months before the wall opened."
+  },
+  {
+   "id": "ee-0089",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Before entering politics, Donald Trump was best known as a real estate developer from which city?",
+   "options": [
+    "Chicago",
+    "Los Angeles",
+    "Miami",
+    "New York City"
+   ],
+   "answer": 3,
+   "explain": "Trump was born in Queens and built his business in Manhattan, including Trump Tower on Fifth Avenue."
+  },
+  {
+   "id": "ee-0090",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Melania Trump, First Lady from 2017 to 2021, was born in which country?",
+   "options": [
+    "Russia",
+    "Slovenia",
+    "Poland",
+    "Austria"
+   ],
+   "answer": 1,
+   "explain": "Melania Trump was born in Slovenia, then part of Yugoslavia, and became a U.S. citizen in 2006."
+  },
+  {
+   "id": "ee-0091",
+   "period": 9,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which First Lady kept teaching at a community college while living in the White House?",
+   "options": [
+    "Jill Biden",
+    "Michelle Obama",
+    "Laura Bush",
+    "Hillary Clinton"
+   ],
+   "answer": 0,
+   "explain": "Jill Biden taught English at Northern Virginia Community College while serving as First Lady."
+  },
+  {
+   "id": "ee-0092",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Before becoming vice president, Kamala Harris was a U.S. senator from which state?",
+   "options": [
+    "New York",
+    "Illinois",
+    "California",
+    "Maryland"
+   ],
+   "answer": 2,
+   "explain": "Kamala Harris served as a senator from California from 2017 until she became vice president in 2021."
+  },
+  {
+   "id": "ee-0093",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president signed the Affordable Care Act, often called 'Obamacare,' in 2010?",
+   "options": [
+    "Bill Clinton",
+    "Joe Biden",
+    "Barack Obama",
+    "George W. Bush"
+   ],
+   "answer": 2,
+   "explain": "Barack Obama signed the health care law in March 2010, and it took his name as a nickname."
+  },
+  {
+   "id": "ee-0094",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "white-house",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "In 1984, who became the first woman nominated for vice president by a major party?",
+   "options": [
+    "Geraldine Ferraro",
+    "Sarah Palin",
+    "Shirley Chisholm",
+    "Nancy Pelosi"
+   ],
+   "answer": 0,
+   "explain": "New York congresswoman Geraldine Ferraro ran with Walter Mondale on the Democratic ticket in 1984."
+  },
+  {
+   "id": "ee-0095",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "What is the call sign of the Marine Corps helicopter carrying the president?",
+   "options": [
+    "Army One",
+    "Eagle Two",
+    "Navy One",
+    "Marine One"
+   ],
+   "answer": 3,
+   "explain": "The president often flies to and from the White House South Lawn aboard Marine One."
+  },
+  {
+   "id": "ee-0096",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which song, often played by the Marine Band, announces the arrival of the president?",
+   "options": [
+    "The Star-Spangled Banner",
+    "Hail to the Chief",
+    "Yankee Doodle",
+    "America the Beautiful"
+   ],
+   "answer": 1,
+   "explain": "Hail to the Chief has been linked to presidents since the early 1800s and is now their official anthem."
+  },
+  {
+   "id": "ee-0097",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Who traditionally swears in a new president on Inauguration Day?",
+   "options": [
+    "The Chief Justice",
+    "The Speaker of the House",
+    "The vice president",
+    "The Senate majority leader"
+   ],
+   "answer": 0,
+   "explain": "Chief Justices have given the oath at nearly every inauguration since Oliver Ellsworth swore in John Adams in 1797."
+  },
+  {
+   "id": "ee-0098",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In a light-hearted White House tradition each November, the president spares which animal?",
+   "options": [
+    "A goose",
+    "A pig",
+    "A turkey",
+    "A deer"
+   ],
+   "answer": 2,
+   "explain": "The National Thanksgiving Turkey is 'pardoned' each year and sent to live out its days on a farm."
+  },
+  {
+   "id": "ee-0099",
+   "period": 7,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which White House garden, just outside the Oval Office, is often used for ceremonies?",
+   "options": [
+    "The Tulip Garden",
+    "The Rose Garden",
+    "The Herb Garden",
+    "The Lily Garden"
+   ],
+   "answer": 1,
+   "explain": "Ellen Wilson planted the first Rose Garden in 1913, and Kennedy had it redesigned in 1962."
+  },
+  {
+   "id": "ee-0100",
+   "period": 5,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which White House guest room is named for the Civil War president?",
+   "options": [
+    "The Grant Room",
+    "The Union Suite",
+    "The Gettysburg Room",
+    "The Lincoln Bedroom"
+   ],
+   "answer": 3,
+   "explain": "Lincoln used the room as an office. He signed the Emancipation Proclamation there."
+  },
+  {
+   "id": "ee-0101",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which building is pictured on the back of the twenty-dollar bill?",
+   "options": [
+    "The Capitol",
+    "Independence Hall",
+    "The Lincoln Memorial",
+    "The White House"
+   ],
+   "answer": 3,
+   "explain": "The White House has been on the back of the $20 bill since 1928."
+  },
+  {
+   "id": "ee-0102",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "What is the name of the president's yearly address to Congress on the nation's condition?",
+   "options": [
+    "The Inaugural Address",
+    "The State of the Union",
+    "The Farewell Address",
+    "The Fireside Chat"
+   ],
+   "answer": 1,
+   "explain": "The Constitution asks the president to report to Congress on the 'state of the Union' from time to time."
+  },
+  {
+   "id": "ee-0103",
+   "period": 4,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "The Smithsonian's American History museum has a famous display of what, worn by First Ladies?",
+   "options": [
+    "Inaugural gowns",
+    "Military uniforms",
+    "Wedding rings",
+    "Garden hats"
+   ],
+   "answer": 0,
+   "explain": "The First Ladies collection, begun in 1912, shows gowns from Martha Washington's era to recent years."
+  },
+  {
+   "id": "ee-0104",
+   "period": 4,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which state, called the 'Mother of Presidents,' was the birthplace of eight presidents?",
+   "options": [
+    "Ohio",
+    "New York",
+    "Virginia",
+    "Massachusetts"
+   ],
+   "answer": 2,
+   "explain": "Washington, Jefferson, Madison, Monroe, W. H. Harrison, Tyler, Taylor and Wilson were all born in Virginia."
+  },
+  {
+   "id": "ee-0105",
+   "period": 7,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Before becoming president, Franklin D. Roosevelt was governor of which state?",
+   "options": [
+    "Pennsylvania",
+    "New Jersey",
+    "New York",
+    "Massachusetts"
+   ],
+   "answer": 2,
+   "explain": "FDR was governor of New York from 1929 to 1932, when he won the presidency."
+  },
+  {
+   "id": "ee-0106",
+   "period": 7,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "wwii-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Who was president when Japan attacked Pearl Harbor in 1941?",
+   "options": [
+    "Franklin D. Roosevelt",
+    "Harry S. Truman",
+    "Herbert Hoover",
+    "Dwight D. Eisenhower"
+   ],
+   "answer": 0,
+   "explain": "FDR was in his third term when Japan attacked the U.S. base in Hawaii on December 7, 1941."
+  },
+  {
+   "id": "ee-0107",
+   "period": 6,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Grover Cleveland was the first president to do what in the White House?",
+   "options": [
+    "Use a telephone there",
+    "Die there",
+    "Be born there",
+    "Get married there"
+   ],
+   "answer": 3,
+   "explain": "Cleveland married Frances Folsom in the Blue Room in 1886. She was 21, the youngest First Lady."
+  },
+  {
+   "id": "ee-0108",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "washington-monument",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "In his 1796 Farewell Address, George Washington warned Americans against the dangers of what?",
+   "options": [
+    "Paper money",
+    "Political parties",
+    "Westward expansion",
+    "A standing navy"
+   ],
+   "answer": 1,
+   "explain": "Washington feared party spirit and permanent foreign alliances could tear the young nation apart."
+  },
+  {
+   "id": "ee-0109",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "What was Martin Van Buren's job just before he became president in 1837?",
+   "options": [
+    "Vice president",
+    "Chief Justice",
+    "Speaker of the House",
+    "Secretary of War"
+   ],
+   "answer": 0,
+   "explain": "Van Buren was Andrew Jackson's vice president from 1833 to 1837 and then won the presidency."
+  },
+  {
+   "id": "ee-0110",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which scandal, named for a Washington office complex, forced Richard Nixon to resign?",
+   "options": [
+    "Teapot Dome",
+    "Iran-Contra",
+    "Watergate",
+    "Whitewater"
+   ],
+   "answer": 2,
+   "explain": "The scandal began with a 1972 break-in at Democratic offices in the Watergate building and grew into a cover-up."
+  },
+  {
+   "id": "ee-0111",
+   "period": 8,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "pentagon",
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which president was in office when the Vietnam War ended with the fall of Saigon in 1975?",
+   "options": [
+    "Richard Nixon",
+    "Gerald Ford",
+    "Lyndon B. Johnson",
+    "Jimmy Carter"
+   ],
+   "answer": 1,
+   "explain": "Saigon fell to North Vietnam on April 30, 1975, during Gerald Ford's presidency."
+  },
+  {
+   "id": "ee-0112",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which First Lady led the 'Just Say No' campaign against drug use?",
+   "options": [
+    "Barbara Bush",
+    "Betty Ford",
+    "Rosalynn Carter",
+    "Nancy Reagan"
+   ],
+   "answer": 3,
+   "explain": "Nancy Reagan launched 'Just Say No' in the early 1980s, aimed at children and teenagers."
+  },
+  {
+   "id": "ee-0113",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house",
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Which First Lady founded a famous California clinic for treating addiction, named after her?",
+   "options": [
+    "Nancy Reagan",
+    "Pat Nixon",
+    "Rosalynn Carter",
+    "Betty Ford"
+   ],
+   "answer": 3,
+   "explain": "Betty Ford spoke openly about her own recovery and co-founded the Betty Ford Center in 1982."
+  },
+  {
+   "id": "ee-0114",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who was the 44th president of the United States?",
+   "options": [
+    "George W. Bush",
+    "Barack Obama",
+    "Bill Clinton",
+    "Joe Biden"
+   ],
+   "answer": 1,
+   "explain": "Barack Obama, the 44th president, served two terms from 2009 to 2017."
+  },
+  {
+   "id": "ee-0115",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Who was the 46th president of the United States?",
+   "options": [
+    "Joe Biden",
+    "Donald Trump",
+    "Barack Obama",
+    "George W. Bush"
+   ],
+   "answer": 0,
+   "explain": "Joe Biden served as the 46th president from 2021 to 2025, after eight years as vice president."
+  },
+  {
+   "id": "ee-0116",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "lincoln-memorial",
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "Who was the 16th president of the United States?",
+   "options": [
+    "Andrew Johnson",
+    "James Buchanan",
+    "Abraham Lincoln",
+    "Ulysses S. Grant"
+   ],
+   "answer": 2,
+   "explain": "Abraham Lincoln, the 16th president, served from 1861 until his assassination in 1865."
+  },
+  {
+   "id": "ee-0117",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "washington-monument",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "George Washington first gained military fame in which war, fought against France in the 1750s?",
+   "options": [
+    "The Revolutionary War",
+    "The War of 1812",
+    "The French and Indian War",
+    "King Philip's War"
+   ],
+   "answer": 2,
+   "explain": "As a young Virginia officer, Washington fought in the French and Indian War from 1754."
+  },
+  {
+   "id": "ee-0118",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which president was in office when the 19th Amendment gave women the right to vote in 1920?",
+   "options": [
+    "Woodrow Wilson",
+    "Warren G. Harding",
+    "Calvin Coolidge",
+    "Theodore Roosevelt"
+   ],
+   "answer": 0,
+   "explain": "Wilson came to support women's suffrage, and the 19th Amendment was ratified in August 1920, near the end of his term."
+  },
+  {
+   "id": "ee-0119",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Which president's brother, Robert, served as his attorney general?",
+   "options": [
+    "Lyndon B. Johnson",
+    "Richard Nixon",
+    "Dwight D. Eisenhower",
+    "John F. Kennedy"
+   ],
+   "answer": 3,
+   "explain": "Robert F. Kennedy was attorney general from 1961 to 1964 and later a senator from New York."
+  },
+  {
+   "id": "ee-0120",
+   "period": 9,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Which president, a former pilot, was shot down over the Pacific in World War II?",
+   "options": [
+    "John F. Kennedy",
+    "George H. W. Bush",
+    "Gerald Ford",
+    "Jimmy Carter"
+   ],
+   "answer": 1,
+   "explain": "Navy pilot George H. W. Bush was shot down in 1944 near Chichi Jima and rescued by a submarine."
+  },
+  {
+   "id": "ee-0121",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What was President Lyndon B. Johnson commonly called, using his initials?",
+   "options": [
+    "LBJ",
+    "JFK",
+    "FDR",
+    "HST"
+   ],
+   "answer": 0,
+   "explain": "Johnson liked the initials LBJ, which his wife, Lady Bird, and daughters also shared."
+  },
+  {
+   "id": "ee-0122",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Franklin D. Roosevelt was often known simply by which three initials?",
+   "options": [
+    "LBJ",
+    "JFK",
+    "FDR",
+    "TR"
+   ],
+   "answer": 2,
+   "explain": "Franklin Delano Roosevelt was so widely known as FDR that the shorthand was later used for JFK and LBJ."
+  },
+  {
+   "id": "ee-0123",
+   "period": 8,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "In a 1963 speech, John F. Kennedy declared 'Ich bin ein Berliner' in which city?",
+   "options": [
+    "Paris",
+    "West Berlin",
+    "Moscow",
+    "London"
+   ],
+   "answer": 1,
+   "explain": "Kennedy spoke in West Berlin on June 26, 1963, to show U.S. support for the city two years after the Berlin Wall went up."
+  },
+  {
+   "id": "ee-0124",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which 20th-century First Lady was also the mother of a later president?",
+   "options": [
+    "Laura Bush",
+    "Nancy Reagan",
+    "Hillary Clinton",
+    "Barbara Bush"
+   ],
+   "answer": 3,
+   "explain": "Barbara Bush was married to George H. W. Bush, the 41st president, and was the mother of George W. Bush, the 43rd."
+  },
+  {
+   "id": "ee-0125",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Which president's supporters shouted 'Give 'em hell, Harry!' during his 1948 campaign?",
+   "options": [
+    "Herbert Hoover",
+    "Dwight D. Eisenhower",
+    "Franklin D. Roosevelt",
+    "Harry S. Truman"
+   ],
+   "answer": 3,
+   "explain": "Truman's fiery speeches against Congress drew the famous cheer as he campaigned across the country in 1948."
+  },
+  {
+   "id": "ee-0126",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Bill Clinton was born in a small Arkansas town with which hopeful name?",
+   "options": [
+    "Faith",
+    "Hope",
+    "Liberty",
+    "Harmony"
+   ],
+   "answer": 1,
+   "explain": "Clinton was born in Hope, Arkansas, in 1946, and his 1992 campaign called him 'The Man from Hope.'"
+  },
+  {
+   "id": "ee-0127",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "What are the names of Barack and Michelle Obama's two daughters?",
+   "options": [
+    "Malia and Sasha",
+    "Jenna and Barbara",
+    "Amy and Caroline",
+    "Chelsea and Ashley"
+   ],
+   "answer": 0,
+   "explain": "Malia and Sasha Obama were 10 and 7 when the family moved into the White House in 2009."
+  },
+  {
+   "id": "ee-0128",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "union-station",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which future president rode the train between Delaware and Washington so often he was nicknamed 'Amtrak Joe'?",
+   "options": [
+    "Joe Lieberman",
+    "Bill Clinton",
+    "Joe Biden",
+    "Al Gore"
+   ],
+   "answer": 2,
+   "explain": "As a senator, Joe Biden rode Amtrak home to Wilmington, Delaware, most nights for decades."
+  },
+  {
+   "id": "ee-0129",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In 1948, which president toured the country by train in a famous 'whistle-stop' campaign?",
+   "options": [
+    "Thomas Dewey",
+    "Dwight D. Eisenhower",
+    "Harry S. Truman",
+    "Franklin D. Roosevelt"
+   ],
+   "answer": 2,
+   "explain": "Truman traveled about 30,000 miles by train, speaking from the back platform, and won an upset victory."
+  },
+  {
+   "id": "ee-0130",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "lincoln-memorial",
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Abraham Lincoln's funeral train carried his body from Washington to which city for burial?",
+   "options": [
+    "Springfield, Illinois",
+    "Louisville, Kentucky",
+    "Chicago, Illinois",
+    "Philadelphia, Pennsylvania"
+   ],
+   "answer": 0,
+   "explain": "The train took about two weeks to reach Springfield, Lincoln's hometown, stopping in many cities along the way."
+  },
+  {
+   "id": "ee-0131",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-cathedral",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which former president's state funeral was held at Washington National Cathedral in January 2025?",
+   "options": [
+    "Gerald Ford",
+    "Ronald Reagan",
+    "George H. W. Bush",
+    "Jimmy Carter"
+   ],
+   "answer": 3,
+   "explain": "Jimmy Carter died in December 2024 at age 100. His funeral at the cathedral was held on January 9, 2025."
+  },
+  {
+   "id": "ee-0132",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Where in Washington do presidents traditionally lie in state after they die?",
+   "options": [
+    "The Oval Office",
+    "The Capitol Rotunda",
+    "Union Station",
+    "The Supreme Court"
+   ],
+   "answer": 1,
+   "explain": "Lincoln was the first, and many presidents since, including Kennedy, Reagan and Carter, have lain in state beneath the Capitol dome."
+  },
+  {
+   "id": "ee-0133",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Who was the first president to lie in state in the Capitol Rotunda, in 1865?",
+   "options": [
+    "Abraham Lincoln",
+    "George Washington",
+    "William Henry Harrison",
+    "Zachary Taylor"
+   ],
+   "answer": 0,
+   "explain": "Lincoln's body lay in the Rotunda in April 1865. The catafalque built for him is still used today."
+  },
+  {
+   "id": "ee-0134",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which First Lady wrote a daily newspaper column called 'My Day' for nearly 27 years?",
+   "options": [
+    "Edith Wilson",
+    "Bess Truman",
+    "Eleanor Roosevelt",
+    "Grace Coolidge"
+   ],
+   "answer": 2,
+   "explain": "Eleanor Roosevelt wrote 'My Day' from 1935 to 1962, usually six days a week, sharing her views on news and daily life."
+  },
+  {
+   "id": "ee-0135",
+   "period": 8,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "First Lady Rosalynn Carter was a lifelong champion of which cause?",
+   "options": [
+    "Highway beautification",
+    "Mental health care",
+    "Children's reading",
+    "Space exploration"
+   ],
+   "answer": 1,
+   "explain": "Rosalynn Carter pushed for better mental health care in the White House and for decades after."
+  },
+  {
+   "id": "ee-0136",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which slogan did Donald Trump use in his 2016 presidential campaign?",
+   "options": [
+    "Yes We Can",
+    "Morning in America",
+    "A Thousand Points of Light",
+    "Make America Great Again"
+   ],
+   "answer": 3,
+   "explain": "'Make America Great Again' appeared on Trump's signs and red caps throughout the 2016 race."
+  },
+  {
+   "id": "ee-0137",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which president famously kept a jar of jelly beans on his desk?",
+   "options": [
+    "Jimmy Carter",
+    "Gerald Ford",
+    "Bill Clinton",
+    "Ronald Reagan"
+   ],
+   "answer": 3,
+   "explain": "Ronald Reagan took up jelly beans to quit pipe smoking, and they became a symbol of his presidency."
+  },
+  {
+   "id": "ee-0138",
+   "period": 8,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "The failed 1961 Bay of Pigs invasion of Cuba happened under which president?",
+   "options": [
+    "Dwight D. Eisenhower",
+    "John F. Kennedy",
+    "Lyndon B. Johnson",
+    "Richard Nixon"
+   ],
+   "answer": 1,
+   "explain": "Kennedy approved the CIA-backed landing by Cuban exiles in April 1961, three months after taking office."
+  },
+  {
+   "id": "ee-0139",
+   "period": 5,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "lincoln-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "After an 11-year-old girl wrote to him in 1860, what did Abraham Lincoln begin to grow?",
+   "options": [
+    "A beard",
+    "A garden",
+    "A mustache",
+    "Long hair"
+   ],
+   "answer": 0,
+   "explain": "Grace Bedell suggested a beard would improve his looks, and Lincoln was the first president to wear one."
+  },
+  {
+   "id": "ee-0140",
+   "period": 3,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "washington-monument",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Because of bad teeth, George Washington wore what for much of his adult life?",
+   "options": [
+    "Eyeglasses",
+    "A wooden leg",
+    "Dentures",
+    "A hearing horn"
+   ],
+   "answer": 2,
+   "explain": "Washington's dentures were made of ivory, metal and human and animal teeth, not wood as the myth says."
+  },
+  {
+   "id": "ee-0141",
+   "period": 7,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Which president was the heaviest, weighing more than 300 pounds?",
+   "options": [
+    "Grover Cleveland",
+    "Theodore Roosevelt",
+    "William Howard Taft",
+    "Chester Arthur"
+   ],
+   "answer": 2,
+   "explain": "William Howard Taft weighed around 340 pounds at his heaviest while in office."
+  },
+  {
+   "id": "ee-0142",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress",
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "After the British burned the Capitol in 1814, which former president sold his books to restart the Library of Congress?",
+   "options": [
+    "Thomas Jefferson",
+    "John Adams",
+    "George Washington",
+    "James Monroe"
+   ],
+   "answer": 0,
+   "explain": "Congress bought Jefferson's 6,487 books in 1815 to replace the library lost in the fire."
+  },
+  {
+   "id": "ee-0143",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Before politics, Gerald Ford starred in which sport at the University of Michigan?",
+   "options": [
+    "Baseball",
+    "Basketball",
+    "Hockey",
+    "Football"
+   ],
+   "answer": 3,
+   "explain": "Ford played center on Michigan football teams that won national titles in 1932 and 1933."
+  },
+  {
+   "id": "ee-0144",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "The Kennedy White House years are often nicknamed after which legendary royal court?",
+   "options": [
+    "Avalon",
+    "Camelot",
+    "Versailles",
+    "Olympus"
+   ],
+   "answer": 1,
+   "explain": "After the assassination, Jacqueline Kennedy compared her husband's presidency to Camelot from the musical he loved."
+  },
+  {
+   "id": "ee-0145",
+   "period": 9,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Michelle Obama grew up on the South Side of which city?",
+   "options": [
+    "Chicago",
+    "Detroit",
+    "St. Louis",
+    "Baltimore"
+   ],
+   "answer": 0,
+   "explain": "Michelle Robinson grew up in Chicago and later met Barack Obama at a Chicago law firm."
+  },
+  {
+   "id": "ee-0146",
+   "period": 9,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house",
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "After John F. Kennedy, who became the second Roman Catholic president?",
+   "options": [
+    "Bill Clinton",
+    "Ronald Reagan",
+    "Joe Biden",
+    "Jimmy Carter"
+   ],
+   "answer": 2,
+   "explain": "Joe Biden, inaugurated in 2021, was the second Catholic president, about 60 years after Kennedy."
+  },
+  {
+   "id": "ee-0147",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which sport did Barack Obama famously love to play, even at the White House?",
+   "options": [
+    "Hockey",
+    "Basketball",
+    "Tennis",
+    "Baseball"
+   ],
+   "answer": 1,
+   "explain": "Obama played pickup basketball for years and had the White House tennis court fitted with basketball hoops."
+  },
+  {
+   "id": "ee-0148",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1912, which former president was shot in the chest but went on to give his speech anyway?",
+   "options": [
+    "William Howard Taft",
+    "Woodrow Wilson",
+    "Grover Cleveland",
+    "Theodore Roosevelt"
+   ],
+   "answer": 3,
+   "explain": "Theodore Roosevelt was shot in Milwaukee while campaigning. A folded speech and eyeglass case in his pocket slowed the bullet."
+  },
+  {
+   "id": "ee-0149",
+   "period": 6,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which president was shot and killed at a world's fair in Buffalo, New York, in 1901?",
+   "options": [
+    "James Garfield",
+    "Grover Cleveland",
+    "Benjamin Harrison",
+    "William McKinley"
+   ],
+   "answer": 3,
+   "explain": "An anarchist shot McKinley at the Pan-American Exposition in September 1901, and he died eight days later."
+  },
+  {
+   "id": "ee-0150",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "white-house",
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which president set out his plan for peace after World War I in the 'Fourteen Points'?",
+   "options": [
+    "Theodore Roosevelt",
+    "Woodrow Wilson",
+    "Warren G. Harding",
+    "William Howard Taft"
+   ],
+   "answer": 1,
+   "explain": "Wilson presented the Fourteen Points to Congress in January 1918. The last point called for a league of nations."
+  }
+ ]
+}

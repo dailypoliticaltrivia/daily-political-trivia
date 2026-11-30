@@ -5975,7 +5975,7 @@
     "senate-floor",
     "library-of-congress"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "q": "Each year on or near February 22, the Senate honors Washington's birthday by:",
    "options": [
     "reciting the Declaration",
@@ -9099,7 +9099,7 @@
     "house-floor",
     "senate-floor"
    ],
-   "difficulty": 2,
+   "difficulty": 1,
    "q": "The 1789 First Congress also created the first executive departments, which were:",
    "options": [
     "Navy, Justice, and Post",

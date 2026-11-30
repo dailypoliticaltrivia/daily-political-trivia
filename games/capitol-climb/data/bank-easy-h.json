@@ -1,0 +1,2366 @@
+{
+ "bank": "easy-h",
+ "questions": [
+  {
+   "id": "eh-0001",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Jefferson led which political party?",
+   "options": [
+    "The Federalist Party",
+    "The Whig Party",
+    "The Know-Nothing Party",
+    "The Democratic-Republican Party"
+   ],
+   "answer": 3,
+   "explain": "Jefferson and Madison founded the Democratic-Republicans to oppose Alexander Hamilton's Federalists."
+  },
+  {
+   "id": "eh-0002",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Jefferson and John Adams both died on the same day in 1826. What was special about the date?",
+   "options": [
+    "It was Washington's birthday",
+    "It was Election Day",
+    "It was the Declaration's 50th anniversary",
+    "It was New Year's Day"
+   ],
+   "answer": 2,
+   "explain": "Both men died on July 4, 1826, fifty years after the Declaration of Independence was adopted."
+  },
+  {
+   "id": "eh-0006",
+   "period": 4,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Why was the Battle of New Orleans fought about two weeks after the peace treaty ending the War of 1812 was signed?",
+   "options": [
+    "The British refused to accept peace",
+    "Congress had rejected the treaty",
+    "Jackson wanted to capture Florida",
+    "News of the treaty had not yet arrived"
+   ],
+   "answer": 3,
+   "explain": "The Treaty of Ghent was signed in Ghent, in present-day Belgium, on December 24, 1814. Word took weeks to cross the Atlantic by ship."
+  },
+  {
+   "id": "eh-0007",
+   "period": 4,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "pentagon",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which 1814 treaty ended the War of 1812?",
+   "options": [
+    "The Treaty of Paris",
+    "The Treaty of Versailles",
+    "The Treaty of Ghent",
+    "Jay's Treaty"
+   ],
+   "answer": 2,
+   "explain": "The Treaty of Ghent mostly restored prewar borders and settled none of the issues that started the war."
+  },
+  {
+   "id": "eh-0009",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "The 'Era of Good Feelings,' a time of little party conflict, is linked to which president?",
+   "options": [
+    "Andrew Jackson",
+    "James Monroe",
+    "John Adams",
+    "Martin Van Buren"
+   ],
+   "answer": 1,
+   "explain": "After the Federalist Party faded, Monroe ran nearly unopposed for reelection in 1820."
+  },
+  {
+   "id": "eh-0010",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Because no candidate won a majority of electoral votes, which body chose the winner of the 1824 presidential election?",
+   "options": [
+    "The House of Representatives",
+    "The Senate",
+    "The Supreme Court",
+    "The state governors"
+   ],
+   "answer": 0,
+   "explain": "The House chose John Quincy Adams over Andrew Jackson, who had won the most popular and electoral votes."
+  },
+  {
+   "id": "eh-0013",
+   "period": 4,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Sequoyah is famous for creating what?",
+   "options": [
+    "The first map of the Mississippi",
+    "A treaty that ended the Creek War",
+    "A writing system for the Cherokee language",
+    "The first Native newspaper press"
+   ],
+   "answer": 2,
+   "explain": "Sequoyah finished his syllabary in 1821, and within a few years many Cherokee people could read and write it."
+  },
+  {
+   "id": "eh-0014",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president died after only about a month in office in 1841?",
+   "options": [
+    "Zachary Taylor",
+    "William Henry Harrison",
+    "John Tyler",
+    "James K. Polk"
+   ],
+   "answer": 1,
+   "explain": "Harrison gave a very long inaugural address and died a month later. His death was long blamed on a cold caught that day."
+  },
+  {
+   "id": "eh-0016",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Who served as chief justice from 1801 to 1835 and did more than anyone to strengthen the Supreme Court?",
+   "options": [
+    "John Marshall",
+    "John Jay",
+    "Roger Taney",
+    "Oliver Ellsworth"
+   ],
+   "answer": 0,
+   "explain": "John Marshall wrote many landmark rulings, including Marbury v. Madison and McCulloch v. Maryland."
+  },
+  {
+   "id": "eh-0020",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What was the goal of the temperance movement?",
+   "options": [
+    "To give women the right to vote",
+    "To reduce or ban the drinking of alcohol",
+    "To end child labor in factories",
+    "To build free public schools"
+   ],
+   "answer": 1,
+   "explain": "Temperance groups grew in the 1830s and 1840s and later led to Prohibition in 1920."
+  },
+  {
+   "id": "eh-0022",
+   "period": 4,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Reformer Dorothea Dix campaigned for better care of which group?",
+   "options": [
+    "Factory children",
+    "Union soldiers",
+    "Freed slaves",
+    "People with mental illness"
+   ],
+   "answer": 3,
+   "explain": "Dorothea Dix visited jails and poorhouses and persuaded many states to build hospitals. She later led Union Army nurses."
+  },
+  {
+   "id": "eh-0023",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which writer published the poem 'The Raven' in 1845?",
+   "options": [
+    "Walt Whitman",
+    "Herman Melville",
+    "Edgar Allan Poe",
+    "Washington Irving"
+   ],
+   "answer": 2,
+   "explain": "'The Raven,' with its refrain 'Nevermore,' made Poe famous almost overnight."
+  },
+  {
+   "id": "eh-0024",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Noah Webster is famous for publishing what in 1828?",
+   "options": [
+    "The first U.S. history textbook",
+    "A national newspaper",
+    "An American dictionary of English",
+    "The first state constitution"
+   ],
+   "answer": 2,
+   "explain": "Webster's dictionary used American spellings such as 'color' and 'center' instead of British ones."
+  },
+  {
+   "id": "eh-0026",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which inventor's steamboat, the Clermont, made a famous trip up the Hudson River in 1807?",
+   "options": [
+    "Robert Fulton",
+    "Eli Whitney",
+    "Samuel Morse",
+    "Cyrus McCormick"
+   ],
+   "answer": 0,
+   "explain": "Fulton's boat went from New York City to Albany in about 32 hours, proving steamboats were practical."
+  },
+  {
+   "id": "eh-0027",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which blacksmith developed a steel plow in 1837 that could cut through tough prairie soil?",
+   "options": [
+    "Cyrus McCormick",
+    "Eli Whitney",
+    "Samuel Colt",
+    "John Deere"
+   ],
+   "answer": 3,
+   "explain": "The old iron plows stuck in the sticky Midwest soil. The company John Deere started is still a farm equipment giant."
+  },
+  {
+   "id": "eh-0029",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which industry did Samuel Slater help start in the United States in the 1790s by building a mill in Rhode Island?",
+   "options": [
+    "Steel making",
+    "Shipbuilding",
+    "Cotton textiles",
+    "Coal mining"
+   ],
+   "answer": 2,
+   "explain": "Slater memorized British mill designs and built a water-powered spinning mill in Pawtucket in 1793."
+  },
+  {
+   "id": "eh-0030",
+   "period": 4,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1836 battle at the Alamo was part of Texas's fight for independence from which country?",
+   "options": [
+    "Spain",
+    "Mexico",
+    "France",
+    "The United States"
+   ],
+   "answer": 1,
+   "explain": "Mexican troops under Santa Anna overwhelmed the Alamo's defenders in March 1836 after a 13-day siege."
+  },
+  {
+   "id": "eh-0031",
+   "period": 4,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Texas was an independent republic for about how long before joining the United States in 1845?",
+   "options": [
+    "About ten years",
+    "About one year",
+    "About thirty years",
+    "About fifty years"
+   ],
+   "answer": 0,
+   "explain": "Texas won independence in 1836 and was annexed in 1845. Its Lone Star flag dates from the republic."
+  },
+  {
+   "id": "eh-0032",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What was 'Manifest Destiny'?",
+   "options": [
+    "The belief the U.S. should spread across the continent",
+    "A plan to end slavery by 1850",
+    "A treaty that set the Canadian border",
+    "A law giving land to Native nations"
+   ],
+   "answer": 0,
+   "explain": "Editor John O'Sullivan coined the phrase in 1845 to argue for taking Texas and Oregon."
+  },
+  {
+   "id": "eh-0033",
+   "period": 4,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Brigham Young led members of which church to settle near the Great Salt Lake in 1847?",
+   "options": [
+    "The Quakers",
+    "The Shakers",
+    "The Amish",
+    "The Latter-day Saints"
+   ],
+   "answer": 3,
+   "explain": "Latter-day Saints, often called Mormons, went west to escape persecution and founded Salt Lake City."
+  },
+  {
+   "id": "eh-0034",
+   "period": 6,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which political cartoonist helped bring down New York's corrupt 'Boss' William Tweed in the 1870s?",
+   "options": [
+    "Charles Dana Gibson",
+    "Joseph Pulitzer",
+    "Thomas Nast",
+    "Jacob Riis"
+   ],
+   "answer": 2,
+   "explain": "Tweed reportedly complained that his voters could not read but could understand 'them damned pictures.'"
+  },
+  {
+   "id": "eh-0035",
+   "period": 6,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "The Pendleton Act of 1883 required many federal jobs to be filled how?",
+   "options": [
+    "By election of the voters",
+    "By merit, through exams",
+    "By drawing names in a lottery",
+    "By the vote of Congress"
+   ],
+   "answer": 1,
+   "explain": "The law followed President Garfield's murder by a man angry he had not received a government job."
+  },
+  {
+   "id": "eh-0037",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Grange, founded in 1867, was an organization of what group?",
+   "options": [
+    "Farmers",
+    "Factory workers",
+    "Civil War veterans",
+    "Schoolteachers"
+   ],
+   "answer": 0,
+   "explain": "Grangers pressed for laws to limit the rates railroads charged to ship crops."
+  },
+  {
+   "id": "eh-0038",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "union-station",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Interstate Commerce Act of 1887 was the first federal law to regulate which industry?",
+   "options": [
+    "Oil",
+    "Steel",
+    "Banking and insurance",
+    "Railroads"
+   ],
+   "answer": 3,
+   "explain": "The act created the Interstate Commerce Commission, the first federal regulatory agency."
+  },
+  {
+   "id": "eh-0040",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "In 1883, U.S. railroads adopted standard time zones. How many zones covered the continental United States?",
+   "options": [
+    "Two",
+    "Six",
+    "Four",
+    "Twelve"
+   ],
+   "answer": 2,
+   "explain": "Before standard time, each town set its clocks by the sun, which made train schedules confusing."
+  },
+  {
+   "id": "eh-0041",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which sharpshooter, nicknamed 'Little Sure Shot,' became a star of Buffalo Bill's Wild West show?",
+   "options": [
+    "Calamity Jane",
+    "Annie Oakley",
+    "Belle Starr",
+    "Martha Washington"
+   ],
+   "answer": 1,
+   "explain": "Annie Oakley could hit a playing card edge-on. Sitting Bull gave her the nickname 'Little Sure Shot.'"
+  },
+  {
+   "id": "eh-0042",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Chisholm Trail of the late 1860s and 1870s was used for what?",
+   "options": [
+    "Driving cattle north from Texas",
+    "Carrying mail to California",
+    "Moving settlers to Oregon",
+    "Hauling gold out of Colorado"
+   ],
+   "answer": 0,
+   "explain": "Cowboys drove millions of longhorns to railroad towns in Kansas such as Abilene."
+  },
+  {
+   "id": "eh-0043",
+   "period": 6,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "The Carlisle Indian Industrial School, opened in Pennsylvania in 1879, aimed to do what?",
+   "options": [
+    "Train Native leaders to run reservations",
+    "Teach Native languages to settlers",
+    "Prepare Native soldiers for the Army",
+    "Make Native children give up their own cultures"
+   ],
+   "answer": 3,
+   "explain": "Its founder said the goal was to 'kill the Indian in him, and save the man.' Many boarding schools copied it."
+  },
+  {
+   "id": "eh-0046",
+   "period": 6,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who was president during the Spanish-American War of 1898?",
+   "options": [
+    "Theodore Roosevelt",
+    "William McKinley",
+    "Grover Cleveland",
+    "Benjamin Harrison"
+   ],
+   "answer": 1,
+   "explain": "McKinley asked Congress for war in April 1898. The fighting was over by August."
+  },
+  {
+   "id": "eh-0048",
+   "period": 6,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Spanish-American War began over the fight for independence on which island?",
+   "options": [
+    "Cuba",
+    "Puerto Rico",
+    "Jamaica",
+    "Hawaii"
+   ],
+   "answer": 0,
+   "explain": "Cuban rebels had been fighting Spanish rule since 1895, and American newspapers covered the war closely."
+  },
+  {
+   "id": "eh-0049",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Chicago's 1893 world's fair celebrated the 400th anniversary of whose voyage?",
+   "options": [
+    "Ferdinand Magellan's",
+    "Henry Hudson's",
+    "Leif Erikson's",
+    "Christopher Columbus's"
+   ],
+   "answer": 3,
+   "explain": "The World's Columbian Exposition drew about 27 million visitors to its gleaming 'White City.'"
+  },
+  {
+   "id": "eh-0051",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Who wrote Little Women, the 1868 novel about the four March sisters?",
+   "options": [
+    "Harriet Beecher Stowe",
+    "Louisa May Alcott",
+    "Emily Dickinson",
+    "Edith Wharton"
+   ],
+   "answer": 1,
+   "explain": "Alcott based the March family on her own family in Concord, Massachusetts."
+  },
+  {
+   "id": "eh-0052",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Andrew Carnegie's 1889 essay 'The Gospel of Wealth' argued that the rich should do what?",
+   "options": [
+    "Pay much higher wages to workers",
+    "Give their fortunes away for the public good",
+    "Leave everything to their children",
+    "Invest only in American land"
+   ],
+   "answer": 1,
+   "explain": "Carnegie wrote that 'the man who dies thus rich dies disgraced.'"
+  },
+  {
+   "id": "eh-0053",
+   "period": 6,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Jacob Riis's 1890 book How the Other Half Lives used photographs to show life where?",
+   "options": [
+    "In New York City's slums",
+    "On Southern cotton farms",
+    "In Western mining camps",
+    "On Great Lakes ships"
+   ],
+   "answer": 0,
+   "explain": "Riis used flash photography to show crowded tenements, and his book pushed New York to pass housing reforms."
+  },
+  {
+   "id": "eh-0054",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city is usually credited with the first skyscraper, the ten-story Home Insurance Building of 1885?",
+   "options": [
+    "New York",
+    "Boston",
+    "Philadelphia",
+    "Chicago"
+   ],
+   "answer": 3,
+   "explain": "A steel and iron frame carried the building's weight, a design that made much taller buildings possible."
+  },
+  {
+   "id": "eh-0055",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Companies like Montgomery Ward and Sears let rural Americans buy goods in which new way?",
+   "options": [
+    "By telephone orders",
+    "Through traveling circuses",
+    "By mail-order catalog",
+    "At drive-in stores"
+   ],
+   "answer": 2,
+   "explain": "Mail-order catalogs, helped by cheaper postage and railroads, brought city goods to farm families."
+  },
+  {
+   "id": "eh-0056",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "George Eastman's 1888 Kodak camera, sold with the slogan 'You press the button, we do the rest,' made what easy?",
+   "options": [
+    "Recording music",
+    "Making phone calls",
+    "Taking photographs",
+    "Sending telegrams"
+   ],
+   "answer": 2,
+   "explain": "Owners mailed the whole camera back to the company, which developed the pictures and reloaded the film."
+  },
+  {
+   "id": "eh-0058",
+   "period": 6,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who became president when James Garfield died of his wounds in 1881?",
+   "options": [
+    "Chester A. Arthur",
+    "Grover Cleveland",
+    "Rutherford B. Hayes",
+    "Benjamin Harrison"
+   ],
+   "answer": 0,
+   "explain": "Arthur surprised critics by signing the Pendleton Act for civil service reform."
+  },
+  {
+   "id": "eh-0059",
+   "period": 6,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Benjamin Harrison, president from 1889 to 1893, was the grandson of which earlier president?",
+   "options": [
+    "John Quincy Adams",
+    "John Tyler",
+    "Zachary Taylor",
+    "William Henry Harrison"
+   ],
+   "answer": 3,
+   "explain": "Benjamin Harrison is the only grandson of a president to become president."
+  },
+  {
+   "id": "eh-0060",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which bandleader, the 'March King,' wrote 'The Stars and Stripes Forever' in 1896?",
+   "options": [
+    "Scott Joplin",
+    "Stephen Foster",
+    "Irving Berlin",
+    "John Philip Sousa"
+   ],
+   "answer": 3,
+   "explain": "'The Stars and Stripes Forever' became the official national march in 1987."
+  },
+  {
+   "id": "eh-0061",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Scott Joplin was the leading composer of which piano music style of the 1890s and early 1900s?",
+   "options": [
+    "Bluegrass",
+    "Swing",
+    "Ragtime",
+    "Bebop"
+   ],
+   "answer": 2,
+   "explain": "Scott Joplin's 'Maple Leaf Rag' of 1899 sold hundreds of thousands of copies of sheet music."
+  },
+  {
+   "id": "eh-0062",
+   "period": 6,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which territory saw a gold rush in the Black Hills in the 1870s, on land promised to the Lakota?",
+   "options": [
+    "Oregon Territory",
+    "Dakota Territory",
+    "Utah Territory",
+    "New Mexico Territory"
+   ],
+   "answer": 1,
+   "explain": "Gold found by Custer's 1874 expedition drew miners onto Lakota land and led to the war of 1876."
+  },
+  {
+   "id": "eh-0063",
+   "period": 6,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "During Reconstruction, Black voters in the South helped elect more than a dozen Black men to which body?",
+   "options": [
+    "The U.S. House of Representatives",
+    "The Supreme Court",
+    "The president's cabinet",
+    "The U.S. Naval Academy board"
+   ],
+   "answer": 0,
+   "explain": "Sixteen Black men served in Congress during Reconstruction, including Joseph Rainey and Robert Smalls in the House."
+  },
+  {
+   "id": "eh-0064",
+   "period": 6,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Robert Smalls, who escaped slavery in 1862 by sailing a Confederate ship to the Union fleet, later served in which body?",
+   "options": [
+    "The U.S. House of Representatives",
+    "The U.S. Senate",
+    "The Supreme Court",
+    "The Confederate Congress"
+   ],
+   "answer": 0,
+   "explain": "Robert Smalls represented South Carolina in Congress for five terms between 1875 and 1887."
+  },
+  {
+   "id": "eh-0065",
+   "period": 6,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which group of singers from a Nashville university toured the U.S. and Europe in the 1870s and made spirituals famous?",
+   "options": [
+    "The Howard Glee Club",
+    "The Tuskegee Choir",
+    "The Hampton Harmonists",
+    "The Fisk Jubilee Singers"
+   ],
+   "answer": 3,
+   "explain": "Their tours raised money that saved Fisk University and built its Jubilee Hall."
+  },
+  {
+   "id": "eh-0066",
+   "period": 4,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Large numbers of immigrants from which two countries arrived in the 1840s, many fleeing famine or failed revolutions?",
+   "options": [
+    "Italy and Greece",
+    "China and Japan",
+    "Ireland and Germany",
+    "Mexico and Cuba"
+   ],
+   "answer": 2,
+   "explain": "Irish fled the potato famine and Germans left after the failed revolutions of 1848."
+  },
+  {
+   "id": "eh-0067",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which gunmaker patented a revolver in 1836 that became famous in the West?",
+   "options": [
+    "Eli Whitney",
+    "Samuel Colt",
+    "Oliver Winchester",
+    "Richard Gatling"
+   ],
+   "answer": 1,
+   "explain": "Samuel Colt's revolvers could fire several shots without reloading and became standard for Texas Rangers and the Army."
+  },
+  {
+   "id": "eh-0068",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president, Andrew Jackson's chosen successor, was nicknamed 'the Little Magician'?",
+   "options": [
+    "James K. Polk",
+    "Martin Van Buren",
+    "John Tyler",
+    "Millard Fillmore"
+   ],
+   "answer": 1,
+   "explain": "Van Buren was known for his political skill. He was the first president born after the Declaration of Independence."
+  },
+  {
+   "id": "eh-0069",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Which economic crisis began soon after Martin Van Buren took office in 1837?",
+   "options": [
+    "The Panic of 1837",
+    "The Great Depression",
+    "Black Friday",
+    "The Crash of 1819"
+   ],
+   "answer": 0,
+   "explain": "Banks failed and unemployment soared, and the depression lasted into the 1840s."
+  },
+  {
+   "id": "eh-0070",
+   "period": 4,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Which American general captured Mexico City in 1847?",
+   "options": [
+    "Zachary Taylor",
+    "Andrew Jackson",
+    "Robert E. Lee",
+    "Winfield Scott"
+   ],
+   "answer": 3,
+   "explain": "Winfield Scott landed at Veracruz and marched inland. Young officers like Robert E. Lee and Ulysses S. Grant served under him."
+  },
+  {
+   "id": "eh-0072",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Abraham Lincoln served briefly as a militia captain during which 1832 conflict?",
+   "options": [
+    "The War of 1812",
+    "The Seminole War",
+    "The Black Hawk War",
+    "The Mexican-American War"
+   ],
+   "answer": 2,
+   "explain": "Lincoln saw no combat. He later joked that he fought only mosquitoes."
+  },
+  {
+   "id": "eh-0073",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Before he was president, Abraham Lincoln served one term, starting in 1847, in which body?",
+   "options": [
+    "The U.S. Senate",
+    "The U.S. House of Representatives",
+    "The Illinois Supreme Court",
+    "The president's cabinet"
+   ],
+   "answer": 1,
+   "explain": "In the House, Lincoln questioned President Polk's case for the Mexican-American War."
+  },
+  {
+   "id": "eh-0074",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which songwriter wrote 'Oh! Susanna' and 'Camptown Races'?",
+   "options": [
+    "Stephen Foster",
+    "John Philip Sousa",
+    "Francis Scott Key",
+    "Scott Joplin"
+   ],
+   "answer": 0,
+   "explain": "Stephen Foster is often called the father of American music. 'Oh! Susanna' became a Gold Rush favorite."
+  },
+  {
+   "id": "eh-0075",
+   "period": 4,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "In Worcester v. Georgia in 1832, the Supreme Court ruled in favor of which Native nation?",
+   "options": [
+    "The Creek",
+    "The Seminole",
+    "The Choctaw",
+    "The Cherokee"
+   ],
+   "answer": 3,
+   "explain": "The Court said Georgia had no power over Cherokee land, but President Jackson did not enforce the ruling."
+  },
+  {
+   "id": "eh-0076",
+   "period": 4,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Young congressmen who pushed for war with Britain in 1812 were known by what name?",
+   "options": [
+    "The Minutemen",
+    "The Copperheads",
+    "The Doughfaces",
+    "The War Hawks"
+   ],
+   "answer": 3,
+   "explain": "War Hawks such as Henry Clay and John C. Calhoun came mostly from the South and West."
+  },
+  {
+   "id": "eh-0077",
+   "period": 4,
+   "themes": [
+    "america-world",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "William Henry Harrison earned the nickname 'Tippecanoe' from an 1811 battle in which present-day state?",
+   "options": [
+    "Ohio",
+    "Kentucky",
+    "Indiana",
+    "Michigan"
+   ],
+   "answer": 2,
+   "explain": "Harrison's troops fought warriors of Tecumseh's alliance at Prophetstown near the Tippecanoe River."
+  },
+  {
+   "id": "eh-0078",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which French sculptor designed the Statue of Liberty?",
+   "options": [
+    "Auguste Rodin",
+    "Frederic Auguste Bartholdi",
+    "Edgar Degas",
+    "Jean-Antoine Houdon"
+   ],
+   "answer": 1,
+   "explain": "Bartholdi spent about 20 years on the project. Some say he modeled the face on his mother."
+  },
+  {
+   "id": "eh-0079",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Mark Twain was the pen name of which writer?",
+   "options": [
+    "Samuel Clemens",
+    "Bret Harte",
+    "William Dean Howells",
+    "Ambrose Bierce"
+   ],
+   "answer": 0,
+   "explain": "'Mark twain' was a riverboat call meaning two fathoms, or 12 feet, of water, safe depth for a steamboat."
+  },
+  {
+   "id": "eh-0080",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which poet lived quietly in Amherst, Massachusetts, and wrote nearly 1,800 poems, most published after her death in 1886?",
+   "options": [
+    "Emily Dickinson",
+    "Louisa May Alcott",
+    "Julia Ward Howe",
+    "Emma Lazarus"
+   ],
+   "answer": 0,
+   "explain": "Fewer than a dozen of Emily Dickinson's poems were published while she lived."
+  },
+  {
+   "id": "eh-0081",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which newspaper publisher raised money from ordinary readers in 1885 to pay for the Statue of Liberty's pedestal?",
+   "options": [
+    "William Randolph Hearst",
+    "Horace Greeley",
+    "Adolph Ochs",
+    "Joseph Pulitzer"
+   ],
+   "answer": 3,
+   "explain": "Pulitzer's New York World printed the name of every donor, and more than 120,000 people gave."
+  },
+  {
+   "id": "eh-0082",
+   "period": 6,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which state, admitted in 1876, is nicknamed the 'Centennial State'?",
+   "options": [
+    "Nebraska",
+    "Nevada",
+    "Colorado",
+    "Montana"
+   ],
+   "answer": 2,
+   "explain": "Colorado joined the Union in the year of the nation's 100th birthday."
+  },
+  {
+   "id": "eh-0083",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1886 Haymarket bombing during a labor rally took place in which city?",
+   "options": [
+    "New York",
+    "Chicago",
+    "Pittsburgh",
+    "Detroit"
+   ],
+   "answer": 1,
+   "explain": "A bomb killed police officers at a rally for the eight-hour workday, and a wave of fear about radicals followed."
+  },
+  {
+   "id": "eh-0084",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The violent 1892 Homestead Strike took place at a steel plant owned by which company?",
+   "options": [
+    "U.S. Steel",
+    "Carnegie Steel",
+    "Bethlehem Steel",
+    "Standard Oil"
+   ],
+   "answer": 1,
+   "explain": "A gun battle between strikers and Pinkerton guards near Pittsburgh left several dead, and the union was crushed."
+  },
+  {
+   "id": "eh-0085",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "In 1894, 'Coxey's Army' of unemployed men marched to which city to ask for public works jobs?",
+   "options": [
+    "Washington, D.C.",
+    "New York City",
+    "Chicago",
+    "Philadelphia"
+   ],
+   "answer": 0,
+   "explain": "Jacob Coxey was arrested for walking on the Capitol grass, but his idea of public works came back in the New Deal."
+  },
+  {
+   "id": "eh-0086",
+   "period": 6,
+   "themes": [
+    "peopling",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Andrew Carnegie immigrated to the United States as a boy from which country?",
+   "options": [
+    "Ireland",
+    "Germany",
+    "Switzerland",
+    "Scotland"
+   ],
+   "answer": 3,
+   "explain": "Carnegie's family came to Pittsburgh in 1848, and he started work at age 13 in a cotton mill."
+  },
+  {
+   "id": "eh-0087",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which Rhode Island seaside town became famous for the huge Gilded Age summer 'cottages' of the very rich?",
+   "options": [
+    "Providence",
+    "Nantucket",
+    "Newport",
+    "Bar Harbor"
+   ],
+   "answer": 2,
+   "explain": "The Vanderbilts' 70-room 'cottage,' The Breakers, was finished in Newport in 1895."
+  },
+  {
+   "id": "eh-0088",
+   "period": 6,
+   "themes": [
+    "identity",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Booker T. Washington's 1895 'Atlanta Compromise' speech urged Black Americans to focus first on what?",
+   "options": [
+    "Winning the right to vote",
+    "Moving to Africa",
+    "Job skills and economic progress",
+    "Ending segregation in court"
+   ],
+   "answer": 2,
+   "explain": "W.E.B. Du Bois later criticized the speech for accepting segregation."
+  },
+  {
+   "id": "eh-0089",
+   "period": 6,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1895, W.E.B. Du Bois became the first Black American to earn a PhD from which university?",
+   "options": [
+    "Yale",
+    "Harvard",
+    "Howard",
+    "Columbia"
+   ],
+   "answer": 1,
+   "explain": "Du Bois later wrote The Souls of Black Folk (1903) and helped found the NAACP."
+  },
+  {
+   "id": "eh-0090",
+   "period": 6,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "The Ghost Dance religion that spread among Plains peoples around 1890 promised what?",
+   "options": [
+    "The return of the buffalo and the old ways",
+    "Wealth from gold found on reservations",
+    "Peace treaties with the United States",
+    "New farms in Indian Territory"
+   ],
+   "answer": 0,
+   "explain": "Fear of the Ghost Dance led to Sitting Bull's killing and to the Wounded Knee massacre in 1890."
+  },
+  {
+   "id": "eh-0091",
+   "period": 6,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1889 Johnstown Flood, which killed more than 2,200 people when a dam failed, struck which state?",
+   "options": [
+    "Ohio",
+    "New York",
+    "West Virginia",
+    "Pennsylvania"
+   ],
+   "answer": 3,
+   "explain": "The dam belonged to a private club of wealthy Pittsburgh industrialists. Clara Barton's Red Cross helped survivors."
+  },
+  {
+   "id": "eh-0093",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city first held its famous marathon in 1897, now the world's oldest annual marathon?",
+   "options": [
+    "New York",
+    "Chicago",
+    "Boston",
+    "Philadelphia"
+   ],
+   "answer": 2,
+   "explain": "The Boston Marathon began a year after the first modern Olympics, which included a marathon."
+  },
+  {
+   "id": "eh-0094",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Where is Ulysses S. Grant buried?",
+   "options": [
+    "Arlington, Virginia",
+    "New York City",
+    "Galena, Illinois",
+    "Washington, D.C."
+   ],
+   "answer": 1,
+   "explain": "Grant's Tomb in Manhattan, dedicated in 1897, is the largest mausoleum in North America."
+  },
+  {
+   "id": "eh-0095",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "After the government bought Ford's Theatre, part of the building collapsed in 1893 while it was being used as what?",
+   "options": [
+    "Federal offices",
+    "A church",
+    "A hospital",
+    "A school"
+   ],
+   "answer": 0,
+   "explain": "Floors gave way in the War Department office there, killing 22 clerks. The theater did not reopen until 1968."
+  },
+  {
+   "id": "eh-0096",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which Pittsburgh company began selling bottled tomato ketchup in 1876?",
+   "options": [
+    "Heinz",
+    "Campbell's",
+    "Kellogg's",
+    "Hershey's"
+   ],
+   "answer": 0,
+   "explain": "Henry J. Heinz sold his ketchup in clear bottles so buyers could see it was pure."
+  },
+  {
+   "id": "eh-0097",
+   "period": 6,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which reporter set a record by traveling around the world in 72 days in 1889 and 1890?",
+   "options": [
+    "Ida Tarbell",
+    "Ida B. Wells",
+    "Jane Addams",
+    "Nellie Bly"
+   ],
+   "answer": 3,
+   "explain": "Nellie Bly tried to beat the 80 days of Jules Verne's novel and finished in just over 72."
+  },
+  {
+   "id": "eh-0099",
+   "period": 4,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "York, a member of the Lewis and Clark expedition, was what?",
+   "options": [
+    "A Shoshone guide hired in Montana",
+    "An enslaved man owned by William Clark",
+    "A French fur trader from St. Louis",
+    "An Army officer from Virginia"
+   ],
+   "answer": 1,
+   "explain": "York hunted, scouted and voted on where to camp, yet Clark refused to free him for years after the trip."
+  },
+  {
+   "id": "eh-0100",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "The Hermitage, near Nashville, Tennessee, was the home of which president?",
+   "options": [
+    "James K. Polk",
+    "Andrew Jackson",
+    "Andrew Johnson",
+    "Zachary Taylor"
+   ],
+   "answer": 1,
+   "explain": "Jackson is buried at the Hermitage beside his wife, Rachel."
+  },
+  {
+   "id": "eh-0101",
+   "period": 4,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In 1846, the United States and which country agreed to split the Oregon Country at the 49th parallel?",
+   "options": [
+    "Great Britain",
+    "Russia",
+    "Spain",
+    "France"
+   ],
+   "answer": 0,
+   "explain": "The Oregon Treaty set most of today's border with Canada west of the Rockies without a war."
+  },
+  {
+   "id": "eh-0102",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Which chief justice, appointed by Andrew Jackson in 1836, later wrote the Dred Scott decision?",
+   "options": [
+    "John Marshall",
+    "Salmon Chase",
+    "John Jay",
+    "Roger Taney"
+   ],
+   "answer": 3,
+   "explain": "Roger Taney served as chief justice from 1836 until his death in 1864."
+  },
+  {
+   "id": "eh-0103",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Which kind of passenger car, introduced by George Pullman in the 1860s, let travelers sleep on overnight trains?",
+   "options": [
+    "The dining car",
+    "The caboose",
+    "The sleeping car",
+    "The parlor bus"
+   ],
+   "answer": 2,
+   "explain": "Pullman's comfortable sleeping cars became so common that his name was used for any sleeper car."
+  },
+  {
+   "id": "eh-0104",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "By 1900, which form of transportation had about 190,000 miles of track across the United States?",
+   "options": [
+    "The streetcar",
+    "The canal",
+    "The railroad",
+    "The subway"
+   ],
+   "answer": 2,
+   "explain": "Railroads tied farms to cities and helped create national markets for goods."
+  },
+  {
+   "id": "eh-0105",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Jefferson first tried to buy which port city at the mouth of the Mississippi, which led to the Louisiana Purchase?",
+   "options": [
+    "Baton Rouge",
+    "New Orleans",
+    "Mobile",
+    "Natchez"
+   ],
+   "answer": 1,
+   "explain": "Western farmers shipped their crops down the Mississippi through New Orleans, so Jefferson wanted it in American hands."
+  },
+  {
+   "id": "eh-0106",
+   "period": 4,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "A slave revolt led by Toussaint Louverture, which helped convince Napoleon to sell Louisiana, took place in which French colony?",
+   "options": [
+    "Haiti",
+    "Martinique",
+    "Guadeloupe",
+    "Quebec"
+   ],
+   "answer": 0,
+   "explain": "The colony, then called Saint-Domingue, won independence as Haiti in 1804 after defeating a large French army."
+  },
+  {
+   "id": "eh-0107",
+   "period": 4,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "After leaving the St. Louis area in 1804, Lewis and Clark traveled up which river?",
+   "options": [
+    "The Ohio River",
+    "The Hudson River",
+    "The Colorado River",
+    "The Missouri River"
+   ],
+   "answer": 3,
+   "explain": "The Corps poled and rowed up the Missouri from near St. Louis to its headwaters in present-day Montana."
+  },
+  {
+   "id": "eh-0108",
+   "period": 4,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Before the War of 1812, Britain angered Americans with 'impressment.' What was it?",
+   "options": [
+    "Taxing American tea and paper",
+    "Arming Native nations in Florida",
+    "Seizing American land in Maine",
+    "Forcing American sailors into the British navy"
+   ],
+   "answer": 3,
+   "explain": "Britain claimed the right to take back deserters, but thousands of American citizens were also seized."
+  },
+  {
+   "id": "eh-0109",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1830, which early American steam locomotive famously raced a horse-drawn railroad car?",
+   "options": [
+    "The General",
+    "Old Ironsides",
+    "Tom Thumb",
+    "The Rocket"
+   ],
+   "answer": 2,
+   "explain": "The horse won after the little engine broke down, but the race still showed steam's promise."
+  },
+  {
+   "id": "eh-0110",
+   "period": 4,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Henry David Thoreau spent a night in jail in 1846 for refusing to pay a tax because he opposed slavery and which war?",
+   "options": [
+    "The War of 1812",
+    "The Mexican-American War",
+    "The Seminole War",
+    "The Black Hawk War"
+   ],
+   "answer": 1,
+   "explain": "Thoreau explained his protest in the essay now known as 'Civil Disobedience,' which later inspired Gandhi and King."
+  },
+  {
+   "id": "eh-0111",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which French visitor wrote Democracy in America after touring the United States in 1831 and 1832?",
+   "options": [
+    "Alexis de Tocqueville",
+    "The Marquis de Lafayette",
+    "Napoleon Bonaparte",
+    "Victor Hugo"
+   ],
+   "answer": 0,
+   "explain": "Tocqueville came to study American prisons and stayed to write a classic study of American democracy."
+  },
+  {
+   "id": "eh-0112",
+   "period": 4,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Which French hero of the American Revolution made a grand farewell tour of the United States in 1824 and 1825?",
+   "options": [
+    "The Marquis de Lafayette",
+    "Alexis de Tocqueville",
+    "The Comte de Rochambeau",
+    "Pierre L'Enfant"
+   ],
+   "answer": 0,
+   "explain": "Crowds greeted Lafayette in every state, and he became the first foreign guest to address the House of Representatives."
+  },
+  {
+   "id": "eh-0113",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1848 song 'Simple Gifts' came from which religious community?",
+   "options": [
+    "The Quakers",
+    "The Amish",
+    "The Puritans",
+    "The Shakers"
+   ],
+   "answer": 3,
+   "explain": "The Shakers were known for simple furniture and lively worship. Aaron Copland later used the tune in Appalachian Spring."
+  },
+  {
+   "id": "eh-0114",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Abigail Adams famously used which unfinished room of the White House to hang the family laundry?",
+   "options": [
+    "The Oval Office",
+    "The State Dining Room",
+    "The East Room",
+    "The Lincoln Bedroom"
+   ],
+   "answer": 2,
+   "explain": "The East Room was still unfinished when the Adamses moved in in 1800. The Oval Office was not built until 1909."
+  },
+  {
+   "id": "eh-0115",
+   "period": 4,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which state, admitted in 1803, was the first carved from the Northwest Territory?",
+   "options": [
+    "Indiana",
+    "Ohio",
+    "Illinois",
+    "Michigan"
+   ],
+   "answer": 1,
+   "explain": "The Northwest Ordinance of 1787 banned slavery in the territory, so Ohio entered as a free state."
+  },
+  {
+   "id": "eh-0116",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which author wrote The Red Badge of Courage, an 1895 novel about a young Union soldier?",
+   "options": [
+    "Mark Twain",
+    "Stephen Crane",
+    "Jack London",
+    "Henry James"
+   ],
+   "answer": 1,
+   "explain": "Stephen Crane was born after the war ended, yet his book was praised for its realism by veterans."
+  },
+  {
+   "id": "eh-0118",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Outlaw Billy the Kid was shot by Sheriff Pat Garrett in 1881 in which territory?",
+   "options": [
+    "Arizona",
+    "Texas",
+    "Indian Territory",
+    "New Mexico"
+   ],
+   "answer": 3,
+   "explain": "Billy the Kid, born Henry McCarty, was killed at Fort Sumner, New Mexico Territory."
+  },
+  {
+   "id": "eh-0119",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Wild Bill Hickok was shot in Deadwood in 1876 while playing which card game?",
+   "options": [
+    "Bridge",
+    "Blackjack",
+    "Poker",
+    "Solitaire"
+   ],
+   "answer": 2,
+   "explain": "The cards Hickok held, black aces and eights, became known as the 'dead man's hand.'"
+  },
+  {
+   "id": "eh-0120",
+   "period": 6,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Before the Little Bighorn, George Custer first became famous as a young general in which war?",
+   "options": [
+    "The Mexican-American War",
+    "The War of 1812",
+    "The Civil War",
+    "The Spanish-American War"
+   ],
+   "answer": 2,
+   "explain": "Custer became a brigadier general at 23 and was present at Lee's surrender at Appomattox."
+  },
+  {
+   "id": "eh-0121",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Edison's Kinetoscope of the 1890s let one viewer at a time watch what?",
+   "options": [
+    "Radio programs",
+    "Moving pictures",
+    "Color photographs",
+    "Stage plays"
+   ],
+   "answer": 1,
+   "explain": "Viewers peered through a peephole at a short film. Kinetoscope parlors opened in 1894."
+  },
+  {
+   "id": "eh-0122",
+   "period": 6,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Which justice wrote the lone dissent in Plessy v. Ferguson, declaring 'Our Constitution is color-blind'?",
+   "options": [
+    "John Marshall Harlan",
+    "Oliver Wendell Holmes",
+    "Roger Taney",
+    "Louis Brandeis"
+   ],
+   "answer": 0,
+   "explain": "Harlan, a former slaveholder from Kentucky, predicted that the ruling would prove as harmful as Dred Scott."
+  },
+  {
+   "id": "eh-0124",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The first college football game was played in 1869 between Rutgers and which other New Jersey school?",
+   "options": [
+    "Harvard",
+    "Yale",
+    "Georgetown",
+    "Princeton"
+   ],
+   "answer": 3,
+   "explain": "Rutgers won 6 to 4 in a game that looked more like soccer than modern football."
+  },
+  {
+   "id": "eh-0125",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which railroad tycoon and California governor founded a university in 1885 in memory of his son?",
+   "options": [
+    "Cornelius Vanderbilt",
+    "Collis Huntington",
+    "Leland Stanford",
+    "Jay Gould"
+   ],
+   "answer": 2,
+   "explain": "Leland Stanford helped lead the Central Pacific Railroad and took part in the golden spike ceremony in 1869."
+  },
+  {
+   "id": "eh-0126",
+   "period": 6,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Before becoming president, Theodore Roosevelt led the police board of which city in the 1890s?",
+   "options": [
+    "Boston",
+    "New York City",
+    "Chicago",
+    "Washington, D.C."
+   ],
+   "answer": 1,
+   "explain": "As police commissioner from 1895 to 1897, Roosevelt walked the streets at night to catch officers sleeping on duty."
+  },
+  {
+   "id": "eh-0127",
+   "period": 6,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Many Chinese immigrants of the 1800s first came to California to work in which activity?",
+   "options": [
+    "Gold mining",
+    "Cotton farming",
+    "Fur trapping",
+    "Whaling"
+   ],
+   "answer": 0,
+   "explain": "Chinese miners arrived during the Gold Rush, and many later built railroads and worked farms."
+  },
+  {
+   "id": "eh-0128",
+   "period": 6,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What were 'poll taxes,' used in the South after Reconstruction?",
+   "options": [
+    "Fees people had to pay before voting",
+    "Taxes on farm animals",
+    "Charges for using public roads",
+    "Fines for missing church"
+   ],
+   "answer": 0,
+   "explain": "Poll taxes, along with literacy tests, kept most Black and many poor white Southerners from voting."
+  },
+  {
+   "id": "eh-0129",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which kind of business did F.W. Woolworth, S.S. Kresge and others make famous, with items priced at five or ten cents?",
+   "options": [
+    "The drive-in movie",
+    "The supermarket chain",
+    "The gas station",
+    "The five-and-dime store"
+   ],
+   "answer": 3,
+   "explain": "Five-and-dime stores sold cheap everyday goods and spread to towns across the country."
+  },
+  {
+   "id": "eh-0130",
+   "period": 6,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president was elected in the disputed election of 1876?",
+   "options": [
+    "Samuel Tilden",
+    "Ulysses S. Grant",
+    "Rutherford B. Hayes",
+    "James Garfield"
+   ],
+   "answer": 2,
+   "explain": "Tilden won the popular vote, but a special commission gave all 20 disputed electoral votes to Hayes."
+  },
+  {
+   "id": "eh-0131",
+   "period": 6,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What did the 'grandfather clauses' passed by Southern states around 1900 do?",
+   "options": [
+    "Gave land to the grandsons of veterans",
+    "Let white men skip voting tests their ancestors never took",
+    "Let older citizens vote by mail",
+    "Required voters to be over 60"
+   ],
+   "answer": 1,
+   "explain": "Men whose grandfathers could vote before 1867 were exempt from literacy tests, which excluded nearly all Black men."
+  },
+  {
+   "id": "eh-0132",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which giant mail-order company sold everything from tools to houses through a famous catalog?",
+   "options": [
+    "General Electric",
+    "Sears, Roebuck and Co.",
+    "Standard Oil",
+    "Western Union"
+   ],
+   "answer": 1,
+   "explain": "Sears began as a watch company in 1886 and by the 1890s mailed huge catalogs to farm families."
+  },
+  {
+   "id": "eh-0133",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "The Washington Monument is shaped like which kind of ancient structure?",
+   "options": [
+    "An obelisk",
+    "A pyramid",
+    "A ziggurat",
+    "A pagoda"
+   ],
+   "answer": 0,
+   "explain": "Obelisks were tall, four-sided pillars with pointed tops, first raised in ancient Egypt."
+  },
+  {
+   "id": "eh-0134",
+   "period": 6,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "How did William Cody earn the nickname 'Buffalo Bill'?",
+   "options": [
+    "By taming a bison as a pet",
+    "By leading cavalry against the Lakota",
+    "By selling bison robes in New York",
+    "By hunting bison to feed railroad workers"
+   ],
+   "answer": 3,
+   "explain": "Cody claimed to have killed more than 4,000 bison in 18 months for the Kansas Pacific Railroad."
+  },
+  {
+   "id": "eh-0135",
+   "period": 6,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Arbor Day, first held in Nebraska in 1872, is a day for doing what?",
+   "options": [
+    "Honoring farmers",
+    "Cleaning rivers",
+    "Planting trees",
+    "Hunting game birds"
+   ],
+   "answer": 2,
+   "explain": "Nebraskans planted about a million trees on the first Arbor Day, on the nearly treeless prairie."
+  },
+  {
+   "id": "eh-0136",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Cheap paperback adventure stories of the late 1800s, often about the Wild West, were called what?",
+   "options": [
+    "Penny dreadfuls",
+    "Pulp comics",
+    "Dime novels",
+    "Gazettes"
+   ],
+   "answer": 2,
+   "explain": "Dime novels turned figures like Buffalo Bill and Deadwood Dick into heroes for young readers."
+  },
+  {
+   "id": "eh-0137",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Lewis Latimer, the son of parents who escaped slavery, drew the patent drawings for which invention by Alexander Graham Bell?",
+   "options": [
+    "The phonograph",
+    "The telephone",
+    "The light bulb",
+    "The radio"
+   ],
+   "answer": 1,
+   "explain": "Latimer improved carbon filaments for light bulbs and later worked for Thomas Edison's company."
+  },
+  {
+   "id": "eh-0138",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Before he led the expedition west, Meriwether Lewis worked for President Jefferson in which job?",
+   "options": [
+    "Private secretary",
+    "Secretary of War",
+    "White House cook",
+    "Postmaster General"
+   ],
+   "answer": 0,
+   "explain": "Lewis lived in the President's House as Jefferson's aide and trained in science before the trip."
+  },
+  {
+   "id": "eh-0139",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "James K. Polk, little known when he was nominated in 1844, is often called the first what?",
+   "options": [
+    "Third-party president",
+    "Vice president to win",
+    "Candidate to campaign by train",
+    "Dark horse candidate"
+   ],
+   "answer": 3,
+   "explain": "Polk was not a contender until the deadlocked Democratic convention turned to him on the ninth ballot."
+  },
+  {
+   "id": "eh-0140",
+   "period": 6,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Which 1871 law let President Grant use federal troops and courts against Klan violence in the South?",
+   "options": [
+    "The Pendleton Act",
+    "The Homestead Act",
+    "The Dawes Act",
+    "The Ku Klux Klan Act"
+   ],
+   "answer": 3,
+   "explain": "Grant used the law to suspend habeas corpus in nine South Carolina counties, and hundreds of Klansmen were arrested."
+  }
+ ]
+}

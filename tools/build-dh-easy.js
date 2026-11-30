@@ -143,6 +143,14 @@ Q.push(
   p4('cities-not-ctf', ['@citiesNotCTF'], ['@citymin'], 'states', 'Name a U.S. city with at least 100,000 residents that is not in California, Texas or Florida', 'Every city or other place with 100,000 or more residents in the Census Bureau 2023 estimates counts, except those in California, Texas and Florida (consolidated city-counties such as Nashville and Louisville, and Honolulu, included).'),
   p4('state-natcapital', ['@states', '@natcapitals'], ['@funafuti'], 'geography', 'Name a U.S. state or the capital city of a country', 'Any of the 50 states, and the capital of any of the 193 United Nations member countries (as designated by that country; where a country names more than one, each counts, and seats of government such as The Hague are accepted), count.'),
 );
+/* ---- batch 5 (2026-11-20) ---- */
+const p5 = (key, parts, jp, cat, prompt, note) => ({ key, b: 5, parts, jp, cat, prompt, note });
+Q.push(
+  p5('pres-war-defense', ['people-0001', 'people-0060', 'people-0062'], ['people-0062', 'people-0060'], 'presidents', 'Name a U.S. president, a Secretary of War or a Secretary of Defense', 'Any president, anyone who served as Secretary of War (the Cabinet post that ran the Army from 1789 to 1947; Pete Hegseth, who has also used that title since 2025, counts as Secretary of Defense) and anyone who has served as Secretary of Defense counts (acting secretaries not included).'),
+  p5('state-eu-am', ['@states', '@cont:Europe,Americas'], ['@liechtenstein'], 'geography', 'Name a U.S. state or a country in Europe, North America or South America', 'Any of the 50 states, and any UN member country that the UN statistical standard (M49) places in Europe or the Americas (including Central America and the Caribbean), counts. Russia, Turkey, Kazakhstan, Azerbaijan and Georgia, which span Europe and Asia, count, and so do Armenia and Cyprus, which are often counted as European.'),
+  p5('state-as-oc', ['@states', '@cont:Asia,Oceania'], ['@brunei'], 'geography', 'Name a U.S. state or a country in Asia or Oceania', 'Any of the 50 states, and any UN member country that the UN statistical standard (M49) places in Asia (including the Middle East and the Caucasus) or Oceania, counts. Countries that span two continents, such as Russia, Turkey, Egypt and Kazakhstan, count.'),
+  p5('vp-women-gov', ['people-0030', 'people-0098', '@womenGovX'], ['people-0098', 'people-0030'], 'vice-presidents', 'Name a U.S. vice president or a woman who has served as governor of a state', 'Any vice president, and any woman who has served as a state governor (acting governors included), counts.'),
+);
 const PRIM = JSON.parse(fs.readFileSync(path.join(__dirname, 'dh-easy-primaries.json'), 'utf8'));
 const primaries = () => { const seen = new Set(); const out = []; for (const list of Object.values(PRIM.cycles)) for (const n of list) if (!seen.has(n)) { seen.add(n); out.push({ name: n, aliases: (PRIM.aliases[n] || []).slice(), weight: 3 }); } return out; };
 const contCountries = regs => { const R = regs.split(','); return countries().filter(a => { const c = C.find(x => x.name === a.name); return R.includes(c.m49) || (c.alsoContinent || []).some(r => R.includes(r)); }); };
@@ -165,10 +173,14 @@ const CUSTOM_JP = {
   '@kiribati': { name: 'Kiribati', note: 'A Pacific nation of 33 atolls and islands, the only country with territory in all four hemispheres.' },
   '@root': { name: 'Elihu Root', note: 'Theodore Roosevelt’s secretary of state, he won the 1912 Nobel Peace Prize for his work on international arbitration treaties.' },
   '@funafuti': { name: 'Funafuti', note: 'Tuvalu’s capital, an atoll in the central Pacific that is home to more than half of the country’s people.' },
+  '@liechtenstein': { name: 'Liechtenstein', note: 'A German-speaking principality of about 40,000 people between Switzerland and Austria, one of only two doubly landlocked countries.' },
+  '@brunei': { name: 'Brunei', note: 'A small, oil-rich sultanate on the island of Borneo, ruled by Sultan Hassanal Bolkiah since 1967.' },
   '@tuvalu': { name: 'Tuvalu', note: 'A Pacific island nation of about 11,000 people, it joined the United Nations in 2000.' },
 };
 
-const NOMERGE = new Set(['john breckinridge', 'benjamin harrison v']); // distinct people whose full name is another answer's alias
+const NOMERGE = new Set(['john breckinridge', 'benjamin harrison v', 'adlai stevenson ii']); // distinct people whose full name is another answer's alias
+const AMBIG = { 'president adams': 'John Quincy Adams', 'adlai stevenson': 'Adlai Stevenson II', 'adlai e stevenson': 'Adlai Stevenson II', 'george bush': 'George W. Bush' };
+const PREFER = { 'adlai stevenson': 'Adlai Stevenson II', 'adlai e stevenson': 'Adlai Stevenson II' }; // when both are answers, the plain name means the 1952 and 1956 nominee
 const EXTRA_ALIAS = { 'Benjamin Franklin': ['Ben Franklin'], 'Samuel Adams': ['Sam Adams'] };
 const NOTE_FIX = { 'Lansing': 'Michigan’s capital, a city of about 112,000 people (Census Bureau 2023 estimate).', 'James Guthrie': 'Treasury secretary under Franklin Pierce from 1853 to 1857, he later represented Kentucky in the U.S. Senate from 1865 until ill health forced him to resign in 1868.' };
 const existing = []; for (const q of Object.values(SRC)) existing.push({ id: q.id, set: new Set(q.answers.map(a => norm(a.name))) });
@@ -189,9 +201,12 @@ Q.forEach((c, n) => {
   // an alias that is exactly another answer's name belongs to that answer only
   const names = new Set(ans.map(a => norm(a.name))); for (const a of ans) a.aliases = a.aliases.filter(al => norm(al) === norm(a.name) || !names.has(norm(al)) || !(NOMERGE.has(norm(al)) || NOMERGE.has(norm(a.name))));
   { // a bare surname alias shared by two or more answers credits nobody in particular: drop it (batch 4 on, and for split-off answers such as Benjamin Harrison V)
-    const sur = {}; for (const a of ans) { const w = norm(a.name).split(' '); const s = w[w.length - 1] === 'v' || w[w.length - 1] === 'ii' || w[w.length - 1] === 'iii' ? w[w.length - 2] : w[w.length - 1]; sur[s] = (sur[s] || 0) + 1; }
-    for (const a of ans) if (c.b >= 4 || NOMERGE.has(norm(a.name))) a.aliases = a.aliases.filter(al => /\s/.test(al.trim()) || (sur[norm(al)] || 0) < 2);
+    const sur = {}; for (const a of ans) { const w = norm(a.name).split(' '); const s = ['i', 'ii', 'iii', 'v'].includes(w[w.length - 1]) ? w[w.length - 2] : w[w.length - 1]; sur[s] = (sur[s] || 0) + 1; }
+    const lastOf = a => { const w = norm(a.name).split(' '); return ['i', 'ii', 'iii', 'v'].includes(w[w.length - 1]) ? w[w.length - 2] : w[w.length - 1]; };
+    const nmSur = new Set(ans.filter(a => NOMERGE.has(norm(a.name))).map(lastOf));
+    for (const a of ans) if (c.b >= 4 || NOMERGE.has(norm(a.name)) || nmSur.has(lastOf(a))) a.aliases = a.aliases.filter(al => /\s/.test(al.trim()) || (sur[norm(al)] || 0) < 2);
   }
+  for (const [al, who] of Object.entries(PREFER)) { const tgt = ans.find(a => a.name === who); if (!tgt) continue; for (const a of ans) if (a !== tgt) a.aliases = a.aliases.filter(x => norm(x) !== al); if (!tgt.aliases.some(x => norm(x) === al)) tgt.aliases.push(al === 'adlai stevenson' ? 'Adlai Stevenson' : 'Adlai E. Stevenson'); }
   for (const a of ans) for (const al of (EXTRA_ALIAS[a.name] || [])) if (!a.aliases.includes(al) && !ans.some(b => b !== a && (norm(b.name) === norm(al) || b.aliases.some(x => norm(x) === norm(al))))) a.aliases.push(al);
   if (c.b >= 3) { // batch 3+: a state capital and the same city from the Census list are one answer; a city's bare name is accepted when no other answer in the question shares it
     const city = new Map(); for (const a of ans) if (a._base) for (const al of [a.name, ...a.aliases]) city.set(norm(al), a); const bc = {}; for (const a of ans) if (a._base) (bc[norm(a._base)] = bc[norm(a._base)] || []).push(a); for (const k in bc) if (bc[k].length === 1 && !city.has(k)) city.set(k, bc[k][0]);
@@ -199,7 +214,9 @@ Q.forEach((c, n) => {
     const cnt = {}; for (const a of ans) if (a._base) cnt[norm(a._base)] = (cnt[norm(a._base)] || 0) + 1;
     for (const a of ans) if (a._base && cnt[norm(a._base)] === 1 && (a._dupN || 1) === 1 && !a.aliases.some(x => norm(x) === norm(a._base)) && norm(a.name) !== norm(a._base)) a.aliases.push(a._base);
   }
-  const ghw = ans.find(a => a.name === 'George H. W. Bush'); if (ghw && !keyOf.has(norm('George Bush'))) ghw.aliases.push('George Bush');
+  const ghw = ans.find(a => a.name === 'George H. W. Bush'); if (ghw && !keyOf.has(norm('George Bush')) && ans.some(a => a.name === 'George W. Bush')) ghw.aliases.push('George Bush');
+  // an alias that also names a different, famous person is kept only when that person is a valid answer too
+  for (const a of ans) a.aliases = a.aliases.filter(al => { const o = AMBIG[norm(al)]; return !o || o === a.name || ans.some(b => b.name === o); });
   // Dark Horse answer
   let jp = null;
   for (const j of c.jp) {
@@ -230,4 +247,4 @@ console.log(report.join('\n'));
 const bad = report.filter(r => / overlap 0\.(8[1-9]|9)/.test(r) || /JP: NONE/.test(r) || /^\S+ \S+\s+(\d{1,2}|[0-9]{1,2}) /.test(r));
 if (bad.length) console.log('PROBLEMS:\n' + bad.join('\n'));
 const strip = q => { const o = Object.assign({}, q); delete o._b; delete o._key; delete o._noteasy; return o; };
-if (!DRY) for (const b of [1, 2, 3, 4]) { const qs = out.filter(q => q._b === b && (b === 1 || !q._noteasy) && !DROP.has(q._key)).map(strip); fs.writeFileSync(path.join(DATA, `bank-easy-${b}.json`), JSON.stringify({ bank: 'easy-' + b, questions: qs })); console.log(`wrote bank-easy-${b}.json`, qs.length); }
+if (!DRY) for (const b of [1, 2, 3, 4, 5]) { const qs = out.filter(q => q._b === b && (b === 1 || !q._noteasy) && !DROP.has(q._key)).map(strip); fs.writeFileSync(path.join(DATA, `bank-easy-${b}.json`), JSON.stringify({ bank: 'easy-' + b, questions: qs })); console.log(`wrote bank-easy-${b}.json`, qs.length); }
