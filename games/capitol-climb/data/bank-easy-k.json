@@ -1,0 +1,3176 @@
+{
+ "bank": "easy-k",
+ "questions": [
+  {
+   "id": "ek-0001",
+   "period": 3,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Alexander Hamilton persuaded Congress to create which institution in 1791?",
+   "options": [
+    "The First Bank of the United States",
+    "The Federal Reserve",
+    "The New York Stock Exchange",
+    "The Internal Revenue Service"
+   ],
+   "answer": 0,
+   "explain": "Hamilton's national bank, chartered for 20 years in 1791, held government funds and issued paper money."
+  },
+  {
+   "id": "ek-0002",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "What is a tariff?",
+   "options": [
+    "A tax on personal income",
+    "A tax on imported goods",
+    "A loan from a bank",
+    "A fee to cross a bridge"
+   ],
+   "answer": 1,
+   "explain": "Tariffs were the federal government's main source of money for most of the 1800s and caused fierce fights between regions."
+  },
+  {
+   "id": "ek-0003",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Under the monetary standard the U.S. officially adopted in 1900, a paper dollar could be exchanged for a fixed amount of which metal?",
+   "options": [
+    "Silver",
+    "Copper",
+    "Gold",
+    "Platinum"
+   ],
+   "answer": 2,
+   "explain": "The Gold Standard Act of 1900 tied the dollar's value to gold. Americans lost the right to trade paper money for gold in 1933, and the last tie, for foreign governments, ended in 1971."
+  },
+  {
+   "id": "ek-0004",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "When many people rush to take their money out of a bank at the same time, it is called what?",
+   "options": [
+    "A bank holiday",
+    "A bull market",
+    "A bailout",
+    "A bank run"
+   ],
+   "answer": 3,
+   "explain": "Bank runs sank thousands of banks in the early 1930s, which is why federal deposit insurance was created in 1933."
+  },
+  {
+   "id": "ek-0005",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "In the 1970s, Americans struggled with prices rising quickly year after year. What is that called?",
+   "options": [
+    "Deflation",
+    "Inflation",
+    "A boom",
+    "A surplus"
+   ],
+   "answer": 1,
+   "explain": "Inflation topped 10 percent in some years of the 1970s, driven partly by soaring oil prices."
+  },
+  {
+   "id": "ek-0006",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Until 1965, U.S. dimes and quarters were made mostly of which metal?",
+   "options": [
+    "Gold",
+    "Nickel",
+    "Iron",
+    "Silver"
+   ],
+   "answer": 3,
+   "explain": "Dimes and quarters were 90 percent silver until rising silver prices led Congress to switch to copper-nickel coins in 1965."
+  },
+  {
+   "id": "ek-0007",
+   "period": 5,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "union-station",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which two companies built the first transcontinental railroad, meeting in Utah in 1869?",
+   "options": [
+    "Union Pacific and Central Pacific",
+    "Santa Fe and Southern Pacific",
+    "Baltimore and Ohio and Pennsylvania",
+    "Great Northern and Northern Pacific"
+   ],
+   "answer": 0,
+   "explain": "The Central Pacific built east from California and the Union Pacific built west from Nebraska."
+  },
+  {
+   "id": "ek-0008",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city is famous for its cable cars, first run up its steep hills in 1873?",
+   "options": [
+    "Seattle",
+    "Pittsburgh",
+    "San Francisco",
+    "Denver"
+   ],
+   "answer": 2,
+   "explain": "Andrew Hallidie ran the first cable car in San Francisco in 1873. A few lines still run today."
+  },
+  {
+   "id": "ek-0009",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city became known as the \"Motor City\" as the center of the auto industry?",
+   "options": [
+    "Detroit",
+    "Chicago",
+    "Cleveland",
+    "Pittsburgh"
+   ],
+   "answer": 0,
+   "explain": "Ford, General Motors and Chrysler all made Detroit their home, and by the 1920s it led the world in making cars."
+  },
+  {
+   "id": "ek-0010",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Paddle-wheel steamboats carried cotton and passengers up and down which great river in the 1800s?",
+   "options": [
+    "The Hudson",
+    "The Mississippi",
+    "The Columbia",
+    "The Potomac"
+   ],
+   "answer": 1,
+   "explain": "Steamboats turned the Mississippi into the busiest trade route of the interior, with New Orleans as its great port."
+  },
+  {
+   "id": "ek-0011",
+   "period": 5,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Before he became a famous writer, Mark Twain worked on the Mississippi River as what?",
+   "options": [
+    "A ferry builder",
+    "A river fisherman",
+    "A steamboat pilot",
+    "A lighthouse keeper"
+   ],
+   "answer": 2,
+   "explain": "Samuel Clemens earned his pilot's license in 1859. His pen name comes from a riverboat call meaning two fathoms deep."
+  },
+  {
+   "id": "ek-0012",
+   "period": 5,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Wells Fargo became famous in the West for running what along with its banking business?",
+   "options": [
+    "Steamboats",
+    "Railroads",
+    "Canals",
+    "Stagecoaches"
+   ],
+   "answer": 3,
+   "explain": "Founded in 1852, Wells Fargo carried gold, mail and passengers by stagecoach across the West."
+  },
+  {
+   "id": "ek-0013",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Grand Central Terminal, one of the world's most famous train stations, is in which city?",
+   "options": [
+    "Chicago",
+    "New York City",
+    "Philadelphia",
+    "Boston"
+   ],
+   "answer": 1,
+   "explain": "Grand Central Terminal opened in Manhattan in 1913 and is known for its huge main concourse and starry ceiling."
+  },
+  {
+   "id": "ek-0014",
+   "period": 5,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "union-station",
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Native Americans and settlers often called the steam locomotive by what nickname?",
+   "options": [
+    "The steel snake",
+    "The fire wagon",
+    "The thunder cart",
+    "The iron horse"
+   ],
+   "answer": 3,
+   "explain": "The \"iron horse\" carried settlers and soldiers onto the Plains and helped end the open range and Native independence."
+  },
+  {
+   "id": "ek-0015",
+   "period": 6,
+   "themes": [
+    "peopling",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Most immigrants who crossed the Atlantic around 1900 traveled on what?",
+   "options": [
+    "Steamships",
+    "Sailing ships",
+    "Airplanes",
+    "Clipper ships"
+   ],
+   "answer": 0,
+   "explain": "Steamships cut the Atlantic crossing to about a week, and many immigrants rode in the cheap, crowded steerage decks."
+  },
+  {
+   "id": "ek-0016",
+   "period": 6,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Neighborhoods like Little Italy and Chinatown grew up in American cities as examples of what?",
+   "options": [
+    "Military bases",
+    "Factory towns",
+    "Immigrant communities",
+    "Gold mining camps"
+   ],
+   "answer": 2,
+   "explain": "Immigrants often settled near people from their home country, where they could find familiar food, churches and help with jobs."
+  },
+  {
+   "id": "ek-0017",
+   "period": 6,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city has the oldest Chinatown in North America, dating to the Gold Rush?",
+   "options": [
+    "San Francisco",
+    "New York City",
+    "Seattle",
+    "Los Angeles"
+   ],
+   "answer": 0,
+   "explain": "Chinese immigrants settled in San Francisco from about 1848, and its Chinatown remains one of the largest outside Asia."
+  },
+  {
+   "id": "ek-0018",
+   "period": 6,
+   "themes": [
+    "environment-geography",
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Because trees were scarce, many settlers on the Great Plains built houses out of what?",
+   "options": [
+    "Brick",
+    "Sod",
+    "Stone",
+    "Bamboo"
+   ],
+   "answer": 1,
+   "explain": "Sod houses were cut from thick prairie grass and earth. They were cheap and warm but dusty and full of bugs."
+  },
+  {
+   "id": "ek-0019",
+   "period": 6,
+   "themes": [
+    "environment-geography",
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "In the land rush of April 1889, settlers raced to claim land in what is now which state?",
+   "options": [
+    "Nebraska",
+    "Kansas",
+    "Oklahoma",
+    "Wyoming"
+   ],
+   "answer": 2,
+   "explain": "About 50,000 people lined up for the 1889 rush into former Indian Territory. Those who slipped in early were called \"Sooners.\""
+  },
+  {
+   "id": "ek-0020",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which mountain range did pioneers on the Oregon Trail have to cross on their way west?",
+   "options": [
+    "The Appalachians",
+    "The Adirondacks",
+    "The Ozarks",
+    "The Rocky Mountains"
+   ],
+   "answer": 3,
+   "explain": "Most wagons crossed the Rockies at South Pass in Wyoming, a broad, gentle gap discovered by fur trappers."
+  },
+  {
+   "id": "ek-0021",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Santa Fe Trail, opened in 1821, linked Missouri with Santa Fe, then part of which country?",
+   "options": [
+    "Spain",
+    "Mexico",
+    "France",
+    "Texas"
+   ],
+   "answer": 1,
+   "explain": "Mexico won independence from Spain in 1821 and opened Santa Fe to American traders, who hauled goods along the trail."
+  },
+  {
+   "id": "ek-0022",
+   "period": 6,
+   "themes": [
+    "environment-geography",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Hawaii was annexed by the United States in which year, during the Spanish-American War?",
+   "options": [
+    "1850",
+    "1912",
+    "1941",
+    "1898"
+   ],
+   "answer": 3,
+   "explain": "Congress annexed Hawaii in 1898, five years after American businessmen overthrew Queen Liliuokalani."
+  },
+  {
+   "id": "ek-0023",
+   "period": 6,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Chief Joseph led which Native nation on a desperate flight toward Canada in 1877?",
+   "options": [
+    "The Nez Perce",
+    "The Apache",
+    "The Comanche",
+    "The Seminole"
+   ],
+   "answer": 0,
+   "explain": "Chief Joseph's Nez Perce traveled about 1,170 miles before surrendering near the Canadian border, saying he would \"fight no more forever.\""
+  },
+  {
+   "id": "ek-0024",
+   "period": 6,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Land set aside by the U.S. government for a Native nation is called what?",
+   "options": [
+    "A homestead",
+    "A territory",
+    "A reservation",
+    "A commons"
+   ],
+   "answer": 2,
+   "explain": "Treaties and laws moved many Native nations onto reservations in the 1800s. Today there are about 326 of them."
+  },
+  {
+   "id": "ek-0025",
+   "period": 9,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Which Native nation has the largest reservation in the United States?",
+   "options": [
+    "The Navajo",
+    "The Cherokee",
+    "The Lakota",
+    "The Hopi"
+   ],
+   "answer": 0,
+   "explain": "The Navajo Nation covers about 27,000 square miles in Arizona, New Mexico and Utah."
+  },
+  {
+   "id": "ek-0026",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Making identical, interchangeable parts helped make possible which way of manufacturing?",
+   "options": [
+    "Hand weaving",
+    "Mass production",
+    "Home crafting",
+    "Custom tailoring"
+   ],
+   "answer": 1,
+   "explain": "With identical parts, guns, clocks and later cars could be assembled quickly and repaired easily."
+  },
+  {
+   "id": "ek-0027",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which Pennsylvania city became known as the \"Steel City\"?",
+   "options": [
+    "Philadelphia",
+    "Harrisburg",
+    "Pittsburgh",
+    "Scranton"
+   ],
+   "answer": 2,
+   "explain": "Pittsburgh's mills, including Andrew Carnegie's, made it the center of the American steel industry by the late 1800s."
+  },
+  {
+   "id": "ek-0028",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Crowded, hot workshops where immigrants sewed clothing for very low pay were called what?",
+   "options": [
+    "Workhouses",
+    "Guildhalls",
+    "Factories",
+    "Sweatshops"
+   ],
+   "answer": 3,
+   "explain": "Sweatshops in cities like New York paid by the piece and kept workers at long hours in unsafe rooms."
+  },
+  {
+   "id": "ek-0029",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Photographer Lewis Hine took thousands of pictures in the early 1900s to expose which problem?",
+   "options": [
+    "Polluted rivers",
+    "Child labor",
+    "City crime",
+    "Bad roads"
+   ],
+   "answer": 1,
+   "explain": "Hine photographed children in mills, mines and fields for the National Child Labor Committee to build support for reform."
+  },
+  {
+   "id": "ek-0030",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "A major goal of labor unions in the late 1800s was a workday of how many hours?",
+   "options": [
+    "Ten",
+    "Twelve",
+    "Six",
+    "Eight"
+   ],
+   "answer": 3,
+   "explain": "Workers often labored 10 to 12 hours a day. \"Eight hours for work, eight hours for rest\" was a union slogan."
+  },
+  {
+   "id": "ek-0031",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "When union members stop working together to demand better pay or conditions, what is it called?",
+   "options": [
+    "A strike",
+    "A boycott",
+    "A lockout",
+    "A blockade"
+   ],
+   "answer": 0,
+   "explain": "In a strike, workers refuse to work. In a lockout, by contrast, an employer shuts workers out."
+  },
+  {
+   "id": "ek-0032",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Which NASA program, between Mercury and Apollo, flew two astronauts at a time?",
+   "options": [
+    "Skylab",
+    "Artemis",
+    "Gemini",
+    "Voyager"
+   ],
+   "answer": 2,
+   "explain": "Gemini missions in 1965 and 1966 practiced spacewalks and docking, skills needed to reach the Moon."
+  },
+  {
+   "id": "ek-0033",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "In December 1968, Apollo 8 became the first crewed mission to do what?",
+   "options": [
+    "Orbit the Moon",
+    "Land on Mars",
+    "Dock with a space station",
+    "Walk in space"
+   ],
+   "answer": 0,
+   "explain": "Apollo 8 circled the Moon 10 times on Christmas Eve 1968, and its crew took the famous \"Earthrise\" photograph."
+  },
+  {
+   "id": "ek-0034",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Which world, long called the ninth planet, was discovered by American astronomer Clyde Tombaugh in 1930?",
+   "options": [
+    "Neptune",
+    "Pluto",
+    "Uranus",
+    "Ceres"
+   ],
+   "answer": 1,
+   "explain": "Tombaugh found Pluto at Lowell Observatory in Arizona. It was reclassified as a dwarf planet in 2006."
+  },
+  {
+   "id": "ek-0035",
+   "period": 7,
+   "themes": [
+    "peopling",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which famous physicist left Nazi Germany and settled in the United States in 1933?",
+   "options": [
+    "Isaac Newton",
+    "Marie Curie",
+    "Albert Einstein",
+    "Niels Bohr"
+   ],
+   "answer": 2,
+   "explain": "Einstein took a post at Princeton, New Jersey, and became a U.S. citizen in 1940."
+  },
+  {
+   "id": "ek-0036",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "air-and-space",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Katherine Johnson, honored in the film Hidden Figures, worked for NASA as what?",
+   "options": [
+    "An astronaut",
+    "A rocket pilot",
+    "A doctor",
+    "A mathematician"
+   ],
+   "answer": 3,
+   "explain": "Johnson calculated flight paths for early missions, including John Glenn's 1962 orbit. She received the Presidential Medal of Freedom in 2015."
+  },
+  {
+   "id": "ek-0037",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "In 2020, which private company became the first to fly NASA astronauts to the International Space Station?",
+   "options": [
+    "Boeing",
+    "SpaceX",
+    "Lockheed Martin",
+    "Blue Origin"
+   ],
+   "answer": 1,
+   "explain": "SpaceX's Crew Dragon carried Bob Behnken and Doug Hurley to the station in May 2020."
+  },
+  {
+   "id": "ek-0038",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "NASA's program to return astronauts to the Moon is named after which figure from Greek myth?",
+   "options": [
+    "Hercules",
+    "Athena",
+    "Zeus",
+    "Artemis"
+   ],
+   "answer": 3,
+   "explain": "In Greek myth Artemis is the twin sister of Apollo. Artemis I flew an uncrewed capsule around the Moon in 2022."
+  },
+  {
+   "id": "ek-0039",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Which large space telescope, launched in December 2021, studies the universe in infrared light?",
+   "options": [
+    "The James Webb",
+    "The Hubble",
+    "The Kepler",
+    "The Spitzer"
+   ],
+   "answer": 0,
+   "explain": "The James Webb Space Telescope orbits about a million miles from Earth and sees galaxies formed soon after the Big Bang."
+  },
+  {
+   "id": "ek-0040",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "In 2025, the U.S. Mint stopped making which coin because it cost more to produce than it was worth?",
+   "options": [
+    "The nickel",
+    "The dime",
+    "The penny",
+    "The half-dollar"
+   ],
+   "answer": 2,
+   "explain": "Each penny cost nearly 4 cents to make. The Mint struck its last pennies for circulation in November 2025, though old ones remain legal tender."
+  },
+  {
+   "id": "ek-0041",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Why is the five-cent coin called a nickel?",
+   "options": [
+    "It is made partly of nickel",
+    "It was designed by a man named Nickel",
+    "It shows a nickel mine",
+    "It was first made in Nickelton"
+   ],
+   "answer": 0,
+   "explain": "Since 1866 the five-cent coin has been made of copper and nickel (except during World War II), three parts copper to one part nickel."
+  },
+  {
+   "id": "ek-0042",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "On Wall Street, what does a \"bear market\" mean is happening to stock prices?",
+   "options": [
+    "They are rising fast",
+    "They are falling",
+    "They are staying flat",
+    "They are hitting records"
+   ],
+   "answer": 1,
+   "explain": "A bear market is a long fall in prices, usually 20 percent or more. A bull market is a long rise."
+  },
+  {
+   "id": "ek-0043",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Mining towns that were abandoned once the gold or silver ran out became known as what?",
+   "options": [
+    "Boom towns",
+    "Company towns",
+    "Ghost towns",
+    "Cow towns"
+   ],
+   "answer": 2,
+   "explain": "Towns like Bodie, California, boomed and then emptied when the mines played out, leaving empty buildings behind."
+  },
+  {
+   "id": "ek-0044",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In the 1920s, many families bought cars and radios \"on the installment plan.\" What did that mean?",
+   "options": [
+    "Paying in gold coins",
+    "Trading old goods for new",
+    "Paying the full price up front",
+    "Paying a little each month"
+   ],
+   "answer": 3,
+   "explain": "Buying on credit spread quickly in the 1920s, letting families take goods home and pay over time with interest."
+  },
+  {
+   "id": "ek-0045",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Sleek, fast sailing ships of the 1840s and 1850s that raced cargo to China and California were called what?",
+   "options": [
+    "Ironclads",
+    "Clipper ships",
+    "Steamboats",
+    "Galleons"
+   ],
+   "answer": 1,
+   "explain": "American clipper ships, like the Flying Cloud, could sail from New York around South America to San Francisco in about 89 days."
+  },
+  {
+   "id": "ek-0046",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which heavy covered wagon, built in Pennsylvania, hauled freight over the mountains before railroads?",
+   "options": [
+    "The chuck wagon",
+    "The stagecoach",
+    "The buckboard",
+    "The Conestoga wagon"
+   ],
+   "answer": 3,
+   "explain": "Conestoga wagons had boat-shaped beds that kept loads from shifting on steep roads. They were pulled by teams of horses."
+  },
+  {
+   "id": "ek-0047",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What nickname was given to Henry Ford's Model T?",
+   "options": [
+    "Tin Lizzie",
+    "Iron Maiden",
+    "Silver Bullet",
+    "Road Runner"
+   ],
+   "answer": 0,
+   "explain": "About 15 million Model Ts were built from 1908 to 1927, and drivers fondly called the car the Tin Lizzie."
+  },
+  {
+   "id": "ek-0048",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Chicago's elevated train system is known by what short nickname?",
+   "options": [
+    "The T",
+    "The Metro",
+    "The L",
+    "The Subway"
+   ],
+   "answer": 2,
+   "explain": "Chicago's \"L\" (short for elevated) began running in 1892 and still loops around the downtown area."
+  },
+  {
+   "id": "ek-0049",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "What was the car at the end of a freight train, where the crew rode and watched the train, called?",
+   "options": [
+    "The caboose",
+    "The tender",
+    "The boxcar",
+    "The flatcar"
+   ],
+   "answer": 0,
+   "explain": "Cabooses gave crews a place to work and sleep. Most were replaced by electronic devices in the 1980s."
+  },
+  {
+   "id": "ek-0050",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "In American folklore, the \"steel-driving man\" John Henry raced against what kind of machine?",
+   "options": [
+    "A locomotive",
+    "A steam drill",
+    "A cotton gin",
+    "A tractor"
+   ],
+   "answer": 1,
+   "explain": "In the legend, John Henry beat a steam-powered drill while digging a railroad tunnel, then died with his hammer in his hand."
+  },
+  {
+   "id": "ek-0051",
+   "period": 7,
+   "themes": [
+    "identity",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "air-and-space",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1921, Bessie Coleman became the first African American woman to earn what?",
+   "options": [
+    "A law degree",
+    "An Olympic medal",
+    "A pilot's license",
+    "A seat in Congress"
+   ],
+   "answer": 2,
+   "explain": "Barred from U.S. flight schools, Coleman learned to fly in France and became a popular stunt pilot."
+  },
+  {
+   "id": "ek-0052",
+   "period": 9,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What is Ellis Island used for today?",
+   "options": [
+    "A Coast Guard base",
+    "A federal prison",
+    "A private resort",
+    "A museum of immigration"
+   ],
+   "answer": 3,
+   "explain": "Ellis Island closed as an immigration station in 1954 and reopened as an immigration museum in 1990."
+  },
+  {
+   "id": "ek-0053",
+   "period": 6,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Reasons like war, famine or poverty that drive people to leave their homeland are called what?",
+   "options": [
+    "Pull factors",
+    "Push factors",
+    "Trade factors",
+    "Price factors"
+   ],
+   "answer": 1,
+   "explain": "Push factors drive people out of a country. Pull factors, like jobs and freedom, draw them to a new one."
+  },
+  {
+   "id": "ek-0054",
+   "period": 5,
+   "themes": [
+    "peopling",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Most Irish immigrants of the 1840s and 1850s belonged to which religion?",
+   "options": [
+    "Lutheran",
+    "Jewish",
+    "Quaker",
+    "Roman Catholic"
+   ],
+   "answer": 3,
+   "explain": "Irish Catholic immigrants often faced prejudice from Protestant Americans, but they built churches, schools and political power."
+  },
+  {
+   "id": "ek-0055",
+   "period": 5,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which school for young children did German immigrants introduce to America in the 1850s?",
+   "options": [
+    "Kindergarten",
+    "High school",
+    "Boarding school",
+    "Sunday school"
+   ],
+   "answer": 0,
+   "explain": "Margarethe Schurz opened the first U.S. kindergarten in Wisconsin in 1856. The word is German for \"children's garden.\""
+  },
+  {
+   "id": "ek-0056",
+   "period": 7,
+   "themes": [
+    "peopling",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Since a 1917 law, people born in Puerto Rico have been what?",
+   "options": [
+    "Spanish citizens",
+    "Permanent visitors",
+    "U.S. citizens",
+    "Foreign nationals"
+   ],
+   "answer": 2,
+   "explain": "The Jones Act of 1917 made Puerto Ricans U.S. citizens. Puerto Rico remains a U.S. territory."
+  },
+  {
+   "id": "ek-0057",
+   "period": 9,
+   "themes": [
+    "peopling",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Since the 1980s, which country has been the largest source of immigrants to the United States?",
+   "options": [
+    "Mexico",
+    "China",
+    "India",
+    "Canada"
+   ],
+   "answer": 0,
+   "explain": "Mexico has long sent more immigrants than any other country, though in recent years more have come from Asia."
+  },
+  {
+   "id": "ek-0058",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Covered wagons with white canvas tops were nicknamed \"prairie\" what, because they looked like boats?",
+   "options": [
+    "Clippers",
+    "Schooners",
+    "Steamers",
+    "Canoes"
+   ],
+   "answer": 1,
+   "explain": "From a distance, the white canvas tops looked like sails, so pioneers called the wagons prairie schooners."
+  },
+  {
+   "id": "ek-0059",
+   "period": 6,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What job did windmills do for farmers on the dry Great Plains?",
+   "options": [
+    "Ground corn into flour",
+    "Made electricity for lights",
+    "Pumped water from wells",
+    "Cut wheat in the fields"
+   ],
+   "answer": 2,
+   "explain": "Windmills pumped groundwater for families and livestock, making farming possible far from rivers."
+  },
+  {
+   "id": "ek-0060",
+   "period": 9,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "What is a powwow?",
+   "options": [
+    "A treaty council with the Army",
+    "A Native wedding feast",
+    "A hunting trip for bison",
+    "A Native gathering with dancing and music"
+   ],
+   "answer": 3,
+   "explain": "Powwows bring Native people from many nations together for dance contests, drumming, singing and food."
+  },
+  {
+   "id": "ek-0061",
+   "period": 9,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "In 2016, the Standing Rock Sioux led large protests against what?",
+   "options": [
+    "A new dam",
+    "An oil pipeline",
+    "A gold mine",
+    "A highway"
+   ],
+   "answer": 1,
+   "explain": "Thousands joined protests against the Dakota Access Pipeline, which the tribe said threatened its water and sacred sites."
+  },
+  {
+   "id": "ek-0062",
+   "period": 9,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "In 1985, Wilma Mankiller became the first woman to lead which Native nation?",
+   "options": [
+    "The Navajo Nation",
+    "The Seminole Nation",
+    "The Oneida Nation",
+    "The Cherokee Nation"
+   ],
+   "answer": 3,
+   "explain": "Mankiller served as principal chief of the Cherokee Nation until 1995 and received the Presidential Medal of Freedom."
+  },
+  {
+   "id": "ek-0063",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In the 1960s, Cesar Chavez asked Americans to stop buying which fruit to support farm workers?",
+   "options": [
+    "Grapes",
+    "Oranges",
+    "Apples",
+    "Bananas"
+   ],
+   "answer": 0,
+   "explain": "Millions of Americans joined the grape boycott, and in 1970 major growers signed union contracts."
+  },
+  {
+   "id": "ek-0064",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Why did coal miners once carry canaries down into the mines?",
+   "options": [
+    "To keep them company",
+    "To eat insects in tunnels",
+    "To warn them of poison gas",
+    "To carry messages up"
+   ],
+   "answer": 2,
+   "explain": "A canary would sicken from carbon monoxide before people noticed, giving miners time to escape. British mines kept using canaries until 1986."
+  },
+  {
+   "id": "ek-0065",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "A town where one company owned the houses, the store and often the church was called what?",
+   "options": [
+    "A company town",
+    "A ghost town",
+    "A boom town",
+    "A county seat"
+   ],
+   "answer": 0,
+   "explain": "Mining and mill companies built towns for workers and often paid them in scrip spendable only at the company store."
+  },
+  {
+   "id": "ek-0066",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The United Auto Workers union represents workers in which industry?",
+   "options": [
+    "Coal mining",
+    "Automobile making",
+    "Steel making",
+    "Trucking"
+   ],
+   "answer": 1,
+   "explain": "The UAW, founded in 1935, won recognition at General Motors after the 1936-1937 sit-down strike in Flint, Michigan."
+  },
+  {
+   "id": "ek-0067",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "When a union negotiates one contract with an employer for all of its members, it is called what?",
+   "options": [
+    "Free enterprise",
+    "Arbitrage",
+    "Collective bargaining",
+    "Profit sharing"
+   ],
+   "answer": 2,
+   "explain": "The Wagner Act of 1935 guaranteed most private workers the right to organize and bargain collectively."
+  },
+  {
+   "id": "ek-0068",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Striking workers who march outside a workplace with signs form what?",
+   "options": [
+    "A bread line",
+    "An assembly line",
+    "A party line",
+    "A picket line"
+   ],
+   "answer": 3,
+   "explain": "Picket lines announce a strike and urge other workers and customers not to cross into the workplace."
+  },
+  {
+   "id": "ek-0069",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city became the meatpacking center of the United States in the late 1800s, with its huge Union Stock Yards?",
+   "options": [
+    "Kansas City",
+    "Chicago",
+    "Omaha",
+    "St. Louis"
+   ],
+   "answer": 1,
+   "explain": "Railroads brought cattle and hogs to Chicago's stockyards, opened in 1865, and refrigerated cars shipped the meat east."
+  },
+  {
+   "id": "ek-0070",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which breakfast food did the Kellogg brothers make popular from Battle Creek, Michigan?",
+   "options": [
+    "Oatmeal",
+    "Pancakes",
+    "Bagels",
+    "Corn flakes"
+   ],
+   "answer": 3,
+   "explain": "John Harvey and Will Keith Kellogg created flaked cereal in the 1890s, and Will founded the Kellogg company in 1906."
+  },
+  {
+   "id": "ek-0071",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In the early 1900s, which job connecting telephone calls was held mostly by young women?",
+   "options": [
+    "Switchboard operator",
+    "Lineman",
+    "Telegraph messenger",
+    "Radio announcer"
+   ],
+   "answer": 0,
+   "explain": "Operators plugged cords into switchboards to connect callers, and by 1946 about 250,000 women did the job."
+  },
+  {
+   "id": "ek-0072",
+   "period": 8,
+   "themes": [
+    "peopling",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which nickname is given to the warm Southern and Western states that grew fast after World War II?",
+   "options": [
+    "The Rust Belt",
+    "The Dust Bowl",
+    "The Sun Belt",
+    "The Frost Belt"
+   ],
+   "answer": 2,
+   "explain": "Air conditioning, military bases and new jobs drew millions to states like Florida, Texas, Arizona and California."
+  },
+  {
+   "id": "ek-0073",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Lewis Latimer, a Black inventor who worked with Thomas Edison, improved which invention?",
+   "options": [
+    "The light bulb",
+    "The telephone",
+    "The phonograph",
+    "The telegraph"
+   ],
+   "answer": 0,
+   "explain": "Latimer patented a better way to make carbon filaments in 1882, helping light bulbs last longer."
+  },
+  {
+   "id": "ek-0074",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Inventor Garrett Morgan is known for an early three-position version of which everyday device?",
+   "options": [
+    "The parking meter",
+    "The traffic signal",
+    "The car radio",
+    "The seat belt"
+   ],
+   "answer": 1,
+   "explain": "Morgan patented a traffic signal in 1923. He also invented a safety hood, an early gas mask, used in a 1916 tunnel rescue in Cleveland."
+  },
+  {
+   "id": "ek-0075",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Engineer Elijah McCoy's oiling devices for train engines may have inspired which phrase meaning \"the genuine article\"?",
+   "options": [
+    "Full steam ahead",
+    "On the right track",
+    "The real McCoy",
+    "The whole nine yards"
+   ],
+   "answer": 2,
+   "explain": "McCoy, son of people who escaped slavery, patented an automatic lubricator in 1872. The phrase's origin is debated, but he is often linked to it."
+  },
+  {
+   "id": "ek-0076",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Madam C. J. Walker became one of the wealthiest Black women of her time by selling what?",
+   "options": [
+    "Life insurance",
+    "Real estate",
+    "Newspapers",
+    "Hair-care products"
+   ],
+   "answer": 3,
+   "explain": "Walker built a business selling hair products for Black women and trained thousands of saleswomen across the country."
+  },
+  {
+   "id": "ek-0077",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Dr. Charles Drew developed ways to collect and store what, saving lives in World War II?",
+   "options": [
+    "Penicillin",
+    "Blood plasma",
+    "Vaccines",
+    "Oxygen tanks"
+   ],
+   "answer": 1,
+   "explain": "Drew directed early blood banks and the Blood for Britain program. He protested the rule that blood be separated by race."
+  },
+  {
+   "id": "ek-0078",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Before sending astronauts, NASA tested its Mercury capsule in January 1961 with which passenger?",
+   "options": [
+    "A dog",
+    "A cat",
+    "A mouse",
+    "A chimpanzee"
+   ],
+   "answer": 3,
+   "explain": "Ham the chimpanzee rode a Mercury capsule into space and back on January 31, 1961, months before Alan Shepard flew."
+  },
+  {
+   "id": "ek-0079",
+   "period": 8,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1979, an accident at the Three Mile Island power plant in Pennsylvania involved what kind of energy?",
+   "options": [
+    "Nuclear power",
+    "Coal power",
+    "Hydroelectric power",
+    "Solar power"
+   ],
+   "answer": 0,
+   "explain": "A partial meltdown at Three Mile Island in March 1979 was the most serious accident in U.S. commercial nuclear power history and slowed new plant building."
+  },
+  {
+   "id": "ek-0080",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "What is the largest bill the United States prints for everyday use today?",
+   "options": [
+    "The $50 bill",
+    "The $500 bill",
+    "The $100 bill",
+    "The $1,000 bill"
+   ],
+   "answer": 2,
+   "explain": "Larger bills like the $500 and $1,000 were last printed in 1945 and withdrawn from circulation in 1969."
+  },
+  {
+   "id": "ek-0081",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What new kind of store, first opened in Memphis in 1916, let shoppers take goods off the shelves themselves?",
+   "options": [
+    "A self-service grocery",
+    "A department store",
+    "A general store",
+    "A drive-through diner"
+   ],
+   "answer": 0,
+   "explain": "Clarence Saunders's Piggly Wiggly let customers serve themselves instead of handing a list to a clerk, the model for supermarkets."
+  },
+  {
+   "id": "ek-0082",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "The Dow Jones Industrial Average, begun in 1896, tracks what?",
+   "options": [
+    "The price of farm crops",
+    "Stock prices of big companies",
+    "The number of jobs",
+    "The value of gold"
+   ],
+   "answer": 1,
+   "explain": "Charles Dow's average began with 12 industrial companies. Today it follows 30 large companies."
+  },
+  {
+   "id": "ek-0083",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Before electric refrigerators, many families kept food cold in a wooden cabinet called what?",
+   "options": [
+    "A root cellar",
+    "A pantry",
+    "An icebox",
+    "A larder"
+   ],
+   "answer": 2,
+   "explain": "An iceman delivered blocks of ice for the icebox, a job that faded as electric refrigerators spread in the 1930s."
+  },
+  {
+   "id": "ek-0084",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1938 Fair Labor Standards Act set a standard workweek of how many hours by 1940?",
+   "options": [
+    "50",
+    "60",
+    "35",
+    "40"
+   ],
+   "answer": 3,
+   "explain": "Workers covered by the law earned overtime pay for hours beyond 40 a week, and the 40-hour week became the norm."
+  },
+  {
+   "id": "ek-0085",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "A single company that controls almost all of an industry, with no real competition, is called what?",
+   "options": [
+    "A cooperative",
+    "A monopoly",
+    "A union",
+    "A partnership"
+   ],
+   "answer": 1,
+   "explain": "Concern about monopolies like Standard Oil led Congress to pass the Sherman Antitrust Act in 1890."
+  },
+  {
+   "id": "ek-0086",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which machine began replacing horses and mules on American farms in the early 1900s?",
+   "options": [
+    "The steam shovel",
+    "The windmill",
+    "The cotton gin",
+    "The tractor"
+   ],
+   "answer": 3,
+   "explain": "Gasoline tractors spread quickly after Henry Ford's cheap Fordson model of 1917."
+  },
+  {
+   "id": "ek-0087",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which youth organization for farm children uses a green four-leaf clover as its symbol?",
+   "options": [
+    "4-H",
+    "The Boy Scouts",
+    "Future Farmers of America",
+    "The Camp Fire Girls"
+   ],
+   "answer": 0,
+   "explain": "The four H's stand for head, heart, hands and health. The clubs grew from rural youth programs of the early 1900s."
+  },
+  {
+   "id": "ek-0088",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which fruit did James Dole make famous by canning it in Hawaii in the early 1900s?",
+   "options": [
+    "Banana",
+    "Coconut",
+    "Pineapple",
+    "Mango"
+   ],
+   "answer": 2,
+   "explain": "Dole planted pineapples on Oahu in 1901 and later bought most of the island of Lanai for pineapple fields."
+  },
+  {
+   "id": "ek-0089",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Trans-Alaska Pipeline, finished in 1977, carries what across the state?",
+   "options": [
+    "Oil",
+    "Natural gas",
+    "Fresh water",
+    "Electricity"
+   ],
+   "answer": 0,
+   "explain": "The 800-mile pipeline carries crude oil from Prudhoe Bay on the Arctic coast to the port of Valdez."
+  },
+  {
+   "id": "ek-0090",
+   "period": 4,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "On the frontier, children of different ages often learned together in what kind of school?",
+   "options": [
+    "A boarding school",
+    "A one-room schoolhouse",
+    "A military academy",
+    "A grammar school"
+   ],
+   "answer": 1,
+   "explain": "One teacher taught all grades in a single room. Thousands of one-room schools served rural America into the 1900s."
+  },
+  {
+   "id": "ek-0091",
+   "period": 5,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Many forty-niners searched streams for gold by swirling gravel and water in what?",
+   "options": [
+    "A barrel",
+    "A sieve",
+    "A pan",
+    "A bucket"
+   ],
+   "answer": 2,
+   "explain": "Gold is heavy, so it sank to the bottom of the pan while the lighter gravel washed away."
+  },
+  {
+   "id": "ek-0092",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Why did ranchers burn a brand into the hides of their cattle?",
+   "options": [
+    "To keep insects away",
+    "To mark their age",
+    "To count them for taxes",
+    "To show who owned them"
+   ],
+   "answer": 3,
+   "explain": "Cattle grazed on the open range together, so brands let owners sort them out at the roundup."
+  },
+  {
+   "id": "ek-0093",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "On a cattle drive, what was the chuck wagon used for?",
+   "options": [
+    "Hauling the cowboys' beds",
+    "Cooking and carrying food",
+    "Carrying gold to market",
+    "Carrying water for cattle"
+   ],
+   "answer": 1,
+   "explain": "Rancher Charles Goodnight is credited with the first chuck wagon in 1866. The cook was often the boss of camp."
+  },
+  {
+   "id": "ek-0094",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which sporting event, with bronc riding and calf roping, grew out of cowboy work skills?",
+   "options": [
+    "The steeplechase",
+    "The Kentucky Derby",
+    "The horse show",
+    "The rodeo"
+   ],
+   "answer": 3,
+   "explain": "Cowboys held contests to show off their skills, and towns like Prescott, Arizona, began holding public rodeos in the 1880s."
+  },
+  {
+   "id": "ek-0095",
+   "period": 1,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "About half of the U.S. states have names that come from what?",
+   "options": [
+    "Native American words",
+    "Spanish saints",
+    "English kings",
+    "French explorers"
+   ],
+   "answer": 0,
+   "explain": "States like Massachusetts, Ohio, Texas, Kentucky and Utah take their names from Native words or nations."
+  },
+  {
+   "id": "ek-0096",
+   "period": 6,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Which Pacific Northwest city is named after a Duwamish and Suquamish leader?",
+   "options": [
+    "Tacoma",
+    "Spokane",
+    "Seattle",
+    "Portland"
+   ],
+   "answer": 2,
+   "explain": "Chief Si'ahl (Seattle) befriended early white settlers, who named their town after him in 1852."
+  },
+  {
+   "id": "ek-0097",
+   "period": 9,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "The right of federally recognized tribes to govern themselves is called what?",
+   "options": [
+    "Tribal sovereignty",
+    "States' rights",
+    "Home rule",
+    "Popular sovereignty"
+   ],
+   "answer": 0,
+   "explain": "Tribes have their own governments, courts and laws, a status recognized in treaties and Supreme Court decisions."
+  },
+  {
+   "id": "ek-0098",
+   "period": 1,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Hopi carvers make small wooden figures representing spirit beings. What are they called?",
+   "options": [
+    "Totem poles",
+    "Kachina dolls",
+    "Dream catchers",
+    "Corn dolls"
+   ],
+   "answer": 1,
+   "explain": "Katsina (kachina) figures teach Hopi children about the spirit beings honored in ceremonies."
+  },
+  {
+   "id": "ek-0099",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "During World War II, which phrase described the U.S. as the great supplier of weapons for the Allies?",
+   "options": [
+    "The city upon a hill",
+    "The land of opportunity",
+    "The arsenal of democracy",
+    "The workshop of the world"
+   ],
+   "answer": 2,
+   "explain": "Roosevelt used the phrase in a December 1940 radio talk, and American factories produced huge numbers of planes, tanks and ships."
+  },
+  {
+   "id": "ek-0100",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Which aircraft company, founded in Seattle in 1916, built the B-17 bomber in World War II?",
+   "options": [
+    "Lockheed",
+    "Douglas",
+    "Grumman",
+    "Boeing"
+   ],
+   "answer": 3,
+   "explain": "William Boeing founded his company in 1916. Its B-17 \"Flying Fortress\" was a key American bomber of World War II."
+  },
+  {
+   "id": "ek-0101",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "air-and-space",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1983, Guion Bluford became the first African American to do what?",
+   "options": [
+    "Walk on the Moon",
+    "Travel into space",
+    "Fly a jet airliner",
+    "Lead NASA"
+   ],
+   "answer": 1,
+   "explain": "Bluford, an Air Force pilot, flew on the space shuttle Challenger in August 1983."
+  },
+  {
+   "id": "ek-0102",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "In 1998, John Glenn flew into space again at age 77 aboard what?",
+   "options": [
+    "A Gemini capsule",
+    "The Russian Mir station",
+    "A SpaceX capsule",
+    "The space shuttle"
+   ],
+   "answer": 3,
+   "explain": "Glenn flew on Discovery in 1998, 36 years after his first orbit, and helped study how spaceflight affects older people."
+  },
+  {
+   "id": "ek-0103",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Telstar, launched in 1962, was the first satellite to relay what across the Atlantic?",
+   "options": [
+    "Live television pictures",
+    "Weather maps",
+    "Radio from the Moon",
+    "Ship positions"
+   ],
+   "answer": 0,
+   "explain": "Telstar carried the first live transatlantic TV broadcasts in July 1962, a milestone in global communications."
+  },
+  {
+   "id": "ek-0104",
+   "period": 5,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1849, Elizabeth Blackwell became the first woman in the United States to earn what?",
+   "options": [
+    "A law license",
+    "A seat in Congress",
+    "A medical degree",
+    "A ship captain's license"
+   ],
+   "answer": 2,
+   "explain": "Blackwell graduated from Geneva Medical College in New York in 1849 and later opened a hospital for poor women and children."
+  },
+  {
+   "id": "ek-0105",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "How did NASA's space shuttles return to Earth at the end of a mission?",
+   "options": [
+    "They landed on a runway like a plane",
+    "They splashed down in the ocean",
+    "They floated down by parachute on land",
+    "They docked at a floating platform"
+   ],
+   "answer": 0,
+   "explain": "The shuttle glided back unpowered and landed on a long runway, then flew again. The fleet retired in 2011."
+  },
+  {
+   "id": "ek-0106",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Before 1981, how did American astronauts usually come home from space?",
+   "options": [
+    "Landing on a runway",
+    "Splashing down in the ocean",
+    "Landing by parachute in Kansas",
+    "Docking at a space station"
+   ],
+   "answer": 1,
+   "explain": "Mercury, Gemini and Apollo capsules parachuted into the sea, where Navy ships picked up the crews."
+  },
+  {
+   "id": "ek-0107",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "In 1979, which women's rights leader became the first real woman pictured on a circulating U.S. coin?",
+   "options": [
+    "Sacagawea",
+    "Eleanor Roosevelt",
+    "Susan B. Anthony",
+    "Harriet Tubman"
+   ],
+   "answer": 2,
+   "explain": "The Susan B. Anthony dollar was issued from 1979 to 1981 and briefly again in 1999. Earlier coins showed the imaginary Lady Liberty."
+  },
+  {
+   "id": "ek-0108",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "The 50 State Quarters program, begun in 1999, put what on the backs of quarters?",
+   "options": [
+    "Portraits of all the governors",
+    "The flags of each state",
+    "Maps of the national parks",
+    "A design honoring each state"
+   ],
+   "answer": 3,
+   "explain": "From 1999 to 2008 the Mint issued five new state designs a year, and millions of Americans collected them."
+  },
+  {
+   "id": "ek-0109",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "In 1973, an oil embargo by Arab oil-producing nations caused what in the United States?",
+   "options": [
+    "A drop in gasoline prices",
+    "Gas shortages and long lines at pumps",
+    "The end of car manufacturing",
+    "A national ban on driving"
+   ],
+   "answer": 1,
+   "explain": "The embargo quadrupled oil prices, and drivers waited in long lines. It led to the 55-mile-per-hour speed limit and smaller cars."
+  },
+  {
+   "id": "ek-0110",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "About how long was the Oregon Trail, from Missouri to Oregon's Willamette Valley?",
+   "options": [
+    "About 200 miles",
+    "About 500 miles",
+    "About 5,000 miles",
+    "About 2,000 miles"
+   ],
+   "answer": 3,
+   "explain": "The trip took four to six months by wagon, and most pioneers walked much of the way beside their wagons."
+  },
+  {
+   "id": "ek-0111",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "What was the biggest killer of pioneers on the Oregon Trail?",
+   "options": [
+    "Diseases such as cholera",
+    "Attacks by Native Americans",
+    "Wild animals",
+    "Snowstorms"
+   ],
+   "answer": 0,
+   "explain": "Cholera and other diseases killed far more emigrants than conflict did. Many Native people traded with and helped travelers."
+  },
+  {
+   "id": "ek-0112",
+   "period": 9,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "National Hispanic Heritage Month runs from mid-September to mid-October. Why does it start on September 15?",
+   "options": [
+    "It is the birthday of Cesar Chavez",
+    "It marks the founding of St. Augustine",
+    "Several Latin American nations mark independence then",
+    "It is the anniversary of the Alamo"
+   ],
+   "answer": 2,
+   "explain": "Costa Rica, El Salvador, Guatemala, Honduras and Nicaragua all celebrate independence on September 15, and Mexico on September 16."
+  },
+  {
+   "id": "ek-0113",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Milton Hershey built an entire town in Pennsylvania around his factory making what?",
+   "options": [
+    "Chocolate",
+    "Steel",
+    "Glass",
+    "Cigars"
+   ],
+   "answer": 0,
+   "explain": "Hershey, Pennsylvania, grew around the chocolate factory Milton Hershey opened in 1905, with homes, schools and parks for workers."
+  },
+  {
+   "id": "ek-0114",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Engineer Willis Carrier is credited with inventing what in 1902?",
+   "options": [
+    "The electric fan",
+    "Modern air conditioning",
+    "The refrigerator",
+    "The space heater"
+   ],
+   "answer": 1,
+   "explain": "Carrier designed a system to control heat and humidity in a printing plant. Air conditioning later spread to homes and changed where Americans lived."
+  },
+  {
+   "id": "ek-0115",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Engineer Percy Spencer got the idea for which kitchen appliance after radar waves melted a candy bar in his pocket?",
+   "options": [
+    "The toaster",
+    "The dishwasher",
+    "The microwave oven",
+    "The electric stove"
+   ],
+   "answer": 2,
+   "explain": "Spencer patented the microwave oven in the 1940s while working on radar for the Raytheon company."
+  },
+  {
+   "id": "ek-0116",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Clarence Birdseye became famous in the 1920s for a new way of selling what?",
+   "options": [
+    "Canned soup",
+    "Bottled milk",
+    "Sliced bread",
+    "Frozen food"
+   ],
+   "answer": 3,
+   "explain": "Birdseye learned quick-freezing from Inuit fishermen in Labrador, and his frozen foods went on sale in 1930."
+  },
+  {
+   "id": "ek-0117",
+   "period": 5,
+   "themes": [
+    "peopling",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Gold Rush turned which small port town into a large city almost overnight?",
+   "options": [
+    "Los Angeles",
+    "San Francisco",
+    "San Diego",
+    "Monterey"
+   ],
+   "answer": 1,
+   "explain": "San Francisco grew from about 1,000 people in 1848 to roughly 25,000 by 1850."
+  },
+  {
+   "id": "ek-0118",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "In 1869, the first transcontinental railroad cut the trip across the country from months to about how long?",
+   "options": [
+    "About a day",
+    "About a month",
+    "About three months",
+    "About a week"
+   ],
+   "answer": 3,
+   "explain": "By train, the trip from New York to San Francisco took about a week, compared with months by wagon or by ship."
+  },
+  {
+   "id": "ek-0119",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Erie Canal was dug mostly by hand. What animals usually pulled the canal boats along it?",
+   "options": [
+    "Mules and horses",
+    "Oxen and cows",
+    "Dogs",
+    "Camels"
+   ],
+   "answer": 0,
+   "explain": "Mules and horses walked along a towpath beside the canal, pulling boats with long ropes."
+  },
+  {
+   "id": "ek-0120",
+   "period": 6,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "At Ellis Island, which language was spoken by most of the officials who questioned new arrivals?",
+   "options": [
+    "Latin",
+    "French",
+    "English",
+    "German"
+   ],
+   "answer": 2,
+   "explain": "Officials questioned immigrants in English, helped by interpreters who together spoke dozens of languages."
+  },
+  {
+   "id": "ek-0121",
+   "period": 5,
+   "themes": [
+    "peopling",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "In the 1850s, many Chinese immigrants came to California mainly to do what?",
+   "options": [
+    "Mine for gold",
+    "Fight in the Army",
+    "Run cattle ranches",
+    "Build warships"
+   ],
+   "answer": 0,
+   "explain": "Most early Chinese immigrants came for the Gold Rush. Later many built railroads, farmed and ran businesses."
+  },
+  {
+   "id": "ek-0122",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In the 1890s, which two-wheeled vehicle became a craze that gave many women new freedom to travel?",
+   "options": [
+    "The motorcycle",
+    "The bicycle",
+    "The scooter",
+    "The unicycle"
+   ],
+   "answer": 1,
+   "explain": "The \"safety bicycle,\" with two same-size wheels, set off a cycling boom. Susan B. Anthony said the bicycle did more to free women than anything else."
+  },
+  {
+   "id": "ek-0123",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which household appliance, sold widely from the 1920s, saved families hours of scrubbing clothes by hand?",
+   "options": [
+    "The vacuum cleaner",
+    "The sewing machine",
+    "The electric washing machine",
+    "The dishwasher"
+   ],
+   "answer": 2,
+   "explain": "Electric washing machines spread with home electricity, though many rural homes waited until the 1940s for power."
+  },
+  {
+   "id": "ek-0124",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What powered the machines in early New England textile mills, such as those at Lowell, Massachusetts?",
+   "options": [
+    "Steam engines burning coal",
+    "Electric motors",
+    "Teams of horses",
+    "Water wheels turned by rivers"
+   ],
+   "answer": 3,
+   "explain": "Mill towns were built beside rivers and falls, where canals and water wheels drove the spinning and weaving machines."
+  },
+  {
+   "id": "ek-0125",
+   "period": 5,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "California's state motto, a Greek word tied to the Gold Rush, means \"I have found it.\" What is the word?",
+   "options": [
+    "Excelsior",
+    "Eureka",
+    "Aurora",
+    "Utopia"
+   ],
+   "answer": 1,
+   "explain": "Eureka appears on California's state seal, adopted in 1849 as gold seekers flooded in. It became the official state motto in 1963."
+  },
+  {
+   "id": "ek-0126",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which animals pulled most covered wagons on the Oregon Trail?",
+   "options": [
+    "Camels",
+    "Donkeys",
+    "Ponies",
+    "Oxen"
+   ],
+   "answer": 3,
+   "explain": "Oxen were slow but strong, cheap and less likely to be stolen than horses, so most emigrant families chose them."
+  },
+  {
+   "id": "ek-0127",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The QWERTY keyboard layout used on computers today first came from which 1870s machine?",
+   "options": [
+    "The typewriter",
+    "The telegraph",
+    "The cash register",
+    "The adding machine"
+   ],
+   "answer": 0,
+   "explain": "Christopher Latham Sholes arranged the keys on his typewriter in the 1870s, and the QWERTY layout stuck."
+  },
+  {
+   "id": "ek-0128",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Industrial Revolution, with its factories and machines, began in which country before spreading to the United States?",
+   "options": [
+    "France",
+    "Germany",
+    "Britain",
+    "Spain"
+   ],
+   "answer": 2,
+   "explain": "Water-powered textile mills and steam engines appeared in Britain in the 1700s, and the ideas crossed the Atlantic by the 1790s."
+  },
+  {
+   "id": "ek-0129",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which kind of shopping center spread across the suburbs in the 1950s and 1960s?",
+   "options": [
+    "The shopping mall",
+    "The general store",
+    "The farmers market",
+    "The five-and-dime"
+   ],
+   "answer": 0,
+   "explain": "The first fully enclosed mall opened near Minneapolis in 1956, and malls soon became the center of suburban shopping."
+  },
+  {
+   "id": "ek-0130",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1920s, a time of jazz, flappers and booming business, are often called what?",
+   "options": [
+    "The Gilded Age",
+    "The Roaring Twenties",
+    "The Progressive Era",
+    "The Gay Nineties"
+   ],
+   "answer": 1,
+   "explain": "Cars, radios and movies spread quickly in the 1920s, until the stock market crash of 1929 ended the boom."
+  },
+  {
+   "id": "ek-0131",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "In the 1950s, which kind of locomotive replaced steam engines on most American railroads?",
+   "options": [
+    "Gas turbine",
+    "Coal-fired",
+    "Diesel",
+    "Wood-burning"
+   ],
+   "answer": 2,
+   "explain": "Diesel engines needed less upkeep than steam locomotives, and by about 1960 steam had nearly vanished from main lines."
+  },
+  {
+   "id": "ek-0132",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What is a labor union?",
+   "options": [
+    "A company owned by the government",
+    "A club for factory owners",
+    "A bank for working families",
+    "A group of workers who bargain together"
+   ],
+   "answer": 3,
+   "explain": "By joining together, workers in a union can press employers for better pay, hours and safety."
+  },
+  {
+   "id": "ek-0133",
+   "period": 6,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Plains nations who spoke different languages often talked with each other using what?",
+   "options": [
+    "Written letters",
+    "A sign language",
+    "Carved symbols",
+    "Spanish"
+   ],
+   "answer": 1,
+   "explain": "Plains Indian Sign Language let peoples like the Lakota, Cheyenne and Crow trade and make treaties despite different spoken languages."
+  },
+  {
+   "id": "ek-0134",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "What made SpaceX's Falcon 9 rockets different from most earlier rockets?",
+   "options": [
+    "They carry no fuel",
+    "They launch from airplanes",
+    "They are steered by pilots",
+    "Their boosters land and fly again"
+   ],
+   "answer": 3,
+   "explain": "Since 2015, Falcon 9 first stages have landed upright on pads or ships, cutting the cost of reaching space."
+  },
+  {
+   "id": "ek-0135",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Factory and other manual workers are often called what kind of workers?",
+   "options": [
+    "Blue-collar",
+    "White-collar",
+    "Gold-collar",
+    "Green-collar"
+   ],
+   "answer": 0,
+   "explain": "The name comes from the blue work shirts many laborers wore. Office workers are called white-collar."
+  },
+  {
+   "id": "ek-0136",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "A loan used to buy a house, paid back over many years, is called what?",
+   "options": [
+    "A pension",
+    "A dividend",
+    "A mortgage",
+    "A tariff"
+   ],
+   "answer": 2,
+   "explain": "Long-term mortgages became common after the 1930s, helping millions of families buy homes after World War II."
+  },
+  {
+   "id": "ek-0137",
+   "period": 6,
+   "themes": [
+    "environment-geography",
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "With few trees on the Great Plains, pioneers often burned what for cooking fuel?",
+   "options": [
+    "Dried buffalo and cow dung",
+    "Corn cobs only",
+    "Whale oil",
+    "Coal from nearby mines"
+   ],
+   "answer": 0,
+   "explain": "Pioneer children gathered dried \"buffalo chips,\" which burned quickly with little smoke, so families collected them by the sackful."
+  },
+  {
+   "id": "ek-0138",
+   "period": 6,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Many families say a relative's name was changed at Ellis Island. What do historians say?",
+   "options": [
+    "Officials changed every name",
+    "Officials rarely changed names",
+    "Names were changed only for children",
+    "Names were changed by the Statue's guards"
+   ],
+   "answer": 1,
+   "explain": "Officials checked names against ship lists made in Europe. Most name changes happened later, when immigrants chose them themselves."
+  },
+  {
+   "id": "ek-0139",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Buying a share of a company's stock makes you what?",
+   "options": [
+    "A lender to the company",
+    "An employee of the company",
+    "A part owner of the company",
+    "A customer of the company"
+   ],
+   "answer": 2,
+   "explain": "Shareholders own a slice of the company and may earn dividends or profit if the stock price rises."
+  },
+  {
+   "id": "ek-0140",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "A period when the economy shrinks and many people lose jobs is called what?",
+   "options": [
+    "Inflation",
+    "A boom",
+    "A surplus",
+    "A recession"
+   ],
+   "answer": 3,
+   "explain": "Recessions are usually shorter and milder than depressions like the one in the 1930s."
+  },
+  {
+   "id": "ek-0141",
+   "period": 5,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In small frontier towns, families bought flour, cloth and tools at a single shop called what?",
+   "options": [
+    "The department store",
+    "The general store",
+    "The supermarket",
+    "The drive-in"
+   ],
+   "answer": 1,
+   "explain": "The general store sold almost everything and often held the post office, making it the center of town life."
+  },
+  {
+   "id": "ek-0142",
+   "period": 3,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "What does a patent give an inventor?",
+   "options": [
+    "A government job",
+    "Free use of factories",
+    "A cash prize from Congress",
+    "The sole right to make and sell an invention for a time"
+   ],
+   "answer": 3,
+   "explain": "The Constitution lets Congress protect inventions, and the first U.S. patent law was passed in 1790."
+  },
+  {
+   "id": "ek-0143",
+   "period": 6,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Farmers who plowed up the tough grasslands of the Great Plains were nicknamed what?",
+   "options": [
+    "Sodbusters",
+    "Sooners",
+    "Cowpokes",
+    "Mountain men"
+   ],
+   "answer": 0,
+   "explain": "Steel plows let sodbusters break the thick prairie sod, turning grassland into wheat and corn fields."
+  },
+  {
+   "id": "ek-0144",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Since a national conference in 1939, American school buses have been painted what color?",
+   "options": [
+    "Red",
+    "White",
+    "Yellow",
+    "Green"
+   ],
+   "answer": 2,
+   "explain": "Educators chose a shade called \"school bus yellow\" because black lettering on it is easy to see in dim light."
+  },
+  {
+   "id": "ek-0145",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which Chicago skyscraper, finished in 1973, was the world's tallest building for more than 20 years?",
+   "options": [
+    "The Sears Tower",
+    "The Empire State Building",
+    "The Chrysler Building",
+    "The World Trade Center"
+   ],
+   "answer": 0,
+   "explain": "The 110-story Sears Tower, renamed Willis Tower in 2009, held the world record until 1998."
+  },
+  {
+   "id": "ek-0146",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1953, Swanson sold frozen meals on aluminum trays and named them after which new home invention?",
+   "options": [
+    "The microwave",
+    "The television",
+    "The radio",
+    "The refrigerator"
+   ],
+   "answer": 1,
+   "explain": "Swanson's \"TV dinners\" of turkey, cornbread stuffing and peas let families eat in front of their new TV sets."
+  },
+  {
+   "id": "ek-0147",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Which Alabama city, home of NASA's Marshall Space Flight Center and Space Camp, is nicknamed \"Rocket City\"?",
+   "options": [
+    "Birmingham",
+    "Mobile",
+    "Huntsville",
+    "Montgomery"
+   ],
+   "answer": 2,
+   "explain": "Wernher von Braun's team at NASA's Marshall Space Flight Center in Huntsville designed the rockets that carried Apollo crews."
+  },
+  {
+   "id": "ek-0148",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1926, Henry Ford gave his factory workers what, helping make the two-day weekend common?",
+   "options": [
+    "Free cars",
+    "Paid college tuition",
+    "A month of vacation",
+    "A five-day workweek"
+   ],
+   "answer": 3,
+   "explain": "Ford cut the workweek to five days with no cut in pay, arguing that people with free time would buy more goods, like cars."
+  },
+  {
+   "id": "ek-0149",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "The first widely used charge card, the Diners Club card of 1950, was meant for paying where?",
+   "options": [
+    "At gas stations",
+    "At restaurants",
+    "At movie theaters",
+    "At train stations"
+   ],
+   "answer": 1,
+   "explain": "A famous story, later admitted to be partly a publicity tale, says the founder forgot his wallet at a New York restaurant. Bank credit cards followed in the late 1950s."
+  },
+  {
+   "id": "ek-0150",
+   "period": 6,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "How long did most immigrants spend being inspected at Ellis Island?",
+   "options": [
+    "About a month",
+    "About a year",
+    "Several weeks",
+    "A few hours"
+   ],
+   "answer": 3,
+   "explain": "About 80 percent of arrivals passed through in a few hours. Only about 2 percent were turned away."
+  }
+ ]
+}
