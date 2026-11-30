@@ -198,28 +198,6 @@
    "explain": "On June 14, 1777, the Continental Congress resolved that the flag would have 13 stripes and 13 stars."
   },
   {
-   "id": "ef-0010",
-   "period": 3,
-   "themes": [
-    "culture-ideas",
-    "identity"
-   ],
-   "stops": [
-    "smithsonian-american-history",
-    "library-of-congress"
-   ],
-   "difficulty": 1,
-   "q": "Which song, first used by British soldiers to mock colonists, was taken up by Patriots as a proud tune?",
-   "options": [
-    "Home on the Range",
-    "Yankee Doodle",
-    "Dixie",
-    "Oh! Susanna"
-   ],
-   "answer": 1,
-   "explain": "British troops sang Yankee Doodle to tease the colonists, but American soldiers adopted it as their own during the Revolution."
-  },
-  {
    "id": "ef-0011",
    "period": 3,
    "themes": [
@@ -281,28 +259,6 @@
    ],
    "answer": 1,
    "explain": "The Coinage Act of 1792 set up a decimal money system, with 100 cents to the dollar."
-  },
-  {
-   "id": "ef-0014",
-   "period": 4,
-   "themes": [
-    "work-exchange-technology",
-    "environment-geography"
-   ],
-   "stops": [
-    "smithsonian-american-history",
-    "union-station"
-   ],
-   "difficulty": 1,
-   "q": "Which canal, opened in 1825, linked the Great Lakes to the Hudson River in New York?",
-   "options": [
-    "The Panama Canal",
-    "The Suez Canal",
-    "The C&O Canal",
-    "The Erie Canal"
-   ],
-   "answer": 3,
-   "explain": "The Erie Canal ran 363 miles from Buffalo to Albany and made New York City the nation's leading port."
   },
   {
    "id": "ef-0015",
@@ -410,28 +366,6 @@
    ],
    "answer": 2,
    "explain": "Little Women follows Meg, Jo, Beth and Amy March in Massachusetts during the Civil War."
-  },
-  {
-   "id": "ef-0020",
-   "period": 5,
-   "themes": [
-    "work-exchange-technology",
-    "environment-geography"
-   ],
-   "stops": [
-    "union-station",
-    "smithsonian-american-history"
-   ],
-   "difficulty": 1,
-   "q": "What was hammered in at Promontory Summit, Utah, in 1869 to finish the first transcontinental railroad?",
-   "options": [
-    "A silver bell",
-    "A brass plaque",
-    "An iron anchor",
-    "A golden spike"
-   ],
-   "answer": 3,
-   "explain": "On May 10, 1869, a ceremonial golden spike joined the Union Pacific and Central Pacific lines."
   },
   {
    "id": "ef-0021",
@@ -1050,28 +984,6 @@
    "explain": "The Treasury's Bullion Depository at Fort Knox, opened in 1937, holds a large share of the nation's gold reserves."
   },
   {
-   "id": "ef-0050",
-   "period": 7,
-   "themes": [
-    "america-world",
-    "identity"
-   ],
-   "stops": [
-    "wwii-memorial",
-    "smithsonian-american-history"
-   ],
-   "difficulty": 1,
-   "q": "Which poster character, flexing her arm in a red bandana, stood for women working in World War II factories?",
-   "options": [
-    "Lady Liberty",
-    "Rosie the Riveter",
-    "Molly Pitcher",
-    "Wonder Woman"
-   ],
-   "answer": 1,
-   "explain": "Rosie the Riveter became the symbol of millions of women who took factory jobs during World War II."
-  },
-  {
    "id": "ef-0051",
    "period": 8,
    "themes": [
@@ -1133,28 +1045,6 @@
    ],
    "answer": 1,
    "explain": "Armstrong and Aldrin planted an American flag near their lander, the Eagle, at Tranquility Base."
-  },
-  {
-   "id": "ef-0054",
-   "period": 8,
-   "themes": [
-    "work-exchange-technology",
-    "environment-geography"
-   ],
-   "stops": [
-    "smithsonian-american-history",
-    "union-station"
-   ],
-   "difficulty": 1,
-   "q": "What nationwide network of highways was begun in 1956 to link the nation's cities?",
-   "options": [
-    "The Lincoln Highway",
-    "The National Road",
-    "The Pan-American Highway",
-    "The Interstate Highway System"
-   ],
-   "answer": 3,
-   "explain": "The Federal-Aid Highway Act of 1956 funded the Interstate system, about 41,000 miles of highway in its first plan."
   },
   {
    "id": "ef-0055",
@@ -1476,27 +1366,6 @@
    "explain": "DJs like Kool Herc started hip-hop at Bronx parties in the 1970s, and it became a worldwide style."
   },
   {
-   "id": "ef-0070",
-   "period": 8,
-   "themes": [
-    "work-exchange-technology",
-    "culture-ideas"
-   ],
-   "stops": [
-    "union-station"
-   ],
-   "difficulty": 1,
-   "q": "Which national passenger rail company, which began service in 1971, runs trains out of Washington's Union Station?",
-   "options": [
-    "Greyhound",
-    "Conrail",
-    "Penn Central",
-    "Amtrak"
-   ],
-   "answer": 3,
-   "explain": "Congress created Amtrak in 1971 to take over most intercity passenger trains. Union Station is one of its busiest stops."
-  },
-  {
    "id": "ef-0071",
    "period": 9,
    "themes": [
@@ -1734,27 +1603,6 @@
    "explain": "NASA has landed rovers on Mars since 1997, and the four named here since 2004, studying its rocks for signs of ancient water and life."
   },
   {
-   "id": "ef-0082",
-   "period": 9,
-   "themes": [
-    "environment-geography",
-    "work-exchange-technology"
-   ],
-   "stops": [
-    "smithsonian-american-history"
-   ],
-   "difficulty": 1,
-   "q": "In 2005, which hurricane flooded most of New Orleans?",
-   "options": [
-    "Hurricane Andrew",
-    "Hurricane Katrina",
-    "Hurricane Sandy",
-    "Hurricane Harvey"
-   ],
-   "answer": 1,
-   "explain": "Hurricane Katrina broke the levees protecting New Orleans in August 2005, flooding about 80 percent of the city."
-  },
-  {
    "id": "ef-0083",
    "period": 7,
    "themes": [
@@ -1922,27 +1770,6 @@
    ],
    "answer": 1,
    "explain": "Larry Page and Sergey Brin founded Google in 1998, and \"to google\" became a verb."
-  },
-  {
-   "id": "ef-0091",
-   "period": 3,
-   "themes": [
-    "identity",
-    "politics-power"
-   ],
-   "stops": [
-    "washington-monument"
-   ],
-   "difficulty": 1,
-   "q": "The Washington Monument, the tallest structure in the capital, has what shape?",
-   "options": [
-    "A pyramid",
-    "A dome",
-    "An obelisk",
-    "An arch"
-   ],
-   "answer": 2,
-   "explain": "The Washington Monument is a 555-foot marble obelisk, a tall four-sided pillar that narrows to a pointed top."
   },
   {
    "id": "ef-0092",
@@ -2819,27 +2646,6 @@
    "explain": "American Gothic shows a stern Iowa farmer with a pitchfork beside a woman, in front of a house with a Gothic window."
   },
   {
-   "id": "ef-0133",
-   "period": 7,
-   "themes": [
-    "identity",
-    "peopling"
-   ],
-   "stops": [
-    "smithsonian-american-history"
-   ],
-   "difficulty": 1,
-   "q": "Columbus Day, a federal holiday since 1937, falls in which month?",
-   "options": [
-    "August",
-    "October",
-    "November",
-    "December"
-   ],
-   "answer": 1,
-   "explain": "Columbus Day falls on the second Monday in October, near the date of Columbus's 1492 landing in the Bahamas."
-  },
-  {
    "id": "ef-0134",
    "period": 8,
    "themes": [
@@ -2944,27 +2750,6 @@
    ],
    "answer": 1,
    "explain": "Iditarod mushers and their dog teams race about 1,000 miles from near Anchorage to Nome."
-  },
-  {
-   "id": "ef-0139",
-   "period": 5,
-   "themes": [
-    "work-exchange-technology",
-    "politics-power"
-   ],
-   "stops": [
-    "treasury"
-   ],
-   "difficulty": 1,
-   "q": "During the Civil War, the Union began printing paper money nicknamed what because of its ink color?",
-   "options": [
-    "Bluebacks",
-    "Silver notes",
-    "Greenbacks",
-    "Gold certificates"
-   ],
-   "answer": 2,
-   "explain": "The Legal Tender Act of 1862 created paper dollars printed in green ink, which people called greenbacks."
   },
   {
    "id": "ef-0140",
@@ -3181,25 +2966,235 @@
    "explain": "Little League began in Williamsport, Pennsylvania, in 1939, and its World Series has been played there since 1947."
   },
   {
-   "id": "ef-0150",
-   "period": 7,
+   "id": "ef-0151",
+   "period": 8,
    "themes": [
     "culture-ideas",
-    "work-exchange-technology"
+    "identity"
    ],
    "stops": [
     "smithsonian-american-history"
    ],
    "difficulty": 1,
-   "q": "Which board game, sold from 1935, has players buy properties like Boardwalk and Park Place?",
+   "q": "Father's Day, made a permanent national holiday in 1972, falls in which month?",
    "options": [
-    "Scrabble",
-    "Clue",
-    "Risk",
-    "Monopoly"
+    "May",
+    "July",
+    "August",
+    "June"
    ],
    "answer": 3,
-   "explain": "Parker Brothers began selling Monopoly in 1935, during the Great Depression."
+   "explain": "Father's Day falls on the third Sunday in June. A 1972 law made it a permanent national observance."
+  },
+  {
+   "id": "ef-0152",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city is nicknamed \"the Big Apple\"?",
+   "options": [
+    "Chicago",
+    "New York City",
+    "Boston",
+    "Philadelphia"
+   ],
+   "answer": 1,
+   "explain": "A sportswriter popularized \"the Big Apple\" for New York City in the 1920s, and a 1970s tourism campaign made it the city's best-known nickname."
+  },
+  {
+   "id": "ef-0153",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which city is nicknamed \"the Windy City\"?",
+   "options": [
+    "Boston",
+    "Denver",
+    "Detroit",
+    "Chicago"
+   ],
+   "answer": 3,
+   "explain": "Chicago has been called the Windy City since at least the 1870s. The name may refer to its lake breezes or to its boastful promoters."
+  },
+  {
+   "id": "ef-0154",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Rock and Roll Hall of Fame, opened in 1995, is in which city?",
+   "options": [
+    "Memphis",
+    "Cleveland",
+    "Nashville",
+    "Detroit"
+   ],
+   "answer": 1,
+   "explain": "The Rock and Roll Hall of Fame and Museum opened on the shore of Lake Erie in Cleveland, Ohio, in 1995."
+  },
+  {
+   "id": "ef-0155",
+   "period": 5,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which large park in the middle of Manhattan, designed by Frederick Law Olmsted and Calvert Vaux, first opened in the late 1850s?",
+   "options": [
+    "Prospect Park",
+    "Golden Gate Park",
+    "Central Park",
+    "Fairmount Park"
+   ],
+   "answer": 2,
+   "explain": "Central Park was the first major landscaped public park in an American city. Its first section opened to the public in 1858."
+  },
+  {
+   "id": "ef-0156",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "NASA's Mission Control, which guides astronauts in flight, is in which Texas city?",
+   "options": [
+    "Dallas",
+    "Austin",
+    "San Antonio",
+    "Houston"
+   ],
+   "answer": 3,
+   "explain": "Since 1965, crewed flights have been run from the Johnson Space Center in Houston, which is why astronauts radio \"Houston\" from space."
+  },
+  {
+   "id": "ef-0157",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "NASA launched the Apollo Moon missions from the Kennedy Space Center in which state?",
+   "options": [
+    "California",
+    "Florida",
+    "Texas",
+    "New Mexico"
+   ],
+   "answer": 1,
+   "explain": "The Apollo Saturn V rockets lifted off from Launch Complex 39 at the Kennedy Space Center on Florida's Atlantic coast."
+  },
+  {
+   "id": "ef-0158",
+   "period": 4,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which state is nicknamed the Lone Star State, after the single star on its flag?",
+   "options": [
+    "Alaska",
+    "Arizona",
+    "Texas",
+    "Nevada"
+   ],
+   "answer": 2,
+   "explain": "Texas flew a flag with a single star as an independent republic from 1836 to 1845, and its state flag keeps the lone star."
+  },
+  {
+   "id": "ef-0159",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which Nevada city, which boomed after the 1930s, is famous for its casinos and the neon-lit Strip?",
+   "options": [
+    "Reno",
+    "Carson City",
+    "Henderson",
+    "Las Vegas"
+   ],
+   "answer": 3,
+   "explain": "Nevada legalized casino gambling in 1931, and Las Vegas grew from a railroad town into a world-famous resort city."
+  },
+  {
+   "id": "ef-0160",
+   "period": 5,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which state is nicknamed the Golden State?",
+   "options": [
+    "California",
+    "Colorado",
+    "Nevada",
+    "Arizona"
+   ],
+   "answer": 0,
+   "explain": "California's nickname recalls the 1849 Gold Rush and its golden poppies. It became the official state nickname in 1968."
+  },
+  {
+   "id": "ef-0161",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Grammy Awards, first presented in 1959, honor achievement in which field?",
+   "options": [
+    "Film",
+    "Music",
+    "Television",
+    "Theater"
+   ],
+   "answer": 1,
+   "explain": "The Recording Academy has given Grammy Awards for music since 1959. The Oscars cover film, the Emmys television and the Tonys theater."
   }
  ]
 }
