@@ -1,0 +1,3157 @@
+{
+ "bank": "easy-j",
+ "questions": [
+  {
+   "id": "ej-0001",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "In which building do the House and Senate meet?",
+   "options": [
+    "The U.S. Capitol",
+    "The White House",
+    "The Supreme Court Building",
+    "The National Archives"
+   ],
+   "answer": 0,
+   "explain": "Both chambers meet in the Capitol, the House in the south wing and the Senate in the north wing."
+  },
+  {
+   "id": "ej-0002",
+   "period": 6,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "The neighborhood around the U.S. Capitol, often used as a nickname for Congress, is called what?",
+   "options": [
+    "Foggy Bottom",
+    "Georgetown",
+    "Capitol Hill",
+    "Embassy Row"
+   ],
+   "answer": 2,
+   "explain": "Reporters say 'on Capitol Hill' or just 'the Hill' to mean Congress, which sits on a rise once called Jenkins Hill."
+  },
+  {
+   "id": "ej-0003",
+   "period": 6,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which chamber of Congress is often called the 'upper house'?",
+   "options": [
+    "The House of Representatives",
+    "The Senate",
+    "The Supreme Court",
+    "The Cabinet"
+   ],
+   "answer": 1,
+   "explain": "The Senate is called the upper house because it is smaller and its members serve longer terms."
+  },
+  {
+   "id": "ej-0004",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "What is the area a member of the House is elected to represent called?",
+   "options": [
+    "A county",
+    "A precinct",
+    "A ward",
+    "A congressional district"
+   ],
+   "answer": 3,
+   "explain": "Each of the 435 House members represents one district, drawn to hold roughly equal numbers of people."
+  },
+  {
+   "id": "ej-0005",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which state has the most seats in the U.S. House of Representatives?",
+   "options": [
+    "Texas",
+    "New York",
+    "Florida",
+    "California"
+   ],
+   "answer": 3,
+   "explain": "California, the most populous state, has had the largest House delegation since the 1970s, with 52 seats after the 2020 census."
+  },
+  {
+   "id": "ej-0006",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Who chooses the Speaker of the House?",
+   "options": [
+    "The president",
+    "The members of the House",
+    "The voters of each state",
+    "The Senate"
+   ],
+   "answer": 1,
+   "explain": "House members elect the Speaker by vote at the start of each new Congress. The Speaker is usually from the majority party."
+  },
+  {
+   "id": "ej-0007",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "What is the title of the leader of the party that controls the Senate?",
+   "options": [
+    "The majority leader",
+    "The Speaker",
+    "The chief whip",
+    "The president pro tempore"
+   ],
+   "answer": 0,
+   "explain": "The Senate majority leader sets the schedule for debate and votes. The Speaker leads the House, not the Senate."
+  },
+  {
+   "id": "ej-0008",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Who presides over the Senate when the vice president is absent?",
+   "options": [
+    "The Speaker of the House",
+    "The Chief Justice",
+    "The president pro tempore",
+    "The majority whip"
+   ],
+   "answer": 2,
+   "explain": "The president pro tempore, by custom the longest-serving senator of the majority party, is named in the Constitution."
+  },
+  {
+   "id": "ej-0009",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "How many votes does the Senate usually need to end a filibuster and move to a vote?",
+   "options": [
+    "51",
+    "67",
+    "60",
+    "75"
+   ],
+   "answer": 2,
+   "explain": "A cloture vote needs three-fifths of senators, or 60, a rule set in 1975. Before that it took two-thirds."
+  },
+  {
+   "id": "ej-0010",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "What is a proposed law called while Congress is still considering it?",
+   "options": [
+    "A bill",
+    "A treaty",
+    "A statute",
+    "An ordinance"
+   ],
+   "answer": 0,
+   "explain": "A bill becomes a law, or statute, only after both chambers pass it and the president signs it, lets it become law unsigned, or Congress overrides a veto."
+  },
+  {
+   "id": "ej-0011",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "After a bill is introduced in Congress, where is it usually sent first?",
+   "options": [
+    "To the president",
+    "To the Supreme Court",
+    "To the states",
+    "To a committee"
+   ],
+   "answer": 3,
+   "explain": "Committees study bills, hold hearings and decide whether to send them to the full chamber for a vote."
+  },
+  {
+   "id": "ej-0012",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Before a bill can go to the president, what must happen in Congress?",
+   "options": [
+    "Only the House must pass it",
+    "Both chambers must pass the same version",
+    "The Supreme Court must approve it",
+    "Two-thirds of the states must agree"
+   ],
+   "answer": 1,
+   "explain": "The House and Senate must pass identical text. Differences are settled by a conference committee or by one chamber passing the other's version."
+  },
+  {
+   "id": "ej-0013",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "If the president neither signs nor vetoes a bill within 10 days while Congress is in session, what happens?",
+   "options": [
+    "It becomes law anyway",
+    "It dies automatically",
+    "It goes to the Supreme Court",
+    "It returns to committee"
+   ],
+   "answer": 0,
+   "explain": "Sundays are not counted. If Congress has adjourned instead, an unsigned bill dies, which is called a pocket veto."
+  },
+  {
+   "id": "ej-0014",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which 1970s Saturday-morning cartoon song taught children how a bill becomes a law?",
+   "options": [
+    "Conjunction Junction",
+    "We the People",
+    "I'm Just a Bill",
+    "Three Is a Magic Number"
+   ],
+   "answer": 2,
+   "explain": "'I'm Just a Bill' from Schoolhouse Rock first aired in 1976. Its cartoon bill waits on the Capitol steps."
+  },
+  {
+   "id": "ej-0015",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "How many terms can a member of Congress serve?",
+   "options": [
+    "Two terms",
+    "There is no limit",
+    "Three terms",
+    "Six terms"
+   ],
+   "answer": 1,
+   "explain": "The Constitution sets no term limits for Congress. Some members have served for more than 50 years."
+  },
+  {
+   "id": "ej-0016",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which chamber of Congress votes to confirm the president's Cabinet secretaries?",
+   "options": [
+    "The House of Representatives",
+    "Both chambers together",
+    "The Supreme Court",
+    "The Senate"
+   ],
+   "answer": 3,
+   "explain": "The Constitution's 'advice and consent' power gives the Senate the vote on Cabinet secretaries, judges and ambassadors."
+  },
+  {
+   "id": "ej-0017",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "What does the Speaker of the House bang to call the House to order?",
+   "options": [
+    "A bell",
+    "A drum",
+    "A staff",
+    "A gavel"
+   ],
+   "answer": 3,
+   "explain": "Like a judge, the Speaker uses a wooden gavel to open sessions and keep order."
+  },
+  {
+   "id": "ej-0018",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which of these sends a nonvoting delegate, rather than a voting member, to the House?",
+   "options": [
+    "Alaska",
+    "Puerto Rico",
+    "Hawaii",
+    "Rhode Island"
+   ],
+   "answer": 1,
+   "explain": "Puerto Rico elects a resident commissioner who can speak and serve on committees but cannot vote on final passage of bills."
+  },
+  {
+   "id": "ej-0019",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Spending and tax bills are often linked to which chamber, because of its 'power of the purse'?",
+   "options": [
+    "The House of Representatives",
+    "The Senate",
+    "The Supreme Court",
+    "The Cabinet"
+   ],
+   "answer": 0,
+   "explain": "The Constitution requires revenue bills to start in the House, and by custom spending bills start there too."
+  },
+  {
+   "id": "ej-0020",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "What do we call a member of Congress who is running for reelection?",
+   "options": [
+    "The nominee",
+    "The delegate",
+    "The incumbent",
+    "The challenger"
+   ],
+   "answer": 2,
+   "explain": "An incumbent is the person who already holds the office. In most years, more than 90 percent of House incumbents win reelection."
+  },
+  {
+   "id": "ej-0021",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Who was the first woman to serve in both the House and the Senate?",
+   "options": [
+    "Jeannette Rankin",
+    "Nancy Pelosi",
+    "Margaret Chase Smith",
+    "Shirley Chisholm"
+   ],
+   "answer": 2,
+   "explain": "Margaret Chase Smith of Maine served in the House from 1940 and in the Senate from 1949 to 1973."
+  },
+  {
+   "id": "ej-0022",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-archives",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "People who opposed ratifying the Constitution in 1787 and 1788 were called what?",
+   "options": [
+    "Anti-Federalists",
+    "Loyalists",
+    "Whigs",
+    "Democrats"
+   ],
+   "answer": 0,
+   "explain": "Anti-Federalists feared a strong central government, and their demands helped lead to the Bill of Rights."
+  },
+  {
+   "id": "ej-0023",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "The Preamble says the Constitution was written to 'form a more perfect' what?",
+   "options": [
+    "Nation",
+    "Republic",
+    "Government",
+    "Union"
+   ],
+   "answer": 3,
+   "explain": "The Preamble begins, 'We the People of the United States, in Order to form a more perfect Union.'"
+  },
+  {
+   "id": "ej-0024",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "How many articles does the original Constitution have?",
+   "options": [
+    "Ten",
+    "Seven",
+    "Three",
+    "Thirteen"
+   ],
+   "answer": 1,
+   "explain": "The seven articles cover Congress, the president, the courts, the states, amendments, federal supremacy and ratification."
+  },
+  {
+   "id": "ej-0025",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which article of the Constitution sets up the presidency and the executive branch?",
+   "options": [
+    "Article II",
+    "Article I",
+    "Article III",
+    "Article IV"
+   ],
+   "answer": 0,
+   "explain": "Article I covers Congress, Article II the president and Article III the courts."
+  },
+  {
+   "id": "ej-0026",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Which article of the Constitution sets up the Supreme Court and the judicial branch?",
+   "options": [
+    "Article I",
+    "Article II",
+    "Article III",
+    "Article V"
+   ],
+   "answer": 2,
+   "explain": "Article III creates 'one supreme Court' and lets Congress set up lower federal courts."
+  },
+  {
+   "id": "ej-0027",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Splitting government power among a legislature, an executive and courts is called what?",
+   "options": [
+    "Popular sovereignty",
+    "Separation of powers",
+    "Judicial review",
+    "Manifest destiny"
+   ],
+   "answer": 1,
+   "explain": "Separation of powers keeps any one branch from holding all power. Checks and balances let each branch limit the others."
+  },
+  {
+   "id": "ej-0028",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "What vote of Congress is needed to propose a new amendment to the Constitution?",
+   "options": [
+    "A simple majority of both houses",
+    "Three-fourths of the Senate",
+    "A unanimous vote",
+    "Two-thirds of both houses"
+   ],
+   "answer": 3,
+   "explain": "After Congress proposes an amendment by a two-thirds vote, three-fourths of the states must ratify it."
+  },
+  {
+   "id": "ej-0029",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which clause lets Congress pass laws 'necessary and proper' to carry out its powers?",
+   "options": [
+    "The commerce clause",
+    "The supremacy clause",
+    "The establishment clause",
+    "The elastic clause"
+   ],
+   "answer": 3,
+   "explain": "It is called the elastic clause because it stretches Congress's listed powers to cover new needs."
+  },
+  {
+   "id": "ej-0030",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "national-archives",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Which amendment protects people against unreasonable searches and seizures?",
+   "options": [
+    "The First Amendment",
+    "The Fourth Amendment",
+    "The Sixth Amendment",
+    "The Ninth Amendment"
+   ],
+   "answer": 1,
+   "explain": "The Fourth Amendment generally requires police to have a warrant, backed by probable cause, to search a home."
+  },
+  {
+   "id": "ej-0031",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "national-archives",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "How many freedoms does the First Amendment list?",
+   "options": [
+    "Five",
+    "Three",
+    "Four",
+    "Ten"
+   ],
+   "answer": 0,
+   "explain": "The First Amendment protects religion, speech, the press, peaceful assembly and petitioning the government."
+  },
+  {
+   "id": "ej-0032",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-archives",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "A newspaper's right to criticize the government is protected by which amendment?",
+   "options": [
+    "The Fifth Amendment",
+    "The Seventh Amendment",
+    "The First Amendment",
+    "The Fourteenth Amendment"
+   ],
+   "answer": 2,
+   "explain": "Freedom of the press is one of the five freedoms in the First Amendment, ratified in 1791."
+  },
+  {
+   "id": "ej-0033",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Being tried a second time for the same crime after being found not guilty is called what?",
+   "options": [
+    "Habeas corpus",
+    "Due process",
+    "Double jeopardy",
+    "Contempt of court"
+   ],
+   "answer": 2,
+   "explain": "The Fifth Amendment says no one shall be 'twice put in jeopardy' for the same offense."
+  },
+  {
+   "id": "ej-0034",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "supreme-court",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "What does the right of habeas corpus protect people from?",
+   "options": [
+    "Being jailed without seeing a judge",
+    "Having soldiers live in their homes",
+    "Paying unfair taxes",
+    "Being searched without a warrant"
+   ],
+   "answer": 0,
+   "explain": "Habeas corpus lets a prisoner demand to be brought before a court. The Constitution allows it to be suspended only in rebellion or invasion."
+  },
+  {
+   "id": "ej-0035",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "supreme-court",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which amendment guarantees a jury trial in many civil lawsuits?",
+   "options": [
+    "The Third Amendment",
+    "The Eighth Amendment",
+    "The Twelfth Amendment",
+    "The Seventh Amendment"
+   ],
+   "answer": 3,
+   "explain": "The Seventh Amendment preserves jury trials in federal civil cases worth more than 20 dollars, a figure unchanged since 1791."
+  },
+  {
+   "id": "ej-0036",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which amendment moved Inauguration Day from March to January 20?",
+   "options": [
+    "The 19th Amendment",
+    "The 20th Amendment",
+    "The 22nd Amendment",
+    "The 25th Amendment"
+   ],
+   "answer": 1,
+   "explain": "The 20th Amendment, ratified in 1933, shortened the 'lame duck' period. FDR's second inauguration in 1937 was the first on January 20."
+  },
+  {
+   "id": "ej-0037",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which amendment explains what happens if a president dies, resigns or cannot do the job?",
+   "options": [
+    "The 25th Amendment",
+    "The 22nd Amendment",
+    "The 15th Amendment",
+    "The 27th Amendment"
+   ],
+   "answer": 0,
+   "explain": "Ratified in 1967, the 25th Amendment also lets the president fill a vacancy in the vice presidency, with Congress's approval."
+  },
+  {
+   "id": "ej-0038",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "national-archives",
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "The 27th Amendment, ratified in 1992, deals with what?",
+   "options": [
+    "The voting age",
+    "Term limits for presidents",
+    "Pay raises for members of Congress",
+    "The income tax"
+   ],
+   "answer": 2,
+   "explain": "A congressional pay raise cannot take effect until after the next House election. Madison first proposed it in 1789."
+  },
+  {
+   "id": "ej-0039",
+   "period": 7,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "national-archives",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Which amendment, ratified in 1913, let voters directly elect senators instead of state legislatures?",
+   "options": [
+    "The 16th Amendment",
+    "The 17th Amendment",
+    "The 18th Amendment",
+    "The 19th Amendment"
+   ],
+   "answer": 1,
+   "explain": "Before the 17th Amendment, state legislatures chose U.S. senators, as the original Constitution required."
+  },
+  {
+   "id": "ej-0040",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who nominates justices to the U.S. Supreme Court?",
+   "options": [
+    "The Senate",
+    "The Chief Justice",
+    "The House of Representatives",
+    "The president"
+   ],
+   "answer": 3,
+   "explain": "The president nominates justices, and the Senate then holds hearings and votes on whether to confirm them."
+  },
+  {
+   "id": "ej-0041",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Who decides how many justices sit on the Supreme Court?",
+   "options": [
+    "The president",
+    "The Chief Justice",
+    "The Constitution",
+    "Congress"
+   ],
+   "answer": 3,
+   "explain": "The Constitution sets no number. Congress has changed it several times and has kept it at nine since 1869."
+  },
+  {
+   "id": "ej-0042",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "What is the power of courts to strike down laws that break the Constitution called?",
+   "options": [
+    "Executive privilege",
+    "Judicial review",
+    "Due process",
+    "Eminent domain"
+   ],
+   "answer": 1,
+   "explain": "The Supreme Court claimed the power of judicial review in Marbury v. Madison in 1803."
+  },
+  {
+   "id": "ej-0043",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "What are the main trial courts of the federal court system called?",
+   "options": [
+    "District courts",
+    "Supreme courts",
+    "Circuit councils",
+    "Probate courts"
+   ],
+   "answer": 0,
+   "explain": "Federal cases usually start in one of 94 district courts, can be appealed to a circuit court of appeals, and finally to the Supreme Court."
+  },
+  {
+   "id": "ej-0044",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Who was the second woman to serve on the U.S. Supreme Court?",
+   "options": [
+    "Sonia Sotomayor",
+    "Elena Kagan",
+    "Ruth Bader Ginsburg",
+    "Amy Coney Barrett"
+   ],
+   "answer": 2,
+   "explain": "Ruth Bader Ginsburg joined the Court in 1993, twelve years after Sandra Day O'Connor, and served until her death in 2020."
+  },
+  {
+   "id": "ej-0045",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Because of Miranda v. Arizona (1966), police must tell suspects in custody that they have the right to do what?",
+   "options": [
+    "Leave the country",
+    "Pick their judge",
+    "Remain silent",
+    "Skip the trial"
+   ],
+   "answer": 2,
+   "explain": "Miranda warnings also tell suspects they have the right to a lawyer before being questioned."
+  },
+  {
+   "id": "ej-0046",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Gideon v. Wainwright (1963) ruled that a poor person charged with a serious crime must be given what?",
+   "options": [
+    "A lawyer, free of charge",
+    "A trial in a federal court",
+    "A jury of their neighbors",
+    "Release on bail"
+   ],
+   "answer": 0,
+   "explain": "Clarence Earl Gideon wrote his appeal in pencil from a Florida prison. The Court ruled 9 to 0 in his favor."
+  },
+  {
+   "id": "ej-0047",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "In court, what is the job of a jury?",
+   "options": [
+    "To write the laws",
+    "To choose the judge",
+    "To appeal the case",
+    "To decide the facts and reach a verdict"
+   ],
+   "answer": 3,
+   "explain": "Jurors hear the evidence and decide, for example, whether a defendant is guilty or not guilty."
+  },
+  {
+   "id": "ej-0048",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "On which day of the week are federal elections held?",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Saturday",
+    "Sunday"
+   ],
+   "answer": 1,
+   "explain": "An 1845 law set the presidential Election Day as the Tuesday after the first Monday in November, and Congress later used it for House races too."
+  },
+  {
+   "id": "ej-0049",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Elections held halfway through a president's four-year term are called what?",
+   "options": [
+    "Midterm elections",
+    "Primary elections",
+    "Special elections",
+    "Runoff elections"
+   ],
+   "answer": 0,
+   "explain": "Midterms choose all 435 House members and about one-third of the Senate."
+  },
+  {
+   "id": "ej-0050",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "An election in which a party's voters choose its candidate for the general election is called what?",
+   "options": [
+    "A runoff",
+    "A recall",
+    "A primary",
+    "A referendum"
+   ],
+   "answer": 2,
+   "explain": "Primaries spread in the early 1900s as a reform to take nominations away from party bosses."
+  },
+  {
+   "id": "ej-0051",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "At what kind of large meeting does each major party formally nominate its candidate for president?",
+   "options": [
+    "A town hall",
+    "A national convention",
+    "A joint session",
+    "A cabinet meeting"
+   ],
+   "answer": 1,
+   "explain": "National conventions began in the 1830s. Today delegates won in the primaries cast the votes."
+  },
+  {
+   "id": "ej-0052",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "What is a candidate for vice president, chosen to run alongside a presidential candidate, often called?",
+   "options": [
+    "A deputy",
+    "An elector",
+    "A delegate",
+    "A running mate"
+   ],
+   "answer": 3,
+   "explain": "After the 12th Amendment (1804) had electors vote separately for the two offices, parties began running a president and vice president together as a ticket."
+  },
+  {
+   "id": "ej-0053",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "How many electoral votes are there in total?",
+   "options": [
+    "435",
+    "270",
+    "100",
+    "538"
+   ],
+   "answer": 3,
+   "explain": "There is one elector for each of the 435 representatives and 100 senators, plus three for Washington, D.C."
+  },
+  {
+   "id": "ej-0054",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "In early January after a presidential election, which body meets to count the electoral votes?",
+   "options": [
+    "The Supreme Court",
+    "Congress, in a joint session",
+    "The Cabinet",
+    "The governors' association"
+   ],
+   "answer": 1,
+   "explain": "The vice president, as president of the Senate, opens the certificates before a joint session of Congress."
+  },
+  {
+   "id": "ej-0055",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "A ballot a voter sends in by mail instead of voting in person is often called what?",
+   "options": [
+    "An absentee ballot",
+    "A provisional ballot",
+    "A straw poll",
+    "A write-in vote"
+   ],
+   "answer": 0,
+   "explain": "Absentee voting spread during the Civil War, when several states let soldiers in the field vote."
+  },
+  {
+   "id": "ej-0056",
+   "period": 6,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Voting privately, so no one else can see a voter's choices, is called voting by what?",
+   "options": [
+    "Voice vote",
+    "Show of hands",
+    "Secret ballot",
+    "Open poll"
+   ],
+   "answer": 2,
+   "explain": "Most states adopted the secret, or Australian, ballot in the late 1880s and 1890s to stop vote buying and pressure."
+  },
+  {
+   "id": "ej-0057",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which state's caucuses have traditionally been the first contest of the presidential nominating season?",
+   "options": [
+    "New Hampshire",
+    "Ohio",
+    "Iowa",
+    "South Carolina"
+   ],
+   "answer": 2,
+   "explain": "Iowa's caucuses opened the calendar from 1972 through 2020, though Democrats changed their order in 2024. New Hampshire traditionally holds the first primary."
+  },
+  {
+   "id": "ej-0058",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who has the right to vote in federal elections?",
+   "options": [
+    "Citizens age 18 and older",
+    "Anyone living in the country",
+    "Property owners only",
+    "Citizens age 21 and older"
+   ],
+   "answer": 0,
+   "explain": "The 26th Amendment set the voting age at 18. Only citizens may vote in federal elections."
+  },
+  {
+   "id": "ej-0059",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Besides being at least 35, a president must have lived in the United States for how many years?",
+   "options": [
+    "5",
+    "7",
+    "25",
+    "14"
+   ],
+   "answer": 3,
+   "explain": "The Constitution also requires a president to be a natural-born citizen."
+  },
+  {
+   "id": "ej-0060",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "white-house",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Under the Constitution, which kind of citizen can be elected president?",
+   "options": [
+    "Any citizen with a passport",
+    "A natural-born citizen",
+    "Any adult resident",
+    "A citizen who served in the military"
+   ],
+   "answer": 1,
+   "explain": "Article II limits the presidency to natural-born citizens, a rule meant to prevent foreign influence."
+  },
+  {
+   "id": "ej-0061",
+   "period": 3,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which Cabinet member is the nation's top diplomat and leads relations with other countries?",
+   "options": [
+    "The Secretary of State",
+    "The Secretary of Defense",
+    "The Attorney General",
+    "The Secretary of the Interior"
+   ],
+   "answer": 0,
+   "explain": "Thomas Jefferson was the first Secretary of State, under George Washington."
+  },
+  {
+   "id": "ej-0062",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Which Cabinet member leads the Department of Justice?",
+   "options": [
+    "The Chief Justice",
+    "The Solicitor General",
+    "The Attorney General",
+    "The Secretary of State"
+   ],
+   "answer": 2,
+   "explain": "The Attorney General is the government's chief lawyer and heads the Justice Department, which includes the FBI."
+  },
+  {
+   "id": "ej-0063",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "A directive the president issues to run the executive branch, without a new law from Congress, is called what?",
+   "options": [
+    "A treaty",
+    "An executive order",
+    "A resolution",
+    "A writ"
+   ],
+   "answer": 1,
+   "explain": "Executive orders carry the force of law within the executive branch but can be overturned by courts or Congress."
+  },
+  {
+   "id": "ej-0064",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Which power lets the president forgive a person convicted of a federal crime?",
+   "options": [
+    "The veto power",
+    "The war power",
+    "The treaty power",
+    "The pardon power"
+   ],
+   "answer": 3,
+   "explain": "Article II lets the president grant pardons for federal offenses, except in cases of impeachment."
+  },
+  {
+   "id": "ej-0065",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which official runs a state government?",
+   "options": [
+    "The mayor",
+    "The senator",
+    "The attorney general",
+    "The governor"
+   ],
+   "answer": 3,
+   "explain": "Each of the 50 states elects a governor, who heads the state's executive branch."
+  },
+  {
+   "id": "ej-0066",
+   "period": 7,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which is the only state whose legislature has just one house?",
+   "options": [
+    "Iowa",
+    "Nebraska",
+    "Vermont",
+    "Montana"
+   ],
+   "answer": 1,
+   "explain": "Nebraska voters created a one-house, nonpartisan legislature, which first met in 1937."
+  },
+  {
+   "id": "ej-0067",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "A person paid to persuade lawmakers to support or oppose bills is called what?",
+   "options": [
+    "A lobbyist",
+    "A clerk",
+    "A page",
+    "A whip"
+   ],
+   "answer": 0,
+   "explain": "The name may come from people who waited in the lobbies of legislatures to speak with members."
+  },
+  {
+   "id": "ej-0068",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Who does the Constitution say shall 'take Care that the Laws be faithfully executed'?",
+   "options": [
+    "The Chief Justice",
+    "The Speaker of the House",
+    "The president",
+    "The Senate"
+   ],
+   "answer": 2,
+   "explain": "This line in Article II is the basis of the president's duty to enforce federal laws."
+  },
+  {
+   "id": "ej-0069",
+   "period": 8,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "What is the common name for the card that shows someone is a lawful permanent resident of the United States?",
+   "options": [
+    "A blue card",
+    "A red card",
+    "A green card",
+    "A white card"
+   ],
+   "answer": 2,
+   "explain": "The permanent resident card has been widely called a green card for decades because of its color."
+  },
+  {
+   "id": "ej-0070",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "supreme-court",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Serving on a jury when called is one of the duties of what?",
+   "options": [
+    "U.S. citizens",
+    "Members of Congress",
+    "Federal judges",
+    "State governors"
+   ],
+   "answer": 0,
+   "explain": "Only citizens may serve on federal juries, and jury service is one of the main duties of citizenship."
+  },
+  {
+   "id": "ej-0071",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "New citizens promise loyalty to the United States by taking what?",
+   "options": [
+    "The Oath of Office",
+    "The Pledge of Service",
+    "The Bill of Rights",
+    "The Oath of Allegiance"
+   ],
+   "answer": 3,
+   "explain": "At naturalization ceremonies, new citizens take the Oath of Allegiance, promising to support the Constitution."
+  },
+  {
+   "id": "ej-0072",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which office, part of the Library of Congress, registers copyrights for books, music and art?",
+   "options": [
+    "The Patent and Trademark Office",
+    "The U.S. Copyright Office",
+    "The National Archives",
+    "The Government Printing Office"
+   ],
+   "answer": 1,
+   "explain": "Copyright registration moved to the Library of Congress in 1870, and the Copyright Office was created there in 1897."
+  },
+  {
+   "id": "ej-0073",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which national honor for a poet is appointed by the Librarian of Congress?",
+   "options": [
+    "Poet Laureate",
+    "Pulitzer Prize",
+    "Medal of Freedom",
+    "Nobel Prize"
+   ],
+   "answer": 0,
+   "explain": "The Librarian names the Poet Laureate Consultant in Poetry, a title Congress created in 1985. The post began in 1937 as Consultant in Poetry."
+  },
+  {
+   "id": "ej-0074",
+   "period": 3,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "library-of-congress",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which building in Washington houses the Library of Congress's grand Main Reading Room?",
+   "options": [
+    "The National Archives Building",
+    "The Capitol",
+    "The Thomas Jefferson Building",
+    "The Smithsonian Castle"
+   ],
+   "answer": 2,
+   "explain": "The Jefferson Building opened in 1897. Its domed Main Reading Room is one of the most famous rooms in the city."
+  },
+  {
+   "id": "ej-0075",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which federal agency keeps and preserves the government's most important records?",
+   "options": [
+    "The Library of Congress",
+    "The National Archives",
+    "The Census Bureau",
+    "The Smithsonian"
+   ],
+   "answer": 1,
+   "explain": "The National Archives and Records Administration holds federal records, from the Constitution to military files."
+  },
+  {
+   "id": "ej-0076",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "What is the smallest number of House members any state can have?",
+   "options": [
+    "Two",
+    "Three",
+    "Zero",
+    "One"
+   ],
+   "answer": 3,
+   "explain": "The Constitution guarantees every state at least one representative, no matter how small its population."
+  },
+  {
+   "id": "ej-0077",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which state has only one member in the House of Representatives?",
+   "options": [
+    "Texas",
+    "Ohio",
+    "Georgia",
+    "Wyoming"
+   ],
+   "answer": 3,
+   "explain": "Wyoming, the least populous state, has a single at-large House seat, as do Alaska, Delaware, North Dakota, South Dakota and Vermont."
+  },
+  {
+   "id": "ej-0078",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "In each chamber of Congress, the leader of the party with fewer seats is called what?",
+   "options": [
+    "The Speaker",
+    "The minority leader",
+    "The ranking clerk",
+    "The sergeant at arms"
+   ],
+   "answer": 1,
+   "explain": "Both the House and the Senate have a majority leader and a minority leader chosen by their parties."
+  },
+  {
+   "id": "ej-0079",
+   "period": 6,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which party official in Congress counts votes and rounds up members before key votes?",
+   "options": [
+    "The whip",
+    "The page",
+    "The chaplain",
+    "The parliamentarian"
+   ],
+   "answer": 0,
+   "explain": "The title comes from the 'whipper-in' in British fox hunting, who kept the hounds from straying."
+  },
+  {
+   "id": "ej-0080",
+   "period": 4,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "senate-floor",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "High school students who work as messengers for Congress have traditionally been called what?",
+   "options": [
+    "Clerks",
+    "Ushers",
+    "Pages",
+    "Cadets"
+   ],
+   "answer": 2,
+   "explain": "The Senate still has a page program for high school juniors. The House ended its program in 2011."
+  },
+  {
+   "id": "ej-0081",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "When the House and Senate meet together in one chamber, what is that meeting called?",
+   "options": [
+    "A filibuster",
+    "A caucus",
+    "A joint session",
+    "A conference call"
+   ],
+   "answer": 2,
+   "explain": "Joint sessions are held for events like counting electoral votes and hearing the State of the Union."
+  },
+  {
+   "id": "ej-0082",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which daily publication records what members say on the floor of Congress?",
+   "options": [
+    "The Congressional Record",
+    "The Federal Register",
+    "The Federalist",
+    "The Capitol Gazette"
+   ],
+   "answer": 0,
+   "explain": "The Congressional Record has been published by the government since 1873."
+  },
+  {
+   "id": "ej-0083",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "How long does each numbered Congress last, from one House election to the next?",
+   "options": [
+    "One year",
+    "Four years",
+    "Six years",
+    "Two years"
+   ],
+   "answer": 3,
+   "explain": "Each Congress, such as the 119th Congress that began in 2025, lasts two years, matching House terms."
+  },
+  {
+   "id": "ej-0084",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "If a House seat becomes empty, how is it filled?",
+   "options": [
+    "By the governor's appointment",
+    "By a special election",
+    "By the Speaker's choice",
+    "It stays empty until the next term"
+   ],
+   "answer": 1,
+   "explain": "The Constitution requires House vacancies to be filled by election. In most states, governors can appoint temporary senators."
+  },
+  {
+   "id": "ej-0085",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "What is the highest court in the United States?",
+   "options": [
+    "The Supreme Court",
+    "The Court of Appeals",
+    "The District Court",
+    "The Court of Claims"
+   ],
+   "answer": 0,
+   "explain": "The Supreme Court has the final word on cases about the Constitution and federal law."
+  },
+  {
+   "id": "ej-0086",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Most criminal cases in the United States are tried in which courts?",
+   "options": [
+    "The Supreme Court",
+    "Military courts",
+    "State courts",
+    "International courts"
+   ],
+   "answer": 2,
+   "explain": "Each state has its own courts, which handle the great majority of criminal and civil cases."
+  },
+  {
+   "id": "ej-0087",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "What is the written explanation of a court's decision called?",
+   "options": [
+    "A ballot",
+    "An opinion",
+    "A bill",
+    "A charter"
+   ],
+   "answer": 1,
+   "explain": "Supreme Court opinions explain the reasoning behind a ruling and guide later courts."
+  },
+  {
+   "id": "ej-0088",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "What is an order requiring a person to appear and testify in court or before Congress called?",
+   "options": [
+    "A veto",
+    "A pardon",
+    "A warrant",
+    "A subpoena"
+   ],
+   "answer": 3,
+   "explain": "The word comes from Latin for 'under penalty.' Ignoring one can lead to a charge of contempt."
+  },
+  {
+   "id": "ej-0089",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "In a criminal trial, what is the person accused of the crime called?",
+   "options": [
+    "The plaintiff",
+    "The prosecutor",
+    "The bailiff",
+    "The defendant"
+   ],
+   "answer": 3,
+   "explain": "The defendant is the person accused. In a civil case, the person who sues is the plaintiff."
+  },
+  {
+   "id": "ej-0090",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Under American law, a person accused of a crime is considered what until proven guilty?",
+   "options": [
+    "Suspicious",
+    "Innocent",
+    "Liable",
+    "Undecided"
+   ],
+   "answer": 1,
+   "explain": "The presumption of innocence means the government must prove its case. The accused does not have to prove innocence."
+  },
+  {
+   "id": "ej-0091",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "To convict someone of a crime, a jury must be convinced of guilt beyond what?",
+   "options": [
+    "A reasonable doubt",
+    "All suspicion",
+    "Any question",
+    "The judge's opinion"
+   ],
+   "answer": 0,
+   "explain": "Proof beyond a reasonable doubt is the highest standard of proof used in American courts."
+  },
+  {
+   "id": "ej-0092",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "In most Supreme Court cases, about how long does each side's lawyer get to argue?",
+   "options": [
+    "Five minutes",
+    "Three hours",
+    "30 minutes",
+    "All day"
+   ],
+   "answer": 2,
+   "explain": "Arguments are usually scheduled for one hour, split evenly between the two sides, though questions from the justices often make them run longer."
+  },
+  {
+   "id": "ej-0093",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Before he joined the Supreme Court, Thurgood Marshall won which landmark school case for the NAACP?",
+   "options": [
+    "Plessy v. Ferguson",
+    "Marbury v. Madison",
+    "Brown v. Board of Education",
+    "Miranda v. Arizona"
+   ],
+   "answer": 2,
+   "explain": "Marshall argued Brown before the Court in 1952 and 1953. President Johnson named him a justice in 1967."
+  },
+  {
+   "id": "ej-0094",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "supreme-court",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "In 1971, the Supreme Court let newspapers publish which secret government study of the Vietnam War?",
+   "options": [
+    "The Pentagon Papers",
+    "The Warren Report",
+    "The Watergate Tapes",
+    "The Federalist Papers"
+   ],
+   "answer": 0,
+   "explain": "In New York Times Co. v. United States, the Court ruled 6 to 3 that the government had not justified stopping publication."
+  },
+  {
+   "id": "ej-0095",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "About what share of the Senate is up for election every two years?",
+   "options": [
+    "One-half",
+    "Two-thirds",
+    "One-fourth",
+    "One-third"
+   ],
+   "answer": 3,
+   "explain": "Senators' six-year terms are staggered so that only about a third of the seats are on the ballot in any election."
+  },
+  {
+   "id": "ej-0096",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "In which month do the presidential electors meet in their states to cast their votes?",
+   "options": [
+    "November",
+    "December",
+    "January",
+    "March"
+   ],
+   "answer": 1,
+   "explain": "Voters choose electors in November. The electors meet in December, and Congress counts the votes in January."
+  },
+  {
+   "id": "ej-0097",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Outside which building is the president usually sworn in on Inauguration Day?",
+   "options": [
+    "The U.S. Capitol",
+    "The White House",
+    "The Lincoln Memorial",
+    "The Supreme Court"
+   ],
+   "answer": 0,
+   "explain": "Most modern inaugurations take place on the Capitol's West Front, facing the National Mall."
+  },
+  {
+   "id": "ej-0098",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Where are the exact words of the president's oath of office written?",
+   "options": [
+    "In the Declaration of Independence",
+    "In the Bill of Rights",
+    "In the Constitution",
+    "In the Federalist Papers"
+   ],
+   "answer": 2,
+   "explain": "Article II gives the oath, ending with a promise to 'preserve, protect and defend the Constitution of the United States.'"
+  },
+  {
+   "id": "ej-0099",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "What is the place where people go to cast their votes on Election Day called?",
+   "options": [
+    "A courthouse",
+    "A polling place",
+    "A town hall meeting",
+    "A recruiting station"
+   ],
+   "answer": 1,
+   "explain": "Polling places are often in schools, churches, libraries and community centers."
+  },
+  {
+   "id": "ej-0100",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Voting for someone whose name is not printed on the ballot by writing it in is called what?",
+   "options": [
+    "An absentee vote",
+    "A straight-ticket vote",
+    "A proxy vote",
+    "A write-in vote"
+   ],
+   "answer": 3,
+   "explain": "In 2010, Lisa Murkowski of Alaska won a Senate race as a write-in candidate."
+  },
+  {
+   "id": "ej-0101",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "A political party other than the two major parties is often called what?",
+   "options": [
+    "A swing party",
+    "A shadow party",
+    "A junior party",
+    "A third party"
+   ],
+   "answer": 3,
+   "explain": "Third parties, such as the Progressive Party of 1912, have sometimes shaped elections without winning the presidency."
+  },
+  {
+   "id": "ej-0102",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Can a candidate win the presidency while losing the national popular vote?",
+   "options": [
+    "No, the Constitution forbids it",
+    "Yes, it has happened several times",
+    "Only if the House agrees",
+    "Only in a tie"
+   ],
+   "answer": 1,
+   "explain": "Because states choose electors, it has happened, most recently in 2000 and 2016."
+  },
+  {
+   "id": "ej-0103",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "A survey that asks people how they plan to vote is called what?",
+   "options": [
+    "An opinion poll",
+    "A primary",
+    "A census",
+    "A referendum"
+   ],
+   "answer": 0,
+   "explain": "Pollsters like George Gallup made scientific opinion polls common in the 1930s."
+  },
+  {
+   "id": "ej-0104",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "When an election is extremely close, officials may count the ballots again. What is this called?",
+   "options": [
+    "A runoff",
+    "A recall",
+    "A recount",
+    "A veto"
+   ],
+   "answer": 2,
+   "explain": "Many states order an automatic recount when the margin is tiny, as happened in Florida in 2000."
+  },
+  {
+   "id": "ej-0105",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "A very lopsided election victory is often called what?",
+   "options": [
+    "A filibuster",
+    "A runoff",
+    "A landslide",
+    "A caucus"
+   ],
+   "answer": 2,
+   "explain": "In 1984, Ronald Reagan won 49 of 50 states, and in 1936 Franklin Roosevelt won 46 of 48."
+  },
+  {
+   "id": "ej-0106",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "A state where either major party has a real chance to win is often called what?",
+   "options": [
+    "A swing state",
+    "A free state",
+    "A border state",
+    "A home state"
+   ],
+   "answer": 0,
+   "explain": "Candidates spend much of their time and money in swing states, also called battleground states."
+  },
+  {
+   "id": "ej-0107",
+   "period": 6,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "white-house",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "What is another word for the right to vote?",
+   "options": [
+    "Sovereignty",
+    "Citizenship",
+    "Petition",
+    "Suffrage"
+   ],
+   "answer": 3,
+   "explain": "The women's suffrage movement won the vote for women nationwide with the 19th Amendment in 1920."
+  },
+  {
+   "id": "ej-0108",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "How many executive departments make up the president's Cabinet today?",
+   "options": [
+    "5",
+    "15",
+    "9",
+    "25"
+   ],
+   "answer": 1,
+   "explain": "The newest is the Department of Homeland Security, created in 2002. The first three were State, Treasury and War."
+  },
+  {
+   "id": "ej-0109",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which Cabinet department has its headquarters in the Pentagon?",
+   "options": [
+    "The Department of Defense",
+    "The Department of State",
+    "The Department of Justice",
+    "The Department of the Interior"
+   ],
+   "answer": 0,
+   "explain": "The Pentagon, finished in 1943 in Arlington, Virginia, is one of the largest office buildings in the world."
+  },
+  {
+   "id": "ej-0110",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "The vice president's official residence is on the grounds of which place in Washington?",
+   "options": [
+    "The Capitol",
+    "Arlington Cemetery",
+    "The Naval Observatory",
+    "Fort McNair"
+   ],
+   "answer": 2,
+   "explain": "Walter Mondale was the first vice president to live in the house at the Naval Observatory, in 1977."
+  },
+  {
+   "id": "ej-0111",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which White House official holds regular briefings to answer reporters' questions?",
+   "options": [
+    "The chief of staff",
+    "The press secretary",
+    "The national security adviser",
+    "The White House counsel"
+   ],
+   "answer": 1,
+   "explain": "The White House press secretary briefs reporters in the James S. Brady Press Briefing Room in the West Wing."
+  },
+  {
+   "id": "ej-0112",
+   "period": 9,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "A lawful permanent resident can usually apply for citizenship after living in the U.S. for how many years?",
+   "options": [
+    "One",
+    "Ten",
+    "Twenty",
+    "Five"
+   ],
+   "answer": 3,
+   "explain": "The usual wait is five years, or three years for people married to U.S. citizens."
+  },
+  {
+   "id": "ej-0113",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "By law, men in the United States must register with which system when they turn 18?",
+   "options": [
+    "The Social Security system",
+    "The Census Bureau",
+    "The National Guard",
+    "The Selective Service System"
+   ],
+   "answer": 3,
+   "explain": "Registration lets the government run a draft if Congress ever authorizes one. No one has been drafted since 1973."
+  },
+  {
+   "id": "ej-0114",
+   "period": 3,
+   "themes": [
+    "america-world",
+    "peopling"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which Cabinet department issues U.S. passports?",
+   "options": [
+    "The Department of Defense",
+    "The Department of State",
+    "The Department of Labor",
+    "The Department of Commerce"
+   ],
+   "answer": 1,
+   "explain": "The State Department handles passports along with relations with other countries."
+  },
+  {
+   "id": "ej-0115",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "The original Emancipation Proclamation, signed by Lincoln in 1863, is kept at which institution?",
+   "options": [
+    "The National Archives",
+    "The Smithsonian Castle",
+    "Ford's Theatre",
+    "The Pentagon"
+   ],
+   "answer": 0,
+   "explain": "The fragile document is shown only for a few days a year to protect it from light."
+  },
+  {
+   "id": "ej-0116",
+   "period": 1,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which famous early printed book, from the 1450s, is one of the treasures of the Library of Congress?",
+   "options": [
+    "Poor Richard's Almanack",
+    "The Book of Kells",
+    "The Gutenberg Bible",
+    "Common Sense"
+   ],
+   "answer": 2,
+   "explain": "The Library of Congress owns one of only three surviving perfect copies of the Gutenberg Bible printed on vellum."
+  },
+  {
+   "id": "ej-0117",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who usually leads a city government?",
+   "options": [
+    "A governor",
+    "A senator",
+    "A mayor",
+    "A sheriff"
+   ],
+   "answer": 2,
+   "explain": "Mayors head city governments, often alongside an elected city council that passes local laws."
+  },
+  {
+   "id": "ej-0118",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Besides the U.S. Constitution, what does each of the 50 states have?",
+   "options": [
+    "Its own state constitution",
+    "Its own national army",
+    "Its own currency",
+    "Its own Supreme Court justices on the U.S. bench"
+   ],
+   "answer": 0,
+   "explain": "State constitutions set up each state's government. Many are much longer than the U.S. Constitution."
+  },
+  {
+   "id": "ej-0119",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "The 1787 compromise that counted enslaved people as three-fifths of a person did so to decide what?",
+   "options": [
+    "Voting rights for women",
+    "The location of the capital",
+    "The size of the army",
+    "Representation and taxes"
+   ],
+   "answer": 3,
+   "explain": "The Three-Fifths Compromise increased the House seats of slave states. The 14th Amendment later ended it."
+  },
+  {
+   "id": "ej-0120",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which 1786 uprising by Massachusetts farmers convinced many leaders the Articles of Confederation were too weak?",
+   "options": [
+    "The Whiskey Rebellion",
+    "Shays' Rebellion",
+    "Bacon's Rebellion",
+    "The Stono Rebellion"
+   ],
+   "answer": 1,
+   "explain": "Daniel Shays led indebted farmers against state courts, and the national government could do little to respond."
+  },
+  {
+   "id": "ej-0121",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "What is a short speech a candidate gives over and over while campaigning called?",
+   "options": [
+    "A stump speech",
+    "A filibuster",
+    "An inaugural address",
+    "A keynote"
+   ],
+   "answer": 0,
+   "explain": "The name comes from candidates once standing on tree stumps to speak to crowds."
+  },
+  {
+   "id": "ej-0122",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "supreme-court",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "A formal charge by a grand jury that someone committed a crime is called what?",
+   "options": [
+    "A verdict",
+    "An acquittal",
+    "An indictment",
+    "A sentence"
+   ],
+   "answer": 2,
+   "explain": "The Fifth Amendment requires a grand jury indictment for serious federal crimes."
+  },
+  {
+   "id": "ej-0123",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "When a jury finds a defendant not guilty, what is the outcome called?",
+   "options": [
+    "A mistrial",
+    "An acquittal",
+    "An appeal",
+    "A conviction"
+   ],
+   "answer": 1,
+   "explain": "After an acquittal, double jeopardy rules bar the government from trying the person again for the same crime."
+  },
+  {
+   "id": "ej-0124",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Asking a higher court to review a lower court's decision is called what?",
+   "options": [
+    "A veto",
+    "An indictment",
+    "A recall",
+    "An appeal"
+   ],
+   "answer": 3,
+   "explain": "Federal cases can be appealed from district courts to courts of appeals and then to the Supreme Court."
+  },
+  {
+   "id": "ej-0125",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "The House and Senate together make up which branch of government?",
+   "options": [
+    "The executive branch",
+    "The judicial branch",
+    "The administrative branch",
+    "The legislative branch"
+   ],
+   "answer": 3,
+   "explain": "Article I of the Constitution puts 'all legislative powers' in Congress."
+  },
+  {
+   "id": "ej-0126",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "What is a vote by the people of a state directly on a proposed law called?",
+   "options": [
+    "A filibuster",
+    "A referendum",
+    "A caucus",
+    "A census"
+   ],
+   "answer": 1,
+   "explain": "Many states let voters decide laws directly through referendums and ballot initiatives, though there is no national referendum."
+  },
+  {
+   "id": "ej-0127",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Who represents an American in the U.S. House of Representatives?",
+   "options": [
+    "The representative from their district",
+    "Both senators from their state",
+    "The governor of their state",
+    "The Speaker of the House"
+   ],
+   "answer": 0,
+   "explain": "Every American lives in one congressional district with one House member, and is also represented by two senators."
+  },
+  {
+   "id": "ej-0128",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "What do we call the official count of the population taken every ten years?",
+   "options": [
+    "The election",
+    "The audit",
+    "The census",
+    "The registry"
+   ],
+   "answer": 2,
+   "explain": "The first census, in 1790, counted about 3.9 million people."
+  },
+  {
+   "id": "ej-0129",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "What vote does a chamber of Congress need to expel one of its own members?",
+   "options": [
+    "A simple majority",
+    "Three-fourths",
+    "Two-thirds",
+    "Unanimous"
+   ],
+   "answer": 2,
+   "explain": "The Constitution lets each chamber expel a member by a two-thirds vote, which has happened only rarely."
+  },
+  {
+   "id": "ej-0130",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Who is allowed to introduce a bill in Congress?",
+   "options": [
+    "Only a member of Congress",
+    "Any citizen",
+    "Only the president",
+    "Only a committee chair"
+   ],
+   "answer": 0,
+   "explain": "Presidents and citizens can suggest bills, but only a senator or representative can formally introduce one."
+  },
+  {
+   "id": "ej-0131",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Under the commerce clause, who has the power to regulate trade between the states?",
+   "options": [
+    "The president",
+    "The Supreme Court",
+    "The state governors",
+    "Congress"
+   ],
+   "answer": 3,
+   "explain": "Article I gives Congress power to regulate commerce among the states, with foreign nations and with Native nations."
+  },
+  {
+   "id": "ej-0132",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "An official finishing a term after a successor has already been elected is often called what?",
+   "options": [
+    "A dark horse",
+    "A lame duck",
+    "A running mate",
+    "A favorite son"
+   ],
+   "answer": 1,
+   "explain": "The 20th Amendment of 1933 shortened the lame-duck period by moving Inauguration Day up to January 20."
+  },
+  {
+   "id": "ej-0133",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In which White House room does the president meet with advisers during a crisis?",
+   "options": [
+    "The Situation Room",
+    "The Map Room",
+    "The Blue Room",
+    "The East Room"
+   ],
+   "answer": 0,
+   "explain": "The Situation Room, in the West Wing basement, was set up in 1961 under President Kennedy."
+  },
+  {
+   "id": "ej-0134",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "A government in which the people elect representatives to make laws for them is called what?",
+   "options": [
+    "A monarchy",
+    "A dictatorship",
+    "A republic",
+    "An empire"
+   ],
+   "answer": 2,
+   "explain": "The United States is a constitutional republic, a form of representative democracy."
+  },
+  {
+   "id": "ej-0135",
+   "period": 2,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "In which region do many towns still govern themselves through yearly town meetings?",
+   "options": [
+    "The Deep South",
+    "New England",
+    "The Pacific Northwest",
+    "The Great Plains"
+   ],
+   "answer": 1,
+   "explain": "Town meetings, where residents vote directly on local budgets and laws, date back to colonial New England."
+  },
+  {
+   "id": "ej-0136",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "What is a court decision called when every judge or justice agrees?",
+   "options": [
+    "Divided",
+    "Advisory",
+    "Dismissed",
+    "Unanimous"
+   ],
+   "answer": 3,
+   "explain": "Brown v. Board of Education in 1954 is one of the best-known unanimous Supreme Court decisions."
+  },
+  {
+   "id": "ej-0137",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "A past court decision that guides judges in later, similar cases is called what?",
+   "options": [
+    "A verdict",
+    "A statute",
+    "An indictment",
+    "A precedent"
+   ],
+   "answer": 3,
+   "explain": "Courts usually follow precedent, a principle known by the Latin phrase stare decisis, 'to stand by things decided.'"
+  },
+  {
+   "id": "ej-0138",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "In a civil lawsuit, what is the person who brings the case called?",
+   "options": [
+    "The defendant",
+    "The plaintiff",
+    "The juror",
+    "The witness"
+   ],
+   "answer": 1,
+   "explain": "In a civil case the plaintiff sues the defendant, usually asking for money or a court order."
+  },
+  {
+   "id": "ej-0139",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Money paid so an accused person can stay out of jail until trial is called what?",
+   "options": [
+    "Bail",
+    "A fine",
+    "A fee",
+    "Restitution"
+   ],
+   "answer": 0,
+   "explain": "Cash bail paid to the court is returned if the person shows up. The Eighth Amendment bans excessive bail."
+  },
+  {
+   "id": "ej-0140",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In most states, what must citizens do before they can vote?",
+   "options": [
+    "Pass a written test",
+    "Pay a voting fee",
+    "Register to vote",
+    "Own property"
+   ],
+   "answer": 2,
+   "explain": "Literacy tests and poll taxes are banned. North Dakota is the only state with no voter registration at all."
+  },
+  {
+   "id": "ej-0141",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "The November election between the parties' nominees is called what?",
+   "options": [
+    "The primary election",
+    "The special election",
+    "The general election",
+    "The runoff election"
+   ],
+   "answer": 2,
+   "explain": "Primaries pick each party's nominee, and the general election decides who wins the office."
+  },
+  {
+   "id": "ej-0142",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "A special election in which voters can remove an elected official before the term ends is called what?",
+   "options": [
+    "A recall",
+    "A runoff",
+    "A primary",
+    "An impeachment"
+   ],
+   "answer": 0,
+   "explain": "About 19 states allow recalls of state officials. California voters recalled their governor in 2003."
+  },
+  {
+   "id": "ej-0143",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "The people a lawmaker represents are called the lawmaker's what?",
+   "options": [
+    "Delegates",
+    "Electors",
+    "Lobbyists",
+    "Constituents"
+   ],
+   "answer": 3,
+   "explain": "Members of Congress keep offices back home to help constituents with problems involving federal agencies."
+  },
+  {
+   "id": "ej-0144",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "On what date does the federal government's budget year begin?",
+   "options": [
+    "January 1",
+    "October 1",
+    "April 15",
+    "July 4"
+   ],
+   "answer": 1,
+   "explain": "The federal fiscal year runs from October 1 to September 30, a schedule set by a 1974 law that took effect in 1976."
+  },
+  {
+   "id": "ej-0145",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "A federal government shutdown happens when what occurs?",
+   "options": [
+    "Congress does not pass funding in time",
+    "The president leaves the country",
+    "The Supreme Court is on break",
+    "A Cabinet member resigns"
+   ],
+   "answer": 0,
+   "explain": "Without funding laws, many agencies must stop work until Congress and the president agree on spending."
+  },
+  {
+   "id": "ej-0146",
+   "period": 6,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "A political system dominated by two main parties is called what?",
+   "options": [
+    "A parliamentary system",
+    "A one-party state",
+    "A two-party system",
+    "A federal system"
+   ],
+   "answer": 2,
+   "explain": "Democrats and Republicans have been the two major U.S. parties since the 1850s."
+  },
+  {
+   "id": "ej-0147",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "How can a federal judge be removed from office?",
+   "options": [
+    "By a vote of the voters",
+    "By impeachment and conviction",
+    "By order of the president",
+    "By the Chief Justice alone"
+   ],
+   "answer": 1,
+   "explain": "Federal judges serve during 'good behavior.' Fifteen have been impeached by the House, and eight convicted by the Senate."
+  },
+  {
+   "id": "ej-0148",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "A law passed by a city or county government is usually called what?",
+   "options": [
+    "An amendment",
+    "A treaty",
+    "A charter",
+    "An ordinance"
+   ],
+   "answer": 3,
+   "explain": "City councils and county boards pass ordinances on local matters like zoning, parking and noise."
+  },
+  {
+   "id": "ej-0149",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which officer of the House and Senate keeps order and enforces the rules in each chamber?",
+   "options": [
+    "The Chaplain",
+    "The Parliamentarian",
+    "The Clerk",
+    "The Sergeant at Arms"
+   ],
+   "answer": 3,
+   "explain": "Each chamber elects a Sergeant at Arms, who also oversees security in the Capitol."
+  },
+  {
+   "id": "ej-0150",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "If a vote in the House of Representatives ends in a tie, what happens to the measure?",
+   "options": [
+    "It passes",
+    "It fails",
+    "The Speaker flips a coin",
+    "The vice president breaks the tie"
+   ],
+   "answer": 1,
+   "explain": "A measure needs a majority to pass, so a tie defeats it. The vice president breaks ties only in the Senate."
+  },
+  {
+   "id": "ej-0151",
+   "period": 3,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "The word 'veto' comes from a Latin phrase meaning what?",
+   "options": [
+    "I forbid",
+    "I approve",
+    "I decide",
+    "I delay"
+   ],
+   "answer": 0,
+   "explain": "In ancient Rome, officials called tribunes could block actions by declaring 'veto,' meaning 'I forbid.'"
+  }
+ ]
+}
