@@ -80,8 +80,23 @@ var NICK = {bill:['william'], billy:['william'], will:['william'], willie:['will
   tim:['timothy'], jon:['jonathan'], nate:['nathaniel','nathan'], pete:['peter'], phil:['philip'], ray:['raymond'], russ:['russell'], stan:['stanley'], sue:['susan'], susie:['susan'],
   meg:['margaret'], peggy:['margaret'], maggie:['margaret'], jenny:['jennifer'], jen:['jennifer'], debbie:['deborah'], deb:['deborah'], barb:['barbara'], cindy:['cynthia'], vicky:['victoria'],
   gene:['eugene'], herb:['herbert'], lou:['louis'], mo:['morris'], newt:['newton'], tip:['thomas'], gus:['augustus'], zach:['zachary'], josh:['joshua'], alex:['alexander','alexandria','alexandra']};
+/* Very common surnames and first names. Typed ALONE, one of these is too generic to pick out a person: it is accepted through the last-name shortcut
+   only for a well-known answer (weight 1-2, e.g. "Carter" for Jimmy Carter among presidents), never for an obscure one ("Smith" does not lock in
+   Robert Smith, Secretary of State), and it is never typo-matched ("William" is not "Williams", "James" is not "Ames"). A curated alias still counts. */
+var COMMON = {};
+('smith johnson williams brown jones garcia miller davis rodriguez martinez hernandez lopez gonzalez wilson anderson thomas taylor moore jackson martin ' +
+ 'lee perez thompson white harris sanchez clark ramirez lewis robinson walker young allen king wright scott torres nguyen hill flores green adams nelson ' +
+ 'baker hall rivera campbell mitchell carter roberts gomez phillips evans turner diaz parker cruz edwards collins reyes stewart morris morales murphy cook ' +
+ 'rogers gutierrez ortiz morgan cooper peterson bailey reed kelly howard ramos kim cox ward richardson watson brooks chavez wood james bennett gray mendoza ' +
+ 'ruiz hughes price alvarez castillo sanders patel myers long ross foster jimenez powell jenkins perry russell sullivan bell coleman butler henderson ' +
+ 'barnes fisher graham marshall owens harrison gibson wallace hamilton ford ellis fox stone ' +
+ 'john william george charles robert joseph thomas henry edward richard james david frank paul mark daniel michael peter samuel benjamin walter arthur ' +
+ 'albert harry jack andrew francis jesse lewis howard ray carl fred john ann anne mary elizabeth margaret sarah jane susan helen ruth nancy grace rose ' +
+ 'patricia linda barbara jennifer maria karen betty dorothy lisa sandra donna carol emily ellen frances alice julia').split(' ').forEach(function(w){ COMMON[w] = 1; });
 function buildMatcher(q){
   var exact = new Map(), auto = new Map(), inits = new Map(), tail = new Map(), toks = [];
+  function known(i){ return (q.answers[i].weight || 3) <= 2; }
+  var short = new Set();   /* short forms ("Nancy" for the Battle of Nancy): a place or event, never a generic person */
   function addInits(k, i){ var t = k.split(' '); if (t.length >= 2 && t.length <= 5) addKey(inits, t.map(function(w){ return w[0]; }).join(''), i); }
   q.answers.forEach(function(a, i){
     var nk = norm(a.name);
@@ -96,7 +111,7 @@ function buildMatcher(q){
     /* "Battle of Palo Alto" also answers to "Palo Alto", "Operation Desert Storm" to "Desert Storm" (a shared short form becomes a "Did you mean?" list) */
     [nk].concat((a.aliases || []).map(norm)).forEach(function(k){
       var sm = /^(?:battles? of|siege of|operation|treaty of|the battle of|first battle of|second battle of) (.{4,})$/.exec(k);
-      if (sm && !exact.has(sm[1])) addKey(auto, sm[1], i);
+      if (sm && !exact.has(sm[1])){ addKey(auto, sm[1], i); short.add(sm[1]); }
       /* "United States Forest Service" also answers to "US Forest Service" / "U.S. Forest Service" */
       var us = /^united states (.{3,})$/.exec(k);
       if (us){ ['us ', 'u s '].forEach(function(p){ if (!exact.has(p + us[1])) addKey(auto, p + us[1], i); }); }
@@ -108,22 +123,42 @@ function buildMatcher(q){
   var byLen = {};
   function bucket(m){ m.forEach(function(v, c){ if (c.length < 5) return; (byLen[c.length] || (byLen[c.length] = [])).push(c); }); }
   bucket(exact); bucket(auto);
+  /* exact spellings first, then the last-name shortcuts; a bare common name only reaches a well-known answer (see COMMON) */
+  var GENERIC = [];
+  function look(k){
+    var h = exact.get(k); if (h) return h;
+    h = auto.get(k);
+    if (!h || !COMMON[k] || short.has(k) || h.every(thing)) return h;
+    if (h.length === 1 && known(h[0])) return h;
+    return h.length > 1 && h.every(known) ? h : GENERIC;
+  }
+  /* a place or thing named after someone ("Fort Scott", "Federal Correctional Complex, Coleman"): its last word is not a person's surname.
+     Court cases ("Terry v. Adams") are named after people, so they stay generic. */
+  function thing(i){ var n = q.answers[i].name; return !/ v\.? /.test(n) && /[0-9(–—]|\b(?:of|on|Fort|Camp|Base|Battle|Siege|Operation|Prison|Correctional|Penitentiary|Center|Centre|Complex|Station|County|City|Island|River|Lake|Mount|Field|Park|Act|Treaty|Scandal|Affair|Street|Road|Hall|House|Building)\b/.test(n); }
+  /* first letters that are the same sound: "Qadesh" / "Kadesh", "Cathay" / "Kathay" */
+  function fl(s){ var c = s.charAt(0); return c === 'q' || c === 'c' ? 'k' : c; }
   function match(input){
     var k = norm(input);
     if (!k) return {none:true, empty:true};
-    var hit = exact.get(k) || auto.get(k);
+    var hit = look(k);
     if (!hit){   /* a typed title is ignored: "Justice Ginsburg", "Chief Justice Marshall", "Senator Byrd", "Gov. Wallace" */
       var tk = k.replace(/^(?:chief justice|associate justice|justice|president|vice president|senator|sen|representative|rep|congressman|congresswoman|governor|gov|speaker|secretary|general|gen|admiral|judge|mayor|dr|mr|mrs|ms) /, '');
-      if (tk !== k && tk) { var th = exact.get(tk) || auto.get(tk); if (th){ hit = th; k = tk; } else k = tk; }
+      if (tk !== k && tk) { var th = look(tk); if (th){ hit = th; k = tk; } else k = tk; }
     }
+    if (hit === GENERIC) return {ambiguous:true, generic:true};
     if (hit) return hit.length === 1 ? {idx:hit[0]} : {ambiguous:true};
+    var one = k.indexOf(' ') < 0;
+    if (one && COMMON[k]) return {none:true};   /* "William" is not a typo of "Williams" */
     var lim = k.length <= 4 ? 0 : k.length <= 8 ? 1 : 2;
     if (!lim) return {none:true};
     var best = lim + 1, set = [];
     for (var L = k.length - lim; L <= k.length + lim; L++){
       var cs = byLen[L]; if (!cs) continue;
       for (var n = 0; n < cs.length; n++){
-        var c = cs[n], d = dist(k, c, lim);
+        var c = cs[n];
+        if (one && fl(c) !== fl(k)) continue;   /* a one-word typo keeps its first letter */
+        if (COMMON[c] && look(c) === GENERIC) continue;   /* a typo cannot reach what the right spelling would not ("Smyth" for an obscure Smith) */
+        var d = dist(k, c, lim);
         if (d > lim) continue;
         var idxs = exact.get(c) || auto.get(c);
         if (d < best){ best = d; set = []; }
@@ -140,20 +175,26 @@ function buildMatcher(q){
     k = k.replace(/^(?:chief justice|associate justice|justice|president|vice president|senator|sen|representative|rep|congressman|congresswoman|governor|gov|speaker|secretary|general|gen|admiral|judge|mayor|dr|mr|mrs|ms) (?=\S)/, '');
     function add(list){ (list || []).slice().sort(common).forEach(function(x){ if (out.length < 4 && out.indexOf(x) < 0) out.push(x); }); }
     if (!k) return out;
-    var hit = exact.get(k) || auto.get(k); if (hit && hit.length > 1) add(hit);
+    var t = k.split(' '), one = t.length === 1, generic = one && COMMON[k];
+    var hit = look(k); if (hit && hit.length > 1) add(hit);   /* a bare common name lists only well-known namesakes ("Adams": John and John Quincy) */
     add(tail.get(k));
-    var t = k.split(' ');
     if (NICK[t[0]] && t.length >= 2) NICK[t[0]].forEach(function(full){ var k2 = [full].concat(t.slice(1)).join(' '); add(exact.get(k2) || auto.get(k2)); });
-    if (t.length === 1 && k.length >= 2 && k.length <= 5){ var ii = inits.get(k); if (ii && (k.length >= 3 || ii.length <= 2)) add(ii); }   /* two letters only when they point at one or two people */
+    if (generic) return out;   /* "Smith", "James", "John": too generic to guess who was meant */
+    if (one && k.length >= 2 && k.length <= 5){ var ii = inits.get(k); if (ii && (k.length >= 3 || ii.length <= 2)) add(ii); }   /* two letters only when they point at one or two people */
     if (t.length >= 2 && out.length < 4){
       var sub = [];
       for (var i = 0; i < toks.length && sub.length < 12; i++) if (t.every(function(w){ return toks[i].indexOf(w) >= 0; })) sub.push(i);
       if (sub.length <= 4) add(sub);
     }
     if (out.length < 4 && k.length >= 4){
-      var lim = k.length <= 5 ? 1 : k.length <= 8 ? 2 : 3, best = lim + 1, set = [];
+      /* one typed word must be a near spelling of a name (same first letter, 1 slip, 2 in a long name): "Kisinger", "Rumsfield", not "Miller" for Fuller */
+      var lim = one ? (k.length <= 7 ? 1 : 2) : k.length <= 5 ? 1 : k.length <= 8 ? 2 : 3, best = lim + 1, set = [];
       exact.forEach(scan); auto.forEach(scan); tail.forEach(scan);
-      function scan(idxs, c){ if (Math.abs(c.length - k.length) > lim) return; var d = dist(k, c, lim); if (d > lim) return; if (d < best){ best = d; set = []; } if (d === best) idxs.forEach(function(x){ if (set.indexOf(x) < 0) set.push(x); }); }
+      function scan(idxs, c){
+        if (Math.abs(c.length - k.length) > lim) return;
+        if (one && fl(c) !== fl(k)) return;
+        if (COMMON[c] && look(c) === GENERIC) return;
+        var d = dist(k, c, lim); if (d > lim) return; if (d < best){ best = d; set = []; } if (d === best) idxs.forEach(function(x){ if (set.indexOf(x) < 0) set.push(x); }); }
       if (set.length <= 4) add(set);
     }
     return out;
@@ -520,7 +561,8 @@ function submit(){
   var xs = m.suggest(val);
   if (r.fuzzy && xs.indexOf(r.idx) < 0) xs.unshift(r.idx);
   if (xs.length) return offer(val, xs.slice(0, 4));
-  if (r.ambiguous) msg = 'Be more specific: that could mean more than one answer.';
+  if (r.generic) msg = 'Lots of people share that name. Type more of it, like the first and last name.';
+  else if (r.ambiguous) msg = 'Be more specific: that could mean more than one answer.';
   else { S.tries++; commit(); msg = 'Not an accepted answer, keep trying.'; showTries(); }
   f.className = 'tg-fb no'; f.textContent = msg;
   fx(r.ambiguous ? 'near' : 'wrong', {el: inp, msgEl: f});
@@ -653,6 +695,7 @@ function lkVerdict(qq, text){
   }
   var xs = matcherFor(qq).suggest(val);
   if (xs.length) return {cls:'no', html:'Not accepted as typed. Did you mean ' + xs.map(function(x){ return '<b>' + esc(qq.answers[x].name) + '</b> (' + lkScore(qq.answers[x]) + ')'; }).join(' or ') + '? In the game you would be asked to confirm.'};
+  if (r.generic) return {cls:'no', html:'Too common a name on its own: the game asks for more of it, like the first and last name.'};
   if (r.ambiguous) return {cls:'no', html:'Be more specific: that could mean more than one answer.'};
   return {cls:'no', html:'Not an accepted answer.'};
 }
@@ -806,7 +849,7 @@ function renderIntro(){
   var n = Math.min(COUNT, pool.length);
   var primary = state === 'resume' ? 'Continue today\'s game (question ' + (saved.qi + 1) + ')' : state === 'done' ? 'See today\'s results' : 'Play today\'s game';
   $game.innerHTML = '<p class="lede">' + prettyDate(date) + '. Dark Horse, the daily rarity quiz: ' + n + ' questions, 30 seconds each, one accepted answer per question.</p>' +
-    '<ul class="rules"><li>Type an answer and press Enter. If it is accepted it locks in and scores. If not, nothing is lost: keep trying until the 30 seconds run out. Last names are fine. Misspelled it, or used a nickname or initials (like AOC)? The game asks “Did you mean…?” and you confirm.</li><li>The rarer your correct answer, the more it scores: 5, 20, 45, 70 or 100 points. No accepted answer by time-up scores 0. Maximum ' + n * 100 + ' per day, unless you find the Dark Horse: a hidden, very rare answer worth a 300-point bonus.</li><li>One daily game per day. Practice rounds are unlimited and not saved.</li></ul>' +
+    '<ul class="rules"><li>Type an answer and press Enter. If it is accepted it locks in and scores. If not, nothing is lost: keep trying until the 30 seconds run out. Last names are fine, but a very common one on its own (like Smith or Johnson) needs more of the name. Misspelled it, or used a nickname or initials (like AOC)? The game asks “Did you mean…?” and you confirm.</li><li>The rarer your correct answer, the more it scores: 5, 20, 45, 70 or 100 points. No accepted answer by time-up scores 0. Maximum ' + n * 100 + ' per day, unless you find the Dark Horse: a hidden, very rare answer worth a 300-point bonus.</li><li>One daily game per day. Practice rounds are unlimited and not saved.</li></ul>' +
     '<div class="tg-scale" aria-label="Points by rarity">' + [1,2,3,4,5].map(function(t){ return '<span class="tg-sc t' + t + '"><b>' + TIER_PTS[t] + '</b>' + TIER_NAME[t] + '</span>'; }).join('') + '<span class="tg-sc tj"><b>+' + JACKPOT_PTS + '</b>Dark Horse</span></div>' +
     '<div class="row"><button class="btn red" id="tg-go" type="button">' + primary + '</button><button class="btn ghost" id="tg-pr" type="button">Practice round</button></div>';
   document.getElementById('tg-go').addEventListener('click', function(){
