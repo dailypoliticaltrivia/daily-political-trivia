@@ -1,0 +1,3712 @@
+{
+ "bank": "easy-d",
+ "questions": [
+  {
+   "id": "ed-0001",
+   "period": 7,
+   "themes": [
+    "peopling",
+    "identity"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "During the Great Migration, millions of Black Southerners moved where?",
+   "options": [
+    "To plantations in the Deep South",
+    "To Northern and Western cities",
+    "To islands in the Caribbean",
+    "To gold fields in Alaska"
+   ],
+   "answer": 1,
+   "explain": "From about 1910 to 1970, Black families left the Jim Crow South for jobs and more freedom in cities like Chicago, Detroit, and New York."
+  },
+  {
+   "id": "ed-0002",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Rosa Parks became a hero of the civil rights movement after she refused to do what?",
+   "options": [
+    "Give up her bus seat to a white man",
+    "Pay a tax to vote in elections",
+    "Leave a whites-only restaurant",
+    "Attend a segregated school"
+   ],
+   "answer": 0,
+   "explain": "Her 1955 arrest in Montgomery sparked a year-long bus boycott that helped end segregated city buses."
+  },
+  {
+   "id": "ed-0003",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In the 1960 sit-ins, Black college students protested segregation by doing what?",
+   "options": [
+    "Refusing to pay their college fees",
+    "Marching to the state capitol at night",
+    "Sitting at whites-only lunch counters",
+    "Running for seats in Congress"
+   ],
+   "answer": 2,
+   "explain": "Starting in Greensboro, North Carolina, students sat quietly at segregated lunch counters and refused to leave until served."
+  },
+  {
+   "id": "ed-0004",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1947 Jackie Robinson broke the color barrier in which professional sport?",
+   "options": [
+    "Basketball",
+    "Football",
+    "Baseball",
+    "Hockey"
+   ],
+   "answer": 2,
+   "explain": "Robinson joined the Brooklyn Dodgers in 1947, becoming the first Black player in modern Major League Baseball."
+  },
+  {
+   "id": "ed-0005",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Martin Luther King Jr. wrote a famous 1963 letter defending nonviolent protest while he was locked in a jail in which city?",
+   "options": [
+    "Birmingham, Alabama",
+    "New York City, New York",
+    "Washington, DC",
+    "Boston, Massachusetts"
+   ],
+   "answer": 0,
+   "explain": "His Letter from Birmingham Jail argued that people have a moral duty to oppose unjust laws peacefully."
+  },
+  {
+   "id": "ed-0006",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history",
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "The Freedom Riders of 1961 challenged segregation by riding together on what?",
+   "options": [
+    "Subway trains across big Northern cities",
+    "Riverboats on the Mississippi",
+    "Airplanes between major cities",
+    "Interstate buses through the South"
+   ],
+   "answer": 3,
+   "explain": "Black and white Freedom Riders rode buses into the Deep South to test laws banning segregated travel, and mobs attacked them."
+  },
+  {
+   "id": "ed-0007",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "In 1957 the Little Rock Nine were Black students who integrated what?",
+   "options": [
+    "A university in Mississippi",
+    "A high school in Arkansas",
+    "An army base in Texas",
+    "A city council in Alabama"
+   ],
+   "answer": 1,
+   "explain": "President Eisenhower sent federal troops to protect the nine students as they entered Little Rock Central High School."
+  },
+  {
+   "id": "ed-0008",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Civil rights marchers often sang a famous anthem titled \"We Shall\" what?",
+   "options": [
+    "Prevail Today",
+    "Rise Again",
+    "March On",
+    "Overcome"
+   ],
+   "answer": 3,
+   "explain": "\"We Shall Overcome\" became the anthem of the civil rights movement, sung at marches, rallies, and in jails."
+  },
+  {
+   "id": "ed-0009",
+   "period": 6,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Jim Crow laws that enforced racial segregation were found mainly in which part of the country?",
+   "options": [
+    "The South",
+    "New England",
+    "The Pacific Coast",
+    "The Great Plains"
+   ],
+   "answer": 0,
+   "explain": "After Reconstruction, Southern states passed Jim Crow laws separating Black and white people in schools, transit, and more."
+  },
+  {
+   "id": "ed-0010",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "america-world"
+   ],
+   "stops": [
+    "mlk-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Martin Luther King Jr.'s ideas about nonviolent protest were inspired by which leader from India?",
+   "options": [
+    "Jawaharlal Nehru",
+    "Nelson Mandela",
+    "Mohandas Gandhi",
+    "Desmond Tutu"
+   ],
+   "answer": 2,
+   "explain": "Gandhi had used nonviolent resistance to help win India's independence from Britain, and King studied his methods."
+  },
+  {
+   "id": "ed-0011",
+   "period": 6,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "supreme-court",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The phrase \"separate but equal\" was used to justify what?",
+   "options": [
+    "Women's right to vote",
+    "Freeing enslaved people",
+    "Racial segregation",
+    "Dividing land in the West"
+   ],
+   "answer": 2,
+   "explain": "The Supreme Court accepted \"separate but equal\" in Plessy v. Ferguson (1896), allowing segregation for decades."
+  },
+  {
+   "id": "ed-0012",
+   "period": 8,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "mlk-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Coretta Scott King, who carried on civil rights work after 1968, was Martin Luther King Jr.'s what?",
+   "options": [
+    "Sister",
+    "Mother",
+    "Daughter",
+    "Wife"
+   ],
+   "answer": 3,
+   "explain": "Coretta Scott King led efforts to honor her husband's legacy and helped found the King Center in Atlanta."
+  },
+  {
+   "id": "ed-0013",
+   "period": 9,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "white-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Who was the first African American elected president of the United States?",
+   "options": [
+    "Colin Powell",
+    "Jesse Jackson",
+    "Kamala Harris",
+    "Barack Obama"
+   ],
+   "answer": 3,
+   "explain": "Barack Obama was elected in 2008 and served two terms, from 2009 to 2017."
+  },
+  {
+   "id": "ed-0014",
+   "period": 7,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The NAACP, one of the oldest civil rights groups, works mainly for what?",
+   "options": [
+    "Equal rights for Black Americans",
+    "Better wages for factory workers",
+    "Protecting national parks",
+    "Help for military veterans"
+   ],
+   "answer": 0,
+   "explain": "Founded in 1909, the NAACP fought segregation in court, including the Brown v. Board of Education case."
+  },
+  {
+   "id": "ed-0015",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Cesar Chavez led a movement for better pay and working conditions for which group?",
+   "options": [
+    "Coal miners",
+    "Steel workers",
+    "Farm workers",
+    "Railroad workers"
+   ],
+   "answer": 2,
+   "explain": "Chavez co-founded the United Farm Workers and used boycotts and nonviolent protest, much like King."
+  },
+  {
+   "id": "ed-0016",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "capitol-rotunda",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The proposed Equal Rights Amendment of the 1970s aimed to guarantee equal rights regardless of what?",
+   "options": [
+    "A person's age",
+    "A person's income",
+    "A person's sex",
+    "A person's religion"
+   ],
+   "answer": 2,
+   "explain": "Congress passed the ERA in 1972, but not enough states ratified it in time for it to join the Constitution."
+  },
+  {
+   "id": "ed-0017",
+   "period": 5,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "lincoln-memorial",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "The 1963 March on Washington came 100 years after Abraham Lincoln issued which document?",
+   "options": [
+    "The Gettysburg Address",
+    "The Bill of Rights",
+    "The Declaration of Independence",
+    "The Emancipation Proclamation"
+   ],
+   "answer": 3,
+   "explain": "Lincoln issued the Emancipation Proclamation in 1863, and King opened his speech by recalling it."
+  },
+  {
+   "id": "ed-0018",
+   "period": 6,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In the Jim Crow South, poll taxes and literacy tests were used mainly to do what?",
+   "options": [
+    "Raise money for public schools",
+    "Keep Black citizens from voting",
+    "Choose jurors for trials",
+    "Hire teachers for new schools"
+   ],
+   "answer": 1,
+   "explain": "These rules were applied unfairly to block Black voters until federal law and court rulings struck them down in the 1960s."
+  },
+  {
+   "id": "ed-0019",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "supreme-court",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In Brown v. Board of Education (1954), the Supreme Court ruled that what was unconstitutional?",
+   "options": [
+    "Taxes on imported goods",
+    "Segregated public schools",
+    "Prayer in Congress",
+    "Limits on free speech"
+   ],
+   "answer": 1,
+   "explain": "The unanimous ruling said separate schools for Black and white children were inherently unequal."
+  },
+  {
+   "id": "ed-0020",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What was the main goal of the civil rights movement of the 1950s and 1960s?",
+   "options": [
+    "Winning independence from Britain",
+    "Expanding the country westward",
+    "Building a new national highway system for cars",
+    "Ending racial segregation and discrimination"
+   ],
+   "answer": 3,
+   "explain": "Through court cases, boycotts, marches, and new laws, activists fought for equal treatment of Black Americans."
+  },
+  {
+   "id": "ed-0021",
+   "period": 8,
+   "themes": [
+    "environment-geography",
+    "america-world"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Many American soldiers in Vietnam fought in what kind of landscape?",
+   "options": [
+    "Thick jungles and rice paddies",
+    "Frozen mountains and glaciers",
+    "Open deserts and sand dunes",
+    "Crowded big cities and paved highways"
+   ],
+   "answer": 0,
+   "explain": "Dense jungle, swamps, and flooded rice fields made fighting hard and helped enemy forces hide and ambush."
+  },
+  {
+   "id": "ed-0022",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Vietnam is located in which region of the world?",
+   "options": [
+    "South America",
+    "Eastern Europe",
+    "Southeast Asia",
+    "North Africa"
+   ],
+   "answer": 2,
+   "explain": "Vietnam lies on the eastern edge of the Indochina peninsula in Southeast Asia, bordering China, Laos, and Cambodia."
+  },
+  {
+   "id": "ed-0023",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "During the Vietnam War, the military draft meant that young men could be required to do what?",
+   "options": [
+    "Work in a defense factory",
+    "Pay a special war tax",
+    "Serve in the armed forces",
+    "Join a local police force"
+   ],
+   "answer": 2,
+   "explain": "Under the draft, young men were called up for military service; it ended in 1973 when the U.S. moved to an all-volunteer force."
+  },
+  {
+   "id": "ed-0024",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "To protest the draft, some young men publicly burned what?",
+   "options": [
+    "Their draft cards",
+    "Their birth certificates",
+    "Their school diplomas",
+    "Their voter registrations"
+   ],
+   "answer": 0,
+   "explain": "Burning a draft card became a defiant symbol of the antiwar movement, even though it was a federal crime."
+  },
+  {
+   "id": "ed-0025",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Muhammad Ali, who refused to be drafted during the Vietnam War, was famous as what kind of athlete?",
+   "options": [
+    "A baseball player",
+    "A football player",
+    "A basketball player",
+    "A boxer"
+   ],
+   "answer": 3,
+   "explain": "Ali was stripped of his heavyweight title for refusing induction; the Supreme Court later overturned his conviction."
+  },
+  {
+   "id": "ed-0026",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Woodstock, held in New York in 1969, is famous as what kind of event?",
+   "options": [
+    "A peace treaty signing",
+    "A music festival",
+    "A presidential debate",
+    "A space launch"
+   ],
+   "answer": 1,
+   "explain": "Hundreds of thousands gathered for three days of rock music, and Woodstock became a symbol of the 1960s counterculture."
+  },
+  {
+   "id": "ed-0027",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The \"hippies\" of the 1960s counterculture were best known for what?",
+   "options": [
+    "Supporting the war and joining the military",
+    "Promoting peace and rejecting mainstream values",
+    "Leading business groups and big companies",
+    "Running for office in conservative parties"
+   ],
+   "answer": 1,
+   "explain": "Many hippies opposed the Vietnam War, embraced rock music and communal living, and questioned traditional authority."
+  },
+  {
+   "id": "ed-0028",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "pentagon",
+    "korean-war-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The Cold War was a long rivalry between the United States and which country?",
+   "options": [
+    "Great Britain",
+    "Japan",
+    "Mexico",
+    "The Soviet Union"
+   ],
+   "answer": 3,
+   "explain": "From the late 1940s to 1991 the two superpowers competed for influence worldwide, and the Vietnam War was part of that struggle."
+  },
+  {
+   "id": "ed-0029",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "During the Space Race, what famous first did American astronauts achieve in July 1969?",
+   "options": [
+    "Landing astronauts on the Moon",
+    "Building the first airplane",
+    "Inventing the first computer",
+    "Launching the first satellite"
+   ],
+   "answer": 0,
+   "explain": "In July 1969 Apollo 11 put Neil Armstrong and Buzz Aldrin on the Moon, a major Cold War victory for the United States."
+  },
+  {
+   "id": "ed-0030",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president resigned in 1974 because of the Watergate scandal?",
+   "options": [
+    "Lyndon B. Johnson",
+    "Gerald Ford",
+    "Richard Nixon",
+    "Jimmy Carter"
+   ],
+   "answer": 2,
+   "explain": "Nixon resigned before the House could impeach him over the Watergate cover-up, and Gerald Ford became president."
+  },
+  {
+   "id": "ed-0031",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Vietnam War is often called the first \"television war\" because of what?",
+   "options": [
+    "Soldiers carried TVs into battle",
+    "The war was planned and directed by TV networks",
+    "TV news showed combat in American homes",
+    "Battles were fought over TV stations"
+   ],
+   "answer": 2,
+   "explain": "Nightly news brought images of fighting and casualties into living rooms, shaping how Americans felt about the war."
+  },
+  {
+   "id": "ed-0032",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Unlike World War II veterans, many Vietnam veterans came home to what?",
+   "options": [
+    "A divided country with few celebrations",
+    "Huge victory parades in every city",
+    "Free land in the American West",
+    "Automatic seats in Congress"
+   ],
+   "answer": 0,
+   "explain": "Because the war was so divisive, many returning soldiers felt ignored or blamed, a wound the Vietnam memorial later helped heal."
+  },
+  {
+   "id": "ed-0033",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "In the Vietnam War, the United States supported South Vietnam against which side?",
+   "options": [
+    "The Japanese Empire",
+    "Nazi Germany",
+    "Communist Cuba",
+    "Communist North Vietnam"
+   ],
+   "answer": 3,
+   "explain": "Vietnam was divided into a communist North and a U.S.-backed South, and the war was fought over whether the country would unite under communism."
+  },
+  {
+   "id": "ed-0034",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "During the Vietnam War, people called \"doves\" were those who did what?",
+   "options": [
+    "Wanted to expand the war",
+    "Wanted to end the war",
+    "Designed new warplanes",
+    "Trained carrier pigeons"
+   ],
+   "answer": 1,
+   "explain": "\"Doves\" favored peace and withdrawal, while \"hawks\" supported stronger military action."
+  },
+  {
+   "id": "ed-0035",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "During the Vietnam era, the national voting age was lowered to what?",
+   "options": [
+    "16",
+    "20",
+    "25",
+    "18"
+   ],
+   "answer": 3,
+   "explain": "The argument was simple: if 18-year-olds could be drafted to fight, they should be able to vote. The change came in 1971."
+  },
+  {
+   "id": "ed-0036",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "How did the Vietnam War finally end?",
+   "options": [
+    "North Vietnam took over the South and united the country",
+    "South Vietnam conquered the North with U.S. help",
+    "The two Vietnams signed a lasting peace and stayed apart",
+    "The United Nations took control of the whole country"
+   ],
+   "answer": 0,
+   "explain": "After U.S. forces left, North Vietnam captured Saigon in 1975 and Vietnam became one communist nation."
+  },
+  {
+   "id": "ed-0037",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Which aircraft became a symbol of the Vietnam War for carrying troops into and out of jungle combat?",
+   "options": [
+    "The blimp",
+    "The glider",
+    "The helicopter",
+    "The jumbo jet"
+   ],
+   "answer": 2,
+   "explain": "Helicopters such as the Bell UH-1 \"Huey\" moved soldiers and evacuated the wounded across Vietnam's rough terrain."
+  },
+  {
+   "id": "ed-0038",
+   "period": 8,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Viet Cong fighters often used hit-and-run attacks and ambushes. What is this style of fighting called?",
+   "options": [
+    "Trench warfare",
+    "Naval warfare",
+    "Guerrilla warfare",
+    "Nuclear warfare"
+   ],
+   "answer": 2,
+   "explain": "Guerrillas blended into the jungle and villages, making it hard for U.S. forces to find and fight them."
+  },
+  {
+   "id": "ed-0039",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "mlk-memorial"
+   ],
+   "difficulty": 1,
+   "q": "In 1967 Martin Luther King Jr. publicly spoke out against what?",
+   "options": [
+    "The Vietnam War",
+    "The space program",
+    "The Peace Corps",
+    "The Social Security system"
+   ],
+   "answer": 0,
+   "explain": "King argued the war was morally wrong and drained money from programs to fight poverty at home."
+  },
+  {
+   "id": "ed-0040",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "america-world"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "korean-war-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Communist governments like North Vietnam's were based on what idea?",
+   "options": [
+    "Private companies compete freely for profit",
+    "The government controls property and the economy",
+    "A king rules with absolute power",
+    "Each state governs itself independently"
+   ],
+   "answer": 1,
+   "explain": "U.S. leaders feared the spread of communism, a system where the state owns or controls most property and businesses."
+  },
+  {
+   "id": "ed-0041",
+   "period": 8,
+   "themes": [
+    "peopling",
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Many young American men who wanted to avoid the Vietnam draft fled to which neighboring country?",
+   "options": [
+    "Mexico",
+    "Canada",
+    "Cuba",
+    "Greenland"
+   ],
+   "answer": 1,
+   "explain": "Tens of thousands went to Canada; President Carter pardoned draft evaders in 1977."
+  },
+  {
+   "id": "ed-0042",
+   "period": 8,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "The black POW/MIA flag honors which American service members?",
+   "options": [
+    "Those who served as generals",
+    "Those who won the Medal of Honor",
+    "Those who served the longest",
+    "Those captured or missing in action"
+   ],
+   "answer": 3,
+   "explain": "POW means prisoner of war and MIA means missing in action; the flag was created in 1971, during the Vietnam War."
+  },
+  {
+   "id": "ed-0043",
+   "period": 8,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "In 1949, Communists led by Mao Zedong won a civil war and took control of which huge Asian country?",
+   "options": [
+    "China",
+    "Japan",
+    "India",
+    "Thailand"
+   ],
+   "answer": 0,
+   "explain": "Mao's victory in China in 1949 deepened American fears of communism spreading in Asia, a year before the Korean War began."
+  },
+  {
+   "id": "ed-0044",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In the 1950s, many teenagers and families watched movies outdoors, from inside their cars, at what kind of place?",
+   "options": [
+    "A nickelodeon",
+    "A drive-in theater",
+    "An opera house",
+    "A town hall"
+   ],
+   "answer": 1,
+   "explain": "Drive-in theaters boomed in the 1950s as car ownership spread and suburbs grew."
+  },
+  {
+   "id": "ed-0045",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "In 1949, which country tested its first atomic bomb, ending America's monopoly on the weapon?",
+   "options": [
+    "The United Kingdom",
+    "France",
+    "The Soviet Union",
+    "Japan"
+   ],
+   "answer": 2,
+   "explain": "The Soviet atomic test in 1949 shocked Americans and sped up the Cold War arms race."
+  },
+  {
+   "id": "ed-0046",
+   "period": 8,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "During the Cold War, what did Communist East Germany build to divide the city of Berlin and stop people from escaping to the West?",
+   "options": [
+    "A canal",
+    "A railroad",
+    "A highway",
+    "A wall"
+   ],
+   "answer": 3,
+   "explain": "The Berlin Wall went up in 1961 and stood as a symbol of the Cold War until it was opened in 1989."
+  },
+  {
+   "id": "ed-0047",
+   "period": 8,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "wwii-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "During World War II and the Korean War, American soldiers were often called by what nickname?",
+   "options": [
+    "GIs",
+    "Redcoats",
+    "Minutemen",
+    "Rough Riders"
+   ],
+   "answer": 0,
+   "explain": "GI became the everyday nickname for American soldiers in World War II and the Korean War, and 'GI Joe' stood for the ordinary soldier."
+  },
+  {
+   "id": "ed-0048",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "During the Korean War, how did most young American men who did not volunteer end up in the military?",
+   "options": [
+    "They were elected",
+    "They were drafted",
+    "They were hired by states",
+    "They were picked by Congress"
+   ],
+   "answer": 1,
+   "explain": "The draft supplied a large share of the soldiers who served in Korea; it ended in 1973 when the all-volunteer military began."
+  },
+  {
+   "id": "ed-0049",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "white-house",
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Harry Truman became president in 1945 when which president died in office?",
+   "options": [
+    "Woodrow Wilson",
+    "Calvin Coolidge",
+    "Franklin D. Roosevelt",
+    "John F. Kennedy"
+   ],
+   "answer": 2,
+   "explain": "Truman was Franklin Roosevelt's vice president and took office when Roosevelt died in April 1945."
+  },
+  {
+   "id": "ed-0050",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "President Truman kept a sign on his desk reading 'The buck stops here.' What did it mean?",
+   "options": [
+    "Government spending must be cut",
+    "Taxes should never be raised",
+    "Congress has the final word",
+    "The president takes final responsibility"
+   ],
+   "answer": 3,
+   "explain": "Truman's sign meant he could not pass decisions or blame to anyone else; the final responsibility was his."
+  },
+  {
+   "id": "ed-0051",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "A famous 1948 photo shows a grinning Harry Truman holding up a newspaper that had wrongly reported what?",
+   "options": [
+    "That he had lost the election",
+    "That he had resigned",
+    "That the war had ended",
+    "That he had been impeached"
+   ],
+   "answer": 0,
+   "explain": "The Chicago Tribune printed 'Dewey Defeats Truman' too early; Truman actually won the 1948 election in a big upset."
+  },
+  {
+   "id": "ed-0052",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "wwii-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "General Douglas MacArthur famously promised 'I shall return' when he was forced to leave which country in World War II?",
+   "options": [
+    "French Indochina",
+    "The Philippines",
+    "Japan",
+    "Australia"
+   ],
+   "answer": 1,
+   "explain": "MacArthur left the Philippines in 1942 as Japan invaded, and he kept his promise by returning with U.S. forces in 1944."
+  },
+  {
+   "id": "ed-0053",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "The 'Iron Curtain' was a phrase for the line dividing Europe between which two sides?",
+   "options": [
+    "The Catholic South and the Protestant North",
+    "The rich cities and the poor farmland",
+    "The old monarchies and the new republics",
+    "The Communist East and the free West"
+   ],
+   "answer": 3,
+   "explain": "Winston Churchill used the phrase in 1946 to describe how Soviet control had cut off Eastern Europe from the West."
+  },
+  {
+   "id": "ed-0054",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Because of their huge military and economic power, the United States and the Soviet Union were called what during the Cold War?",
+   "options": [
+    "Superpowers",
+    "Colonies",
+    "City-states",
+    "Neutral nations"
+   ],
+   "answer": 0,
+   "explain": "The two superpowers led rival blocs of nations and competed for influence around the world."
+  },
+  {
+   "id": "ed-0055",
+   "period": 8,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In the Cuban Missile Crisis, the U.S. and Soviet Union came close to war over what kind of weapons placed in Cuba?",
+   "options": [
+    "Chemical weapons",
+    "Nuclear missiles",
+    "Fighter jets",
+    "Battleships"
+   ],
+   "answer": 1,
+   "explain": "In 1962 President Kennedy demanded that Soviet nuclear missiles be removed from Cuba, and after tense days the Soviets agreed."
+  },
+  {
+   "id": "ed-0056",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Which leader turned Cuba into a Communist country just 90 miles from Florida?",
+   "options": [
+    "Che Guevara",
+    "Joseph Stalin",
+    "Fidel Castro",
+    "Mao Zedong"
+   ],
+   "answer": 2,
+   "explain": "Fidel Castro took power in 1959 and allied Cuba with the Soviet Union, alarming U.S. leaders."
+  },
+  {
+   "id": "ed-0057",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which new kind of music, popular with teenagers, exploded in the 1950s with stars like Chuck Berry and Little Richard?",
+   "options": [
+    "Ragtime",
+    "Swing",
+    "Big band jazz",
+    "Rock and roll"
+   ],
+   "answer": 3,
+   "explain": "Rock and roll grew out of rhythm and blues and country music and became the sound of 1950s youth."
+  },
+  {
+   "id": "ed-0058",
+   "period": 8,
+   "themes": [
+    "peopling",
+    "environment-geography"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "After World War II, millions of American families moved out of crowded cities into new neighborhoods called what?",
+   "options": [
+    "Suburbs",
+    "Tenements",
+    "Reservations",
+    "Boomtowns"
+   ],
+   "answer": 0,
+   "explain": "Cheap mortgages, cars and new highways helped the suburbs boom in the late 1940s and 1950s."
+  },
+  {
+   "id": "ed-0059",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which new invention spread into most American homes during the 1950s and changed how families spent their evenings?",
+   "options": [
+    "The telephone",
+    "The television",
+    "The radio",
+    "The phonograph"
+   ],
+   "answer": 1,
+   "explain": "Television went from rare to common in the 1950s, bringing shows, news and ads into most homes."
+  },
+  {
+   "id": "ed-0060",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "arlington-cemetery",
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Each November, Veterans Day honors which Americans?",
+   "options": [
+    "Only soldiers killed in battle",
+    "Only presidents who served",
+    "Only police and firefighters",
+    "Everyone who has served in the military"
+   ],
+   "answer": 3,
+   "explain": "Veterans Day honors all who have served in the U.S. armed forces; Memorial Day honors those who died in service."
+  },
+  {
+   "id": "ed-0061",
+   "period": 8,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "What information do the metal 'dog tags' worn by U.S. service members carry?",
+   "options": [
+    "Their name and ID number",
+    "Their unit's battle orders",
+    "Their home address only",
+    "Their medal record"
+   ],
+   "answer": 0,
+   "explain": "Dog tags identify a service member, listing details like name and service number, so the wounded and dead can be identified."
+  },
+  {
+   "id": "ed-0062",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "america-world"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Why did American schoolchildren in the 1950s practice 'duck and cover' drills?",
+   "options": [
+    "To prepare for an earthquake",
+    "To prepare for a tornado",
+    "To prepare for a nuclear attack",
+    "To practice for a fire"
+   ],
+   "answer": 2,
+   "explain": "Fear of Soviet atomic bombs led schools to teach children to drop under their desks and cover their heads."
+  },
+  {
+   "id": "ed-0063",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "The wave of fear in the late 1940s and 1950s that Communists were secretly working inside the U.S. is known as what?",
+   "options": [
+    "The Great Awakening",
+    "The Gilded Age",
+    "The Dust Bowl",
+    "The Red Scare"
+   ],
+   "answer": 3,
+   "explain": "During the Red Scare many Americans were accused of disloyalty, often with little evidence."
+  },
+  {
+   "id": "ed-0064",
+   "period": 8,
+   "themes": [
+    "environment-geography",
+    "america-world"
+   ],
+   "stops": [
+    "korean-war-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Korea, where Americans fought from 1950 to 1953, is on which continent?",
+   "options": [
+    "Asia",
+    "Europe",
+    "Africa",
+    "South America"
+   ],
+   "answer": 0,
+   "explain": "Korea is a peninsula in East Asia, bordering China and lying close to Japan."
+  },
+  {
+   "id": "ed-0065",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which fast-food chain grew into a national giant in the 1950s and 1960s after Ray Kroc began franchising its restaurants?",
+   "options": [
+    "White Castle",
+    "McDonald's",
+    "Howard Johnson's",
+    "A&W"
+   ],
+   "answer": 1,
+   "explain": "Ray Kroc started franchising McDonald's in 1955, and its fast, cheap burgers fit a new car-centered suburban life."
+  },
+  {
+   "id": "ed-0066",
+   "period": 5,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "fords-theatre",
+    "lincoln-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who was Abraham Lincoln's wife, sitting beside him when he was shot?",
+   "options": [
+    "Martha Washington",
+    "Dolley Madison",
+    "Mary Todd Lincoln",
+    "Abigail Adams"
+   ],
+   "answer": 2,
+   "explain": "Mary Todd Lincoln was next to her husband in the presidential box at Ford's Theatre on April 14, 1865."
+  },
+  {
+   "id": "ed-0067",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "What was Abraham Lincoln doing at Ford's Theatre when John Wilkes Booth shot him?",
+   "options": [
+    "Giving a speech",
+    "Meeting with generals",
+    "Attending a church service",
+    "Watching a play"
+   ],
+   "answer": 3,
+   "explain": "Lincoln was watching the comedy Our American Cousin from the presidential box when Booth crept in behind him."
+  },
+  {
+   "id": "ed-0068",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "What happened to John Wilkes Booth after he escaped from Ford's Theatre?",
+   "options": [
+    "He was hunted down and killed",
+    "He fled to Europe for good",
+    "He was elected to Congress",
+    "He was pardoned by President Johnson"
+   ],
+   "answer": 0,
+   "explain": "After a manhunt of about 12 days, Union soldiers cornered Booth in a Virginia barn, where he was shot and killed."
+  },
+  {
+   "id": "ed-0069",
+   "period": 4,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Growing up on the frontier, Abraham Lincoln had very little of what, and largely taught himself by reading?",
+   "options": [
+    "Farm work",
+    "Formal schooling",
+    "Family",
+    "Contact with neighbors"
+   ],
+   "answer": 1,
+   "explain": "Lincoln had only about a year of formal schooling in total and educated himself by borrowing and reading books."
+  },
+  {
+   "id": "ed-0070",
+   "period": 5,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "fords-theatre",
+    "lincoln-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "At about six feet four inches, Abraham Lincoln holds what record among U.S. presidents?",
+   "options": [
+    "The youngest president",
+    "The oldest president",
+    "The tallest president",
+    "The longest-serving president"
+   ],
+   "answer": 2,
+   "explain": "Lincoln was the tallest president, and his top hat made him look even taller."
+  },
+  {
+   "id": "ed-0071",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Before movies took over, what kind of variety stage show with singers, comedians and acrobats was popular in American cities?",
+   "options": [
+    "Opera",
+    "Classical ballet",
+    "Rodeo",
+    "Vaudeville"
+   ],
+   "answer": 3,
+   "explain": "Vaudeville theaters offered a string of short acts and were a top form of entertainment from the 1880s to the 1920s."
+  },
+  {
+   "id": "ed-0072",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "fords-theatre",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which entertainer created Mickey Mouse and built a famous animation studio?",
+   "options": [
+    "Walt Disney",
+    "Charlie Chaplin",
+    "Thomas Edison",
+    "Henry Ford"
+   ],
+   "answer": 0,
+   "explain": "Walt Disney introduced Mickey Mouse in 1928 and went on to make full-length animated films and theme parks."
+  },
+  {
+   "id": "ed-0073",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre",
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Lincoln's successor, Andrew Johnson, was the first president to face what?",
+   "options": [
+    "Defeat in a reelection race",
+    "Impeachment by the House",
+    "Resignation from office",
+    "Death in the White House"
+   ],
+   "answer": 1,
+   "explain": "The House impeached Andrew Johnson in 1868 during fights over Reconstruction, and the Senate fell one vote short of removing him."
+  },
+  {
+   "id": "ed-0074",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "John Wilkes Booth, who shot Lincoln, supported which side in the Civil War?",
+   "options": [
+    "The Union",
+    "Great Britain",
+    "The Confederacy",
+    "Neither side"
+   ],
+   "answer": 2,
+   "explain": "Booth was a Confederate sympathizer who killed Lincoln days after Lee's surrender, hoping to help the Southern cause."
+  },
+  {
+   "id": "ed-0075",
+   "period": 5,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre",
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "After Lincoln's death, his body was carried back home to Illinois by what means?",
+   "options": [
+    "A river steamboat",
+    "A horse-drawn wagon",
+    "A navy warship",
+    "A funeral train"
+   ],
+   "answer": 3,
+   "explain": "Lincoln's funeral train traveled through many cities over about two weeks as millions of mourners watched."
+  },
+  {
+   "id": "ed-0076",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "fords-theatre",
+    "national-archives",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1865, the year Lincoln died, the Constitution was changed to do what?",
+   "options": [
+    "Abolish slavery across the nation",
+    "Give women the right to vote",
+    "Create the income tax",
+    "Limit presidents to two terms"
+   ],
+   "answer": 0,
+   "explain": "Ratified in December 1865, this amendment finished the work of the Emancipation Proclamation by ending slavery everywhere in the U.S."
+  },
+  {
+   "id": "ed-0077",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1920s are often nicknamed what, after the popular music of the decade?",
+   "options": [
+    "The Gilded Age",
+    "The Jazz Age",
+    "The Progressive Era",
+    "The Swing Era"
+   ],
+   "answer": 1,
+   "explain": "Jazz, born in Black communities in New Orleans, spread through clubs and records and gave the 1920s its nickname."
+  },
+  {
+   "id": "ed-0078",
+   "period": 5,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Freedmen's Bureau, set up as the Civil War ended, was created mainly to help whom?",
+   "options": [
+    "Wounded Union officers",
+    "European immigrants",
+    "Formerly enslaved people",
+    "Western settlers"
+   ],
+   "answer": 2,
+   "explain": "The Freedmen's Bureau provided food, schools, legal help and work contracts to freed people in the South."
+  },
+  {
+   "id": "ed-0079",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "fords-theatre",
+    "smithsonian-african-american-history",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "During Reconstruction, the Constitution was changed to protect which right for Black men?",
+   "options": [
+    "The right to own land",
+    "The right to bear arms",
+    "The right to a jury trial",
+    "The right to vote"
+   ],
+   "answer": 3,
+   "explain": "Ratified in 1870, this amendment barred denying the vote because of race, though Southern states later found ways around it."
+  },
+  {
+   "id": "ed-0080",
+   "period": 5,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Measured by American lives lost, the Civil War is what kind of war in U.S. history?",
+   "options": [
+    "The deadliest",
+    "The shortest",
+    "The first overseas",
+    "The least costly"
+   ],
+   "answer": 0,
+   "explain": "Estimates of Civil War deaths run from about 620,000 to 750,000, more than in any other American war."
+  },
+  {
+   "id": "ed-0081",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre",
+    "lincoln-memorial",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "What question did the Union victory in the Civil War settle for good?",
+   "options": [
+    "Whether women could vote",
+    "Whether states could leave the Union",
+    "Whether to buy Alaska",
+    "Whether to build railroads"
+   ],
+   "answer": 1,
+   "explain": "The Union victory established that states had no right to secede, and with it slavery was ended."
+  },
+  {
+   "id": "ed-0082",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "What grim first does Abraham Lincoln hold among U.S. presidents?",
+   "options": [
+    "First president to die of illness",
+    "First president to lose a war",
+    "First president to be assassinated",
+    "First president to be impeached"
+   ],
+   "answer": 2,
+   "explain": "Lincoln was the first president killed in office; Garfield, McKinley and Kennedy were later assassinated as well."
+  },
+  {
+   "id": "ed-0083",
+   "period": 5,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which future president warned in 1858 that 'a house divided against itself cannot stand,' meaning the nation could not stay half slave and half free?",
+   "options": [
+    "Andrew Jackson",
+    "Thomas Jefferson",
+    "James Buchanan",
+    "Abraham Lincoln"
+   ],
+   "answer": 3,
+   "explain": "Lincoln's House Divided speech opened his 1858 Senate race in Illinois, and the debates that followed brought him national attention."
+  },
+  {
+   "id": "ed-0084",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "fords-theatre",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which Los Angeles neighborhood became the center of the American movie industry in the early 1900s?",
+   "options": [
+    "Hollywood",
+    "Venice",
+    "Watts",
+    "Bel Air"
+   ],
+   "answer": 0,
+   "explain": "Filmmakers moved to Hollywood for its sunshine and space, and the name became shorthand for American movies."
+  },
+  {
+   "id": "ed-0085",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Broadway, famous for its musicals and plays, is a theater district in which city?",
+   "options": [
+    "Chicago",
+    "New York City",
+    "Boston",
+    "Washington, DC"
+   ],
+   "answer": 1,
+   "explain": "Broadway in Manhattan has been the heart of American theater for more than a century."
+  },
+  {
+   "id": "ed-0086",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "fords-theatre",
+    "smithsonian-african-american-history",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "During Reconstruction, the Constitution was changed so that anyone born in the United States is what?",
+   "options": [
+    "A voter at any age",
+    "A landowner",
+    "A citizen",
+    "A soldier"
+   ],
+   "answer": 2,
+   "explain": "Ratified in 1868, this amendment made formerly enslaved people citizens and promised equal protection of the laws."
+  },
+  {
+   "id": "ed-0087",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Abraham Lincoln is one of four presidents carved into which mountain in South Dakota?",
+   "options": [
+    "Stone Mountain",
+    "Pikes Peak",
+    "Mount Hood",
+    "Mount Rushmore"
+   ],
+   "answer": 3,
+   "explain": "Mount Rushmore shows Washington, Jefferson, Theodore Roosevelt and Lincoln; carving was finished in 1941."
+  },
+  {
+   "id": "ed-0088",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "fords-theatre",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which famous showman founded a huge traveling circus billed as 'The Greatest Show on Earth'?",
+   "options": [
+    "P. T. Barnum",
+    "Buffalo Bill Cody",
+    "Harry Houdini",
+    "John Philip Sousa"
+   ],
+   "answer": 0,
+   "explain": "P. T. Barnum was a master promoter whose circus became one of the most popular entertainments of the late 1800s."
+  },
+  {
+   "id": "ed-0089",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre",
+    "lincoln-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "When the Civil War began, what was Lincoln's main goal for the war?",
+   "options": [
+    "To conquer Mexico",
+    "To keep the Union together",
+    "To free Cuba from Spain",
+    "To expand into Canada"
+   ],
+   "answer": 1,
+   "explain": "Lincoln first fought to save the Union; ending slavery became a war goal with the Emancipation Proclamation."
+  },
+  {
+   "id": "ed-0090",
+   "period": 5,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Harriet Tubman, who led many people out of slavery, was nicknamed after which Bible figure?",
+   "options": [
+    "Moses",
+    "Noah",
+    "David",
+    "Abraham"
+   ],
+   "answer": 0,
+   "explain": "Like Moses leading the Israelites out of bondage, Tubman guided dozens of enslaved people to freedom on the Underground Railroad."
+  },
+  {
+   "id": "ed-0091",
+   "period": 5,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "As a boy, Frederick Douglass secretly learned to do what, which slaveholders often forbade?",
+   "options": [
+    "Ride horses",
+    "Read and write",
+    "Play the fiddle",
+    "Build furniture"
+   ],
+   "answer": 1,
+   "explain": "Teaching enslaved people to read was banned or discouraged across the South; Douglass learned the alphabet from Sophia Auld, kept learning in secret, and called reading the pathway to freedom."
+  },
+  {
+   "id": "ed-0092",
+   "period": 5,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "People escaping slavery often traveled at night, using which star to guide them north?",
+   "options": [
+    "The Evening Star",
+    "The Dog Star",
+    "The North Star",
+    "The Morning Star"
+   ],
+   "answer": 2,
+   "explain": "The North Star (Polaris) points north, toward the free states and Canada. Douglass even named his antislavery newspaper The North Star."
+  },
+  {
+   "id": "ed-0093",
+   "period": 5,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "On the Underground Railroad, what were the people who guided freedom seekers from place to place called?",
+   "options": [
+    "Engineers",
+    "Porters",
+    "Stationmasters",
+    "Conductors"
+   ],
+   "answer": 3,
+   "explain": "Borrowing railroad words, guides like Harriet Tubman were called conductors, and the safe houses along the way were called stations."
+  },
+  {
+   "id": "ed-0094",
+   "period": 4,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What was the main goal of the abolitionists?",
+   "options": [
+    "To end slavery",
+    "To lower tariffs",
+    "To expand west",
+    "To limit immigration"
+   ],
+   "answer": 0,
+   "explain": "Abolitionists such as Frederick Douglass and William Lloyd Garrison worked to abolish, or end, slavery in the United States."
+  },
+  {
+   "id": "ed-0095",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "lincoln-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "During the Civil War, Frederick Douglass met at the White House with which president?",
+   "options": [
+    "Andrew Jackson",
+    "Abraham Lincoln",
+    "James Buchanan",
+    "Ulysses S. Grant"
+   ],
+   "answer": 1,
+   "explain": "Douglass met Abraham Lincoln several times, pressing him on fair treatment of Black soldiers and on ending slavery."
+  },
+  {
+   "id": "ed-0096",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "national-archives",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Right after the Civil War, a new amendment to the Constitution did what?",
+   "options": [
+    "Gave women the vote",
+    "Created an income tax",
+    "Abolished slavery",
+    "Ended the draft"
+   ],
+   "answer": 2,
+   "explain": "The Thirteenth Amendment, ratified in 1865, abolished slavery throughout the United States."
+  },
+  {
+   "id": "ed-0097",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "lincoln-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which war led to the end of slavery in the United States?",
+   "options": [
+    "The War of 1812",
+    "The Mexican War",
+    "The Revolution",
+    "The Civil War"
+   ],
+   "answer": 3,
+   "explain": "The Union victory in the Civil War (1861-1865) and the Thirteenth Amendment ended slavery in the United States."
+  },
+  {
+   "id": "ed-0098",
+   "period": 5,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "library-of-congress",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What did Frederick Douglass's autobiographies mainly describe?",
+   "options": [
+    "His life in slavery and escape",
+    "His years as a sea captain",
+    "His travels as a fur trader",
+    "His career as a Union general"
+   ],
+   "answer": 0,
+   "explain": "Douglass's life stories exposed the cruelty of slavery and became powerful weapons for the abolitionist cause."
+  },
+  {
+   "id": "ed-0099",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Besides ending slavery, Frederick Douglass also supported which cause?",
+   "options": [
+    "Expanding slavery west",
+    "Women's right to vote",
+    "Southern secession",
+    "Closing public schools"
+   ],
+   "answer": 1,
+   "explain": "Douglass was a strong supporter of women's suffrage and spoke up for it throughout his life."
+  },
+  {
+   "id": "ed-0100",
+   "period": 5,
+   "themes": [
+    "america-world",
+    "identity"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Many freedom seekers kept going past the northern states to which country, where slavery was illegal?",
+   "options": [
+    "Brazil",
+    "Cuba",
+    "Canada",
+    "Puerto Rico"
+   ],
+   "answer": 2,
+   "explain": "Britain had abolished slavery in its empire, so Canada was beyond the reach of American slave catchers."
+  },
+  {
+   "id": "ed-0101",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Before the Civil War, slavery was concentrated mainly in which region of the country?",
+   "options": [
+    "New England",
+    "The Pacific Coast",
+    "The Great Lakes",
+    "The South"
+   ],
+   "answer": 3,
+   "explain": "Northern states abolished or began phasing out slavery after the Revolution, while it remained the backbone of the Southern economy."
+  },
+  {
+   "id": "ed-0102",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "By the 1850s, which crop did most enslaved people in the Deep South grow and pick?",
+   "options": [
+    "Cotton",
+    "Wheat",
+    "Apples",
+    "Corn"
+   ],
+   "answer": 0,
+   "explain": "Cotton was the South's biggest cash crop, and its growth spread slavery across the Deep South."
+  },
+  {
+   "id": "ed-0103",
+   "period": 5,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The holiday Juneteenth celebrates what?",
+   "options": [
+    "The end of the Civil War",
+    "The end of slavery",
+    "The first Black senator",
+    "The founding of the NAACP"
+   ],
+   "answer": 1,
+   "explain": "Juneteenth marks June 19, 1865, when enslaved people in Texas learned they were free. It became a federal holiday in 2021."
+  },
+  {
+   "id": "ed-0104",
+   "period": 5,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "After emancipation, many freed people eagerly sought what that had been denied to them in slavery?",
+   "options": [
+    "Military service",
+    "Factory jobs",
+    "Land in Canada",
+    "Schooling"
+   ],
+   "answer": 3,
+   "explain": "Freed people of all ages crowded into new schools, and Black communities founded many schools and colleges."
+  },
+  {
+   "id": "ed-0105",
+   "period": 4,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "supreme-court",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Fugitive slave laws required that people who escaped slavery be treated how?",
+   "options": [
+    "Returned to their enslavers",
+    "Given land in the West",
+    "Allowed to vote",
+    "Drafted into the army"
+   ],
+   "answer": 0,
+   "explain": "Fugitive slave laws, especially the harsh one of 1850, ordered escaped people to be caught and returned, which angered many Northerners."
+  },
+  {
+   "id": "ed-0106",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "identity"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Enslaved Africans were carried to the Americas across which ocean?",
+   "options": [
+    "The Pacific",
+    "The Atlantic",
+    "The Indian",
+    "The Arctic"
+   ],
+   "answer": 1,
+   "explain": "The transatlantic slave trade forcibly carried millions of Africans across the Atlantic Ocean to the Americas."
+  },
+  {
+   "id": "ed-0107",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Jefferson was which president of the United States?",
+   "options": [
+    "The first",
+    "The second",
+    "The third",
+    "The fourth"
+   ],
+   "answer": 2,
+   "explain": "Jefferson was the third president (1801-1809), following George Washington and John Adams."
+  },
+  {
+   "id": "ed-0108",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Jefferson founded which university?",
+   "options": [
+    "The University of Virginia",
+    "Harvard University",
+    "Yale University",
+    "Princeton University"
+   ],
+   "answer": 0,
+   "explain": "Jefferson founded the University of Virginia in Charlottesville and listed it among his proudest achievements."
+  },
+  {
+   "id": "ed-0109",
+   "period": 3,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "The Declaration of Independence announced that the colonies were breaking away from which country?",
+   "options": [
+    "France",
+    "Great Britain",
+    "Spain",
+    "The Netherlands"
+   ],
+   "answer": 1,
+   "explain": "In 1776 the Declaration announced that the thirteen colonies were free and independent of Great Britain."
+  },
+  {
+   "id": "ed-0110",
+   "period": 4,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "A key reason for the Louisiana Purchase was to give Americans control of which river and its port of New Orleans?",
+   "options": [
+    "The Hudson",
+    "The Ohio",
+    "The Mississippi",
+    "The Potomac"
+   ],
+   "answer": 2,
+   "explain": "Western farmers shipped their crops down the Mississippi through New Orleans, so controlling the river was vital."
+  },
+  {
+   "id": "ed-0111",
+   "period": 4,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "What was the main job of the Lewis and Clark expedition?",
+   "options": [
+    "To fight the British",
+    "To find gold in California",
+    "To build a railroad",
+    "To explore and map the West"
+   ],
+   "answer": 3,
+   "explain": "Jefferson sent Lewis and Clark to explore the new Louisiana Territory and beyond, mapping rivers and meeting Native nations."
+  },
+  {
+   "id": "ed-0112",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "After the British burned Washington in the War of 1812, Jefferson sold his books to help rebuild what?",
+   "options": [
+    "The Library of Congress",
+    "The Smithsonian Institution",
+    "Harvard's library",
+    "The White House"
+   ],
+   "answer": 0,
+   "explain": "Congress bought Jefferson's library of more than 6,000 books in 1815 to replace the collection lost when the Capitol burned."
+  },
+  {
+   "id": "ed-0113",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "capitol-rotunda",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In 1801, Thomas Jefferson became the first president inaugurated in which city?",
+   "options": [
+    "Philadelphia",
+    "Washington, D.C.",
+    "New York City",
+    "Annapolis, Maryland"
+   ],
+   "answer": 1,
+   "explain": "The government moved to Washington in 1800, and Jefferson took the oath at the unfinished Capitol in 1801."
+  },
+  {
+   "id": "ed-0114",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Who was Jefferson's main rival in Washington's cabinet, the Treasury secretary who wanted a national bank?",
+   "options": [
+    "John Jay",
+    "Patrick Henry",
+    "Alexander Hamilton",
+    "Benjamin Franklin"
+   ],
+   "answer": 2,
+   "explain": "Hamilton favored a strong central government and a national bank; Jefferson opposed him, and their split helped create the first parties."
+  },
+  {
+   "id": "ed-0115",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Jefferson famously described a 'wall of separation' between which two things?",
+   "options": [
+    "North and South",
+    "States and nation",
+    "Rich and poor",
+    "Church and state"
+   ],
+   "answer": 3,
+   "explain": "Jefferson used the phrase in an 1802 letter, and he championed religious freedom throughout his career."
+  },
+  {
+   "id": "ed-0116",
+   "period": 4,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What contradiction do historians often point out about Thomas Jefferson?",
+   "options": [
+    "He enslaved hundreds of people",
+    "He never left Virginia",
+    "He refused to hold office",
+    "He opposed independence"
+   ],
+   "answer": 0,
+   "explain": "Jefferson wrote that all men are created equal yet enslaved more than 600 people over his lifetime."
+  },
+  {
+   "id": "ed-0117",
+   "period": 4,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Jefferson hoped America would remain a nation made up mostly of what kind of people?",
+   "options": [
+    "Skilled factory workers",
+    "Independent farmers",
+    "City bankers",
+    "Ship merchants"
+   ],
+   "answer": 1,
+   "explain": "Jefferson believed small independent farmers were the most virtuous citizens and the best guardians of a republic."
+  },
+  {
+   "id": "ed-0118",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "washington-monument",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Jefferson, Washington, Lincoln and Theodore Roosevelt are carved into which mountain monument?",
+   "options": [
+    "Stone Mountain",
+    "Pikes Peak",
+    "Mount Rushmore",
+    "Mount Vernon"
+   ],
+   "answer": 2,
+   "explain": "Mount Rushmore in South Dakota shows the faces of four presidents carved into granite."
+  },
+  {
+   "id": "ed-0119",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "national-archives",
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "In which city did the Continental Congress approve the Declaration of Independence?",
+   "options": [
+    "Boston",
+    "New York City",
+    "Baltimore",
+    "Philadelphia"
+   ],
+   "answer": 3,
+   "explain": "The Continental Congress met at the Pennsylvania State House, now Independence Hall, in Philadelphia."
+  },
+  {
+   "id": "ed-0120",
+   "period": 3,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Americans celebrate the Fourth of July because on that date in 1776 Congress did what?",
+   "options": [
+    "Adopted the Declaration of Independence",
+    "Won the Battle of Yorktown",
+    "Signed the Constitution",
+    "Elected George Washington"
+   ],
+   "answer": 0,
+   "explain": "Congress adopted the final text of the Declaration of Independence on July 4, 1776, now Independence Day."
+  },
+  {
+   "id": "ed-0121",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "washington-monument",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "At which battle did Washington's army, with French help, force a major British army to surrender in 1781?",
+   "options": [
+    "Bunker Hill",
+    "Yorktown",
+    "Saratoga",
+    "Lexington"
+   ],
+   "answer": 1,
+   "explain": "The British surrender at Yorktown, Virginia, effectively ended major fighting in the Revolutionary War."
+  },
+  {
+   "id": "ed-0122",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "washington-monument",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "What tradition did George Washington set by stepping down as president?",
+   "options": [
+    "Serving one term only",
+    "Choosing his successor",
+    "Serving only two terms",
+    "Retiring from the army"
+   ],
+   "answer": 2,
+   "explain": "Washington left office after two terms. Presidents followed his example until FDR, and the Twenty-second Amendment later made it law."
+  },
+  {
+   "id": "ed-0123",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "washington-monument",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "George Washington led the 1787 convention in Philadelphia that wrote what?",
+   "options": [
+    "The Articles of Confederation",
+    "The Bill of Rights",
+    "The Declaration of Independence",
+    "The Constitution"
+   ],
+   "answer": 3,
+   "explain": "Washington was chosen to preside over the Constitutional Convention, and his support helped win approval of the Constitution."
+  },
+  {
+   "id": "ed-0124",
+   "period": 3,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "washington-monument",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "The nation's capital city was named in honor of which person?",
+   "options": [
+    "George Washington",
+    "Thomas Jefferson",
+    "John Adams",
+    "Benjamin Franklin"
+   ],
+   "answer": 0,
+   "explain": "The capital was named Washington for the first president, who chose its site on the Potomac River."
+  },
+  {
+   "id": "ed-0125",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "washington-monument",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Who served as George Washington's vice president and then became the second president?",
+   "options": [
+    "Thomas Jefferson",
+    "James Madison",
+    "John Adams",
+    "John Jay"
+   ],
+   "answer": 2,
+   "explain": "John Adams was vice president for both of Washington's terms and won the presidency in 1796."
+  },
+  {
+   "id": "ed-0126",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "washington-monument",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What is 'The Star-Spangled Banner'?",
+   "options": [
+    "The national motto",
+    "The national anthem",
+    "The national pledge",
+    "The national seal"
+   ],
+   "answer": 1,
+   "explain": "Francis Scott Key wrote the words during the War of 1812, and Congress made it the national anthem in 1931."
+  },
+  {
+   "id": "ed-0127",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "washington-monument",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "The Liberty Bell, a famous symbol of American independence, is displayed in which city?",
+   "options": [
+    "Boston",
+    "New York City",
+    "Philadelphia",
+    "Richmond"
+   ],
+   "answer": 2,
+   "explain": "The Liberty Bell hangs near Independence Hall in Philadelphia, where the Declaration and Constitution were written."
+  },
+  {
+   "id": "ed-0128",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "washington-monument",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Before the Revolution, colonists protested British taxes with what slogan?",
+   "options": [
+    "Remember the Alamo",
+    "Liberty and union",
+    "Don't give up the ship",
+    "No taxation without representation"
+   ],
+   "answer": 3,
+   "explain": "Colonists argued that Parliament had no right to tax them because they had no representatives in it."
+  },
+  {
+   "id": "ed-0129",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "washington-monument",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which writer's 1776 pamphlet 'Common Sense' urged Americans to declare independence?",
+   "options": [
+    "Thomas Paine",
+    "John Hancock",
+    "Samuel Adams",
+    "Paul Revere"
+   ],
+   "answer": 0,
+   "explain": "Thomas Paine's Common Sense sold widely and persuaded many colonists to support breaking with Britain."
+  },
+  {
+   "id": "ed-0130",
+   "period": 2,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "The Pilgrims and their Wampanoag neighbors shared a harvest feast in 1621 that Americans remember with which holiday?",
+   "options": [
+    "Independence Day",
+    "Memorial Day",
+    "Thanksgiving",
+    "Labor Day"
+   ],
+   "answer": 2,
+   "explain": "The 1621 feast at Plymouth became the symbol of Thanksgiving, which Lincoln proclaimed a national day of thanks in 1863, during the Civil War."
+  },
+  {
+   "id": "ed-0131",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Most Pilgrims and Puritans who settled Massachusetts in the 1600s seeking religious freedom had come from which country?",
+   "options": [
+    "France",
+    "England",
+    "Spain",
+    "Sweden"
+   ],
+   "answer": 1,
+   "explain": "Pilgrims and Puritans left England because they disagreed with the official Church of England and wanted to worship their own way."
+  },
+  {
+   "id": "ed-0132",
+   "period": 2,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "The famous witch trials of 1692, in which accused people were hanged, took place in Salem in which colony?",
+   "options": [
+    "Virginia",
+    "New York",
+    "Georgia",
+    "Massachusetts"
+   ],
+   "answer": 3,
+   "explain": "In Salem, Massachusetts, fear and accusations led to the execution of 20 people, and the trials became a lasting symbol of mass hysteria."
+  },
+  {
+   "id": "ed-0133",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral",
+    "mlk-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "During the civil rights movement of the 1950s and 1960s, which institutions served as key meeting places and supplied many leaders?",
+   "options": [
+    "Black churches",
+    "Labor unions",
+    "Army bases",
+    "Public libraries"
+   ],
+   "answer": 0,
+   "explain": "Black churches hosted mass meetings and trained leaders; ministers such as Martin Luther King Jr. and Ralph Abernathy led the movement."
+  },
+  {
+   "id": "ed-0134",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "The principle that the government should not set up an official national religion is often called what?",
+   "options": [
+    "Checks and balances between branches",
+    "Separation of church and state",
+    "Popular sovereignty of voters",
+    "Federal supremacy over states"
+   ],
+   "answer": 1,
+   "explain": "The First Amendment bars Congress from establishing a religion, an idea Thomas Jefferson described as a wall of separation between church and state."
+  },
+  {
+   "id": "ed-0135",
+   "period": 4,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Led by Brigham Young, members of the Church of Jesus Christ of Latter-day Saints (Mormons) migrated west and settled in what present-day state?",
+   "options": [
+    "Utah",
+    "Oregon",
+    "Texas",
+    "California"
+   ],
+   "answer": 0,
+   "explain": "Facing persecution in the East and Midwest, Mormon pioneers traveled west and founded Salt Lake City in Utah in 1847."
+  },
+  {
+   "id": "ed-0136",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral",
+    "fords-theatre",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "After his assassination in 1865, which president's body was carried home to Springfield, Illinois, on a funeral train watched by millions?",
+   "options": [
+    "Andrew Jackson",
+    "Ulysses S. Grant",
+    "James Garfield",
+    "Abraham Lincoln"
+   ],
+   "answer": 3,
+   "explain": "Lincoln's funeral train retraced much of his route to Washington, and huge crowds gathered along the tracks to mourn him."
+  },
+  {
+   "id": "ed-0137",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "The nation mourned at a state funeral in November 1963 for which president, who had been assassinated in Dallas?",
+   "options": [
+    "John F. Kennedy",
+    "Dwight D. Eisenhower",
+    "Lyndon B. Johnson",
+    "Franklin D. Roosevelt"
+   ],
+   "answer": 0,
+   "explain": "Kennedy was shot in Dallas on November 22, 1963; millions watched his funeral on television, and he was buried at Arlington."
+  },
+  {
+   "id": "ed-0138",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1963, a Ku Klux Klan bomb at a Black church in Birmingham, Alabama, killed four of whom?",
+   "options": [
+    "Ministers",
+    "Young girls",
+    "Police officers",
+    "Choir directors"
+   ],
+   "answer": 1,
+   "explain": "The bombing of the 16th Street Baptist Church killed four girls attending Sunday school, and the national outrage helped build support for civil rights laws."
+  },
+  {
+   "id": "ed-0139",
+   "period": 1,
+   "themes": [
+    "culture-ideas",
+    "peopling"
+   ],
+   "stops": [
+    "national-cathedral",
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Spanish missionaries in the Southwest and California tried to convert Native Americans to what religion?",
+   "options": [
+    "Protestant Puritanism",
+    "Judaism",
+    "Catholic Christianity",
+    "Quaker faith"
+   ],
+   "answer": 2,
+   "explain": "Spain built Catholic missions from Florida to California, where priests worked to convert Native peoples, often with forced labor."
+  },
+  {
+   "id": "ed-0140",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral",
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "The national motto 'In God We Trust' is printed on what everyday objects?",
+   "options": [
+    "Every street sign in the capital",
+    "Postage stamps only",
+    "Car license plates",
+    "U.S. coins and paper money"
+   ],
+   "answer": 3,
+   "explain": "The motto appeared on some coins from the Civil War era, and in the 1950s it became the national motto and was added to paper money."
+  },
+  {
+   "id": "ed-0141",
+   "period": 4,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "national-cathedral",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Religious songs created by enslaved African Americans, often expressing hope for freedom, are known as what?",
+   "options": [
+    "Sea shanties",
+    "Folk ballads",
+    "Spirituals",
+    "Marching songs"
+   ],
+   "answer": 2,
+   "explain": "Spirituals such as Swing Low, Sweet Chariot blended Christian faith with longing for freedom, and some carried hidden messages about escape."
+  },
+  {
+   "id": "ed-0142",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Malcolm X became famous as a spokesman for which religious organization?",
+   "options": [
+    "The Nation of Islam",
+    "The Southern Baptist Convention",
+    "The Catholic Church",
+    "The Quakers"
+   ],
+   "answer": 0,
+   "explain": "Malcolm X was a leading minister of the Nation of Islam before breaking with it in 1964 and later being assassinated in 1965."
+  },
+  {
+   "id": "ed-0143",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Billy Graham, who met with many presidents, was famous as what?",
+   "options": [
+    "A Christian evangelist preacher",
+    "A Supreme Court justice",
+    "A civil rights lawyer",
+    "A television news anchor"
+   ],
+   "answer": 0,
+   "explain": "Billy Graham preached to huge crowds around the world for decades and counseled many presidents of both parties."
+  },
+  {
+   "id": "ed-0144",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "national-cathedral",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "When the nation mourns the death of a president or other leader, how are flags on government buildings usually flown?",
+   "options": [
+    "Upside down",
+    "At half-staff",
+    "Wrapped in black",
+    "Taken down entirely"
+   ],
+   "answer": 1,
+   "explain": "Lowering the flag to half-staff is the traditional American sign of national mourning, ordered by the president or a governor."
+  },
+  {
+   "id": "ed-0145",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "What event in October 1929 is usually seen as the start of the Great Depression?",
+   "options": [
+    "The sinking of the Titanic",
+    "The stock market crash",
+    "The end of World War I",
+    "The Dust Bowl storms"
+   ],
+   "answer": 1,
+   "explain": "Stock prices collapsed on Wall Street in October 1929, wiping out savings and helping trigger the worst economic downturn in U.S. history."
+  },
+  {
+   "id": "ed-0146",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which president, defeated by Franklin D. Roosevelt in 1932, was widely blamed for doing too little to end the Depression?",
+   "options": [
+    "Calvin Coolidge",
+    "Woodrow Wilson",
+    "Warren G. Harding",
+    "Herbert Hoover"
+   ],
+   "answer": 3,
+   "explain": "Herbert Hoover was president when the Depression began, and voters turned to FDR's promise of a New Deal in 1932."
+  },
+  {
+   "id": "ed-0147",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "During the Great Depression, hungry jobless people often waited in long lines for free meals at what?",
+   "options": [
+    "Train stations",
+    "Town halls",
+    "Soup kitchens",
+    "Army forts"
+   ],
+   "answer": 2,
+   "explain": "Charities and churches ran soup kitchens and breadlines, and the long lines became a lasting image of the Depression."
+  },
+  {
+   "id": "ed-0148",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "In World War II, the United States, Britain and the Soviet Union fought together as what group?",
+   "options": [
+    "The Allies",
+    "The Axis",
+    "The Central Powers",
+    "The Confederacy"
+   ],
+   "answer": 0,
+   "explain": "The Allies, led by Roosevelt, Churchill and Stalin, fought the Axis powers of Germany, Italy and Japan."
+  },
+  {
+   "id": "ed-0149",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "New Deal programs such as the WPA and the CCC mainly tried to do what for unemployed Americans?",
+   "options": [
+    "Give them paying jobs",
+    "Send them to farms abroad",
+    "Draft them into the army",
+    "Pay off their old debts"
+   ],
+   "answer": 0,
+   "explain": "These programs hired millions of people to build roads, bridges, schools and parks, putting paychecks back in workers' hands."
+  },
+  {
+   "id": "ed-0150",
+   "period": 7,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Eleanor Roosevelt is best remembered as what?",
+   "options": [
+    "The first woman elected to Congress",
+    "A first lady who championed human rights",
+    "The first woman on the Supreme Court",
+    "A famous pilot who vanished over the Pacific"
+   ],
+   "answer": 1,
+   "explain": "Eleanor Roosevelt was an active first lady who spoke up for the poor and civil rights, and later helped write the UN's Universal Declaration of Human Rights."
+  },
+  {
+   "id": "ed-0151",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Franklin D. Roosevelt was a distant cousin of which earlier president?",
+   "options": [
+    "Abraham Lincoln",
+    "Woodrow Wilson",
+    "Theodore Roosevelt",
+    "William Howard Taft"
+   ],
+   "answer": 2,
+   "explain": "Franklin and Theodore Roosevelt were fifth cousins, and Theodore was also Eleanor Roosevelt's uncle."
+  },
+  {
+   "id": "ed-0152",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "wwii-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Japan's surprise attack on which U.S. naval base in Hawaii brought the United States into World War II?",
+   "options": [
+    "San Diego",
+    "Norfolk",
+    "Guantanamo Bay",
+    "Pearl Harbor"
+   ],
+   "answer": 3,
+   "explain": "The attack on Pearl Harbor on December 7, 1941, sank or damaged much of the Pacific Fleet, and Congress declared war the next day."
+  },
+  {
+   "id": "ed-0153",
+   "period": 7,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "During World War II, Roosevelt's government forced many Japanese Americans on the West Coast to move where?",
+   "options": [
+    "Prison ships off the coast",
+    "Internment camps inland",
+    "Army bases overseas",
+    "Islands in the Pacific"
+   ],
+   "answer": 1,
+   "explain": "About 120,000 Japanese Americans, most of them U.S. citizens, were held in camps; the government formally apologized in 1988."
+  },
+  {
+   "id": "ed-0154",
+   "period": 7,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Severe drought and huge dust storms on the Great Plains in the 1930s created a disaster known as what?",
+   "options": [
+    "The Long Winter",
+    "The Great Flood",
+    "The Dust Bowl",
+    "The Great Freeze"
+   ],
+   "answer": 2,
+   "explain": "Years of drought and over-plowed soil turned farmland into blowing dust, driving many families off the Plains."
+  },
+  {
+   "id": "ed-0155",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "During World War II, many American factories switched from making cars to making what?",
+   "options": [
+    "Radios and television sets",
+    "Tanks, planes and weapons",
+    "Clothing for export",
+    "Farm tools and tractors"
+   ],
+   "answer": 1,
+   "explain": "Roosevelt called America the 'arsenal of democracy,' and its factories turned out huge numbers of tanks, planes and ships for the Allies."
+  },
+  {
+   "id": "ed-0156",
+   "period": 7,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which British prime minister was Franklin D. Roosevelt's closest ally during World War II?",
+   "options": [
+    "Neville Chamberlain",
+    "Clement Attlee",
+    "Margaret Thatcher",
+    "Winston Churchill"
+   ],
+   "answer": 3,
+   "explain": "FDR and Churchill worked closely together, meeting several times to plan the war against Germany and Japan."
+  },
+  {
+   "id": "ed-0157",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "After Franklin D. Roosevelt won four elections, the Constitution was changed to do what?",
+   "options": [
+    "Limit presidents to two terms",
+    "Let presidents serve for life",
+    "Lower the voting age",
+    "End the Electoral College"
+   ],
+   "answer": 0,
+   "explain": "An amendment ratified in 1951 limits a president to being elected twice, making George Washington's two-term tradition the law."
+  },
+  {
+   "id": "ed-0158",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "In the early years of the Great Depression, what happened to thousands of American banks?",
+   "options": [
+    "They doubled their interest rates",
+    "They were taken over by the army",
+    "They merged into one national bank",
+    "They failed, and savers lost money"
+   ],
+   "answer": 3,
+   "explain": "Thousands of banks collapsed and depositors lost their savings until FDR's reforms, including federal deposit insurance, restored trust."
+  },
+  {
+   "id": "ed-0159",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "The transcontinental railroad, finished in 1869, was the first rail line to link what?",
+   "options": [
+    "Canada and Mexico",
+    "The East and the West Coast",
+    "New York and Chicago",
+    "The North and the South"
+   ],
+   "answer": 1,
+   "explain": "By joining the Union Pacific and Central Pacific lines, it let people and goods cross the country in about a week instead of months."
+  },
+  {
+   "id": "ed-0160",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Most American trains of the 1800s were pulled by locomotives powered by what?",
+   "options": [
+    "Electricity",
+    "Gasoline",
+    "Steam",
+    "Diesel oil"
+   ],
+   "answer": 2,
+   "explain": "Steam locomotives burned wood or coal to boil water, and the steam drove the wheels that pulled trains across the country."
+  },
+  {
+   "id": "ed-0161",
+   "period": 5,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Before the telegraph reached the West, riders of the Pony Express raced across the country carrying what?",
+   "options": [
+    "Gold bars",
+    "Cattle herds",
+    "Army rifles",
+    "The mail"
+   ],
+   "answer": 3,
+   "explain": "Pony Express riders carried mail between Missouri and California in about ten days, until the telegraph replaced them in 1861."
+  },
+  {
+   "id": "ed-0162",
+   "period": 8,
+   "themes": [
+    "peopling",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "In the 1950s, car ownership and new highways let millions of families leave crowded cities for homes in what kind of place?",
+   "options": [
+    "The suburbs",
+    "Army housing",
+    "Mining towns",
+    "Farm villages"
+   ],
+   "answer": 0,
+   "explain": "Cheap cars, new highways and developments like Levittown fueled a boom in suburban living after World War II."
+  },
+  {
+   "id": "ed-0163",
+   "period": 7,
+   "themes": [
+    "peopling",
+    "identity"
+   ],
+   "stops": [
+    "union-station",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "African Americans who left the South in the Great Migration were largely escaping what?",
+   "options": [
+    "Heavy national taxes on farms",
+    "Earthquakes, floods and wildfires",
+    "Jim Crow laws and racial violence",
+    "A national ban on owning land"
+   ],
+   "answer": 2,
+   "explain": "Segregation, lynching and limited jobs pushed many to leave, while factory work in Northern cities pulled them north."
+  },
+  {
+   "id": "ed-0164",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Henry Ford's moving assembly line made which car cheap enough for ordinary families to buy?",
+   "options": [
+    "The Model T",
+    "The Mustang",
+    "The Beetle",
+    "The Cadillac"
+   ],
+   "answer": 0,
+   "explain": "Mass production cut the price of the Model T so much that millions of Americans bought their first car in the 1910s and 1920s."
+  },
+  {
+   "id": "ed-0165",
+   "period": 8,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "union-station",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1961, the Freedom Riders rode buses through the South to challenge what?",
+   "options": [
+    "Rising bus fares in Southern cities",
+    "Segregated buses and bus stations",
+    "Low wages for bus drivers",
+    "Bans on travel between states"
+   ],
+   "answer": 1,
+   "explain": "Black and white Freedom Riders were attacked by mobs, but their courage pushed the federal government to enforce desegregation of interstate travel."
+  },
+  {
+   "id": "ed-0166",
+   "period": 5,
+   "themes": [
+    "identity",
+    "peopling"
+   ],
+   "stops": [
+    "union-station",
+    "smithsonian-african-american-history",
+    "frederick-douglass-house"
+   ],
+   "difficulty": 1,
+   "q": "What was the Underground Railroad?",
+   "options": [
+    "A subway line dug beneath New York City",
+    "A railroad tunnel through the Rocky Mountains",
+    "A Civil War supply line for the Union",
+    "A secret escape network for enslaved people"
+   ],
+   "answer": 3,
+   "explain": "It was not a real railroad but a network of people and safe houses, with guides like Harriet Tubman, that helped enslaved people reach freedom."
+  },
+  {
+   "id": "ed-0167",
+   "period": 4,
+   "themes": [
+    "peopling",
+    "environment-geography"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "What name was given to the 1840s belief that the United States was meant to spread across North America?",
+   "options": [
+    "The Monroe Doctrine",
+    "Popular sovereignty",
+    "Manifest Destiny",
+    "Isolationism"
+   ],
+   "answer": 2,
+   "explain": "Believers in Manifest Destiny urged the nation to expand west to the Pacific, fueling the Oregon Trail, the annexation of Texas and the Mexican War."
+  },
+  {
+   "id": "ed-0168",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station",
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "In 1903, who made the first successful powered airplane flight at Kitty Hawk, North Carolina?",
+   "options": [
+    "Charles Lindbergh",
+    "Thomas Edison",
+    "The Wright brothers",
+    "Henry Ford"
+   ],
+   "answer": 2,
+   "explain": "Orville and Wilbur Wright flew their airplane for 12 seconds on the first flight, beginning the age of aviation."
+  },
+  {
+   "id": "ed-0169",
+   "period": 6,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "union-station",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which famous monument in New York Harbor greeted millions of immigrants arriving by ship?",
+   "options": [
+    "The Statue of Liberty",
+    "The Washington Monument",
+    "Mount Rushmore",
+    "The Gateway Arch"
+   ],
+   "answer": 0,
+   "explain": "A gift from France dedicated in 1886, the Statue of Liberty became a symbol of welcome and freedom for arriving immigrants."
+  },
+  {
+   "id": "ed-0170",
+   "period": 6,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "union-station",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Ellis Island in New York Harbor was famous as the main entry point for whom?",
+   "options": [
+    "Soldiers returning from war",
+    "Enslaved people",
+    "Gold miners",
+    "Immigrants arriving from Europe"
+   ],
+   "answer": 3,
+   "explain": "Millions of immigrants were processed at Ellis Island from 1892 to 1954, and many Americans today have ancestors who passed through it."
+  },
+  {
+   "id": "ed-0171",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "union-station",
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "In 1969, the Apollo 11 astronauts made the first human landing on what?",
+   "options": [
+    "Mars",
+    "Venus",
+    "The Moon",
+    "An asteroid"
+   ],
+   "answer": 2,
+   "explain": "Neil Armstrong and Buzz Aldrin walked on the Moon in July 1969, winning the space race with the Soviet Union."
+  }
+ ]
+}
