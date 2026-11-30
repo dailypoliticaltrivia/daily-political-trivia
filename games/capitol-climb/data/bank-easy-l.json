@@ -1,0 +1,1446 @@
+{
+ "bank": "easy-l",
+ "questions": [
+  {
+   "id": "el-0001",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "washington-monument",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "The federal holiday often called Presidents' Day officially honors whose birthday?",
+   "options": [
+    "Abraham Lincoln's",
+    "Thomas Jefferson's",
+    "George Washington's",
+    "John Adams's"
+   ],
+   "answer": 2,
+   "explain": "Under federal law the holiday is still Washington's Birthday, though many states call it Presidents' Day."
+  },
+  {
+   "id": "el-0002",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "The fresco high inside the Capitol dome, The Apotheosis of Washington, shows Washington doing what?",
+   "options": [
+    "Rising into the heavens",
+    "Crossing the Delaware River",
+    "Taking the oath of office",
+    "Surrendering his sword"
+   ],
+   "answer": 0,
+   "explain": "Constantino Brumidi painted Washington rising to the heavens surrounded by symbolic figures in 1865."
+  },
+  {
+   "id": "el-0003",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "The crypt below the Capitol Rotunda was built to hold whose tomb, but his family kept him at Mount Vernon?",
+   "options": [
+    "Thomas Jefferson's",
+    "Benjamin Franklin's",
+    "John Adams's",
+    "George Washington's"
+   ],
+   "answer": 3,
+   "explain": "Congress planned a tomb for Washington under the Capitol, but his family chose to keep his body at Mount Vernon."
+  },
+  {
+   "id": "el-0004",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "treasury",
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "The portrait of Washington on the $1 bill is based on a painting by which artist?",
+   "options": [
+    "John Trumbull",
+    "Gilbert Stuart",
+    "Charles Willson Peale",
+    "Norman Rockwell"
+   ],
+   "answer": 1,
+   "explain": "Gilbert Stuart's unfinished 1796 portrait, the Athenaeum, is the source of the image on the $1 bill."
+  },
+  {
+   "id": "el-0005",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "After a long debate in 1789, what title did Congress choose for the nation's chief executive?",
+   "options": [
+    "His Highness",
+    "President of the United States",
+    "His Excellency",
+    "Your Majesty"
+   ],
+   "answer": 1,
+   "explain": "John Adams pushed for grander titles like 'His Highness,' but Congress settled on the simple 'President of the United States.'"
+  },
+  {
+   "id": "el-0006",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor",
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "According to a famous story, Washington compared the Senate to what, used for cooling hot tea?",
+   "options": [
+    "A fan",
+    "A spoon",
+    "An icebox",
+    "A saucer"
+   ],
+   "answer": 3,
+   "explain": "In the story, Washington says the Senate 'cools' bills passed by the House, as a saucer cools tea; it may be legend."
+  },
+  {
+   "id": "el-0007",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Jefferson is credited with popularizing which dish in America after enjoying it in Europe?",
+   "options": [
+    "Macaroni",
+    "Hamburgers",
+    "Hot dogs",
+    "Pizza"
+   ],
+   "answer": 0,
+   "explain": "Jefferson brought back a pasta machine design from Europe and served macaroni at the President's House."
+  },
+  {
+   "id": "el-0008",
+   "period": 4,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "After years as political rivals, John Adams and Thomas Jefferson renewed their friendship by doing what?",
+   "options": [
+    "Running for office together",
+    "Opening a law firm together",
+    "Writing letters to each other",
+    "Traveling to France together"
+   ],
+   "answer": 2,
+   "explain": "From 1812 until their deaths in 1826, the two former presidents exchanged about 150 letters."
+  },
+  {
+   "id": "el-0009",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which founder called the vice presidency 'the most insignificant office that ever the invention of man contrived'?",
+   "options": [
+    "Thomas Jefferson",
+    "Aaron Burr",
+    "George Clinton",
+    "John Adams"
+   ],
+   "answer": 3,
+   "explain": "John Adams, the first vice president, complained about the job in a 1793 letter to his wife, Abigail."
+  },
+  {
+   "id": "el-0010",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "John Adams wrote 'May none but honest and wise men ever rule under this roof' about which building?",
+   "options": [
+    "Independence Hall",
+    "The White House",
+    "The Capitol",
+    "Faneuil Hall"
+   ],
+   "answer": 1,
+   "explain": "Adams wrote the prayer on his second night in the President's House in 1800; it is carved in the State Dining Room."
+  },
+  {
+   "id": "el-0011",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which founder signed the Declaration of Independence, the 1783 peace treaty with Britain and the Constitution?",
+   "options": [
+    "George Washington",
+    "Thomas Jefferson",
+    "Benjamin Franklin",
+    "Patrick Henry"
+   ],
+   "answer": 2,
+   "explain": "Franklin is the only founder to sign all three, plus the 1778 alliance with France."
+  },
+  {
+   "id": "el-0012",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-archives",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "When asked what the 1787 Convention had created, which founder reportedly replied, 'A republic, if you can keep it'?",
+   "options": [
+    "Benjamin Franklin",
+    "George Washington",
+    "James Madison",
+    "Alexander Hamilton"
+   ],
+   "answer": 0,
+   "explain": "A delegate's notes record Franklin's reply to a Philadelphia woman as he left the Convention."
+  },
+  {
+   "id": "el-0013",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Benjamin Franklin's son William, the royal governor of New Jersey, sided with whom in the Revolution?",
+   "options": [
+    "The British",
+    "The Patriots",
+    "The French",
+    "The Spanish"
+   ],
+   "answer": 0,
+   "explain": "William Franklin stayed loyal to the king, and the split with his father never healed."
+  },
+  {
+   "id": "el-0014",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "The U.S. Coast Guard traces its roots to a 1790 revenue service created at the urging of which Treasury Secretary?",
+   "options": [
+    "Albert Gallatin",
+    "Robert Morris",
+    "Alexander Hamilton",
+    "Oliver Wolcott"
+   ],
+   "answer": 2,
+   "explain": "Hamilton asked Congress for revenue cutters to stop smuggling, and the Coast Guard counts 1790 as its birth year."
+  },
+  {
+   "id": "el-0015",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Who wrote the most essays in The Federalist?",
+   "options": [
+    "James Madison",
+    "Alexander Hamilton",
+    "John Jay",
+    "Thomas Jefferson"
+   ],
+   "answer": 1,
+   "explain": "Hamilton wrote 51 of the 85 essays, Madison 29 and Jay 5."
+  },
+  {
+   "id": "el-0016",
+   "period": 4,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "house-floor",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "At about 5 feet 4 inches tall, which founder was the shortest president?",
+   "options": [
+    "John Adams",
+    "James Monroe",
+    "Thomas Jefferson",
+    "James Madison"
+   ],
+   "answer": 3,
+   "explain": "Madison was the shortest president, and he weighed only about 100 pounds."
+  },
+  {
+   "id": "el-0017",
+   "period": 3,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "What was the name of James Madison's home in Virginia?",
+   "options": [
+    "Mount Vernon",
+    "Monticello",
+    "Montpelier",
+    "The Hermitage"
+   ],
+   "answer": 2,
+   "explain": "Madison lived at Montpelier in Orange County, Virginia, and is buried there."
+  },
+  {
+   "id": "el-0018",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Fort Knox in Kentucky is named for which Revolutionary general, the first Secretary of War?",
+   "options": [
+    "Henry Knox",
+    "Nathanael Greene",
+    "Anthony Wayne",
+    "Horatio Gates"
+   ],
+   "answer": 0,
+   "explain": "Henry Knox was Washington's artillery chief and served as Secretary of War from 1789 to 1794."
+  },
+  {
+   "id": "el-0019",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "John Adams predicted Americans would celebrate independence every year on which date, the day Congress voted for it?",
+   "options": [
+    "July 4",
+    "June 14",
+    "September 17",
+    "July 2"
+   ],
+   "answer": 3,
+   "explain": "Congress voted for independence on July 2, 1776, and Adams wrote that the day would be celebrated forever."
+  },
+  {
+   "id": "el-0020",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Which two signers of the Declaration of Independence later became president?",
+   "options": [
+    "George Washington and James Madison",
+    "John Adams and Thomas Jefferson",
+    "Benjamin Franklin and John Hancock",
+    "James Monroe and Samuel Adams"
+   ],
+   "answer": 1,
+   "explain": "Washington and Madison did not sign the Declaration; Adams and Jefferson both did and both became president."
+  },
+  {
+   "id": "el-0021",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "The Declaration ends with the signers pledging their lives, their fortunes and their sacred what?",
+   "options": [
+    "Land",
+    "Honor",
+    "Faith",
+    "Families"
+   ],
+   "answer": 1,
+   "explain": "The last line reads, 'we mutually pledge to each other our Lives, our Fortunes and our sacred Honor.'"
+  },
+  {
+   "id": "el-0022",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "Which was the last of the original 13 states to ratify the Constitution, in 1790?",
+   "options": [
+    "Delaware",
+    "New York",
+    "Virginia",
+    "Rhode Island"
+   ],
+   "answer": 3,
+   "explain": "Rhode Island held out until May 1790, after the new government had already begun."
+  },
+  {
+   "id": "el-0023",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "In 1775, Congress sent King George III a final plea for peace. What is it called?",
+   "options": [
+    "The Olive Branch Petition",
+    "The Declaration of Rights",
+    "The Petition of Liberty",
+    "The Albany Plan"
+   ],
+   "answer": 0,
+   "explain": "The king refused to read the petition and declared the colonies in open rebellion."
+  },
+  {
+   "id": "el-0024",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "treasury",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "The back of the Great Seal, shown on the $1 bill, pictures what?",
+   "options": [
+    "An eagle holding arrows and an olive branch",
+    "George Washington on horseback",
+    "An unfinished pyramid with an eye above it",
+    "The Liberty Bell and Independence Hall"
+   ],
+   "answer": 2,
+   "explain": "The pyramid has 13 steps, and the reverse side of the seal has been on the $1 bill since 1935."
+  },
+  {
+   "id": "el-0025",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which Boston meeting hall is nicknamed the 'Cradle of Liberty'?",
+   "options": [
+    "Carpenters' Hall",
+    "Federal Hall",
+    "Independence Hall",
+    "Faneuil Hall"
+   ],
+   "answer": 3,
+   "explain": "Samuel Adams and others spoke at Faneuil Hall against British taxes in the 1760s and 1770s."
+  },
+  {
+   "id": "el-0026",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Liberty Bell's inscription, 'Proclaim Liberty throughout all the Land,' comes from what source?",
+   "options": [
+    "The Declaration of Independence",
+    "The Bible",
+    "The Magna Carta",
+    "A poem by Phillis Wheatley"
+   ],
+   "answer": 1,
+   "explain": "The inscription quotes Leviticus 25:10; the bell was first cast in 1752 for the Pennsylvania State House and recast in 1753."
+  },
+  {
+   "id": "el-0027",
+   "period": 4,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Liberty Bell got its name in the 1830s from which group, who adopted it as a symbol?",
+   "options": [
+    "Union soldiers",
+    "Women's suffrage leaders",
+    "Abolitionists",
+    "Labor unions"
+   ],
+   "answer": 2,
+   "explain": "Antislavery activists named it the Liberty Bell and used it as a symbol of freedom for enslaved people."
+  },
+  {
+   "id": "el-0028",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which poet wrote of 'the shot heard round the world' fired at Concord?",
+   "options": [
+    "Ralph Waldo Emerson",
+    "Walt Whitman",
+    "Edgar Allan Poe",
+    "Emily Dickinson"
+   ],
+   "answer": 0,
+   "explain": "Emerson's 'Concord Hymn' of 1837 honored the minutemen who fought at the North Bridge."
+  },
+  {
+   "id": "el-0029",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What happened to Paul Revere before he could reach Concord in April 1775?",
+   "options": [
+    "A British patrol captured him",
+    "He fell from his horse and broke a leg",
+    "He got lost in the woods",
+    "He stopped to fight at Bunker Hill"
+   ],
+   "answer": 0,
+   "explain": "Revere was stopped and held by British soldiers, but other riders, including Samuel Prescott, carried the warning on."
+  },
+  {
+   "id": "el-0030",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "pentagon",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "At Lexington in April 1775, who fired the first shot?",
+   "options": [
+    "Paul Revere",
+    "General Thomas Gage",
+    "No one knows for sure",
+    "Samuel Adams"
+   ],
+   "answer": 2,
+   "explain": "Both sides blamed the other, and historians still cannot say who fired first."
+  },
+  {
+   "id": "el-0031",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "pentagon",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Who won the 1775 Battle of Bunker Hill?",
+   "options": [
+    "The Americans, easily",
+    "The British, at a very high cost",
+    "Neither side, it was a tie",
+    "The French, who joined late"
+   ],
+   "answer": 1,
+   "explain": "The British took the hill but lost over 1,000 men killed or wounded, more than twice the American losses."
+  },
+  {
+   "id": "el-0032",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Which major city did the British occupy from 1776 to the end of the war?",
+   "options": [
+    "Boston",
+    "Charleston",
+    "Baltimore",
+    "New York City"
+   ],
+   "answer": 3,
+   "explain": "British troops held New York City from 1776 until they left in November 1783."
+  },
+  {
+   "id": "el-0033",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "pentagon",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Before his treason, Benedict Arnold was a hero at which battle?",
+   "options": [
+    "Bunker Hill",
+    "Yorktown",
+    "Saratoga",
+    "Trenton"
+   ],
+   "answer": 2,
+   "explain": "Arnold was badly wounded leading attacks at Saratoga in 1777."
+  },
+  {
+   "id": "el-0034",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "The U.S. Navy and Marine Corps both trace their founding to which year?",
+   "options": [
+    "1775",
+    "1776",
+    "1789",
+    "1812"
+   ],
+   "answer": 0,
+   "explain": "Congress created the Continental Navy in October 1775 and the Continental Marines in November 1775."
+  },
+  {
+   "id": "el-0035",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "The land for the District of Columbia was given by which two states?",
+   "options": [
+    "Delaware and Pennsylvania",
+    "Virginia and North Carolina",
+    "Maryland and Delaware",
+    "Maryland and Virginia"
+   ],
+   "answer": 3,
+   "explain": "Virginia's share, south of the Potomac, was returned to Virginia in 1846."
+  },
+  {
+   "id": "el-0036",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Under the Articles of Confederation, how many votes did each state have in Congress?",
+   "options": [
+    "Two",
+    "One",
+    "One per 30,000 people",
+    "Thirteen"
+   ],
+   "answer": 1,
+   "explain": "Every state had a single vote no matter its size, which bothered large states like Virginia."
+  },
+  {
+   "id": "el-0037",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Under the Articles of Confederation, the national government had no what?",
+   "options": [
+    "Congress",
+    "Separate chief executive",
+    "Flag",
+    "Postal service"
+   ],
+   "answer": 1,
+   "explain": "The Articles created only a Congress; its presiding officer had no real executive power, and there were no national courts."
+  },
+  {
+   "id": "el-0038",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "In 1791, which became the 14th state, the first to join after the original 13?",
+   "options": [
+    "Kentucky",
+    "Tennessee",
+    "Maine",
+    "Vermont"
+   ],
+   "answer": 3,
+   "explain": "Vermont had been an independent republic since 1777 before joining the Union in 1791."
+  },
+  {
+   "id": "el-0039",
+   "period": 3,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "Unlike many of the founders, George Washington never did what?",
+   "options": [
+    "Attend college",
+    "Own a farm",
+    "Serve in the army",
+    "Live in Virginia"
+   ],
+   "answer": 0,
+   "explain": "Washington's schooling ended in his early teens, and he later became a surveyor."
+  },
+  {
+   "id": "el-0040",
+   "period": 3,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "Compared with most men of his time, George Washington was known for being what?",
+   "options": [
+    "Very short",
+    "Very thin",
+    "Very tall",
+    "Very old"
+   ],
+   "answer": 2,
+   "explain": "Washington stood about 6 feet 2 inches, well above the average man of the 1700s."
+  },
+  {
+   "id": "el-0041",
+   "period": 3,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "washington-monument",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "When he became president in 1789, how many of his own teeth did George Washington have left?",
+   "options": [
+    "None",
+    "Ten",
+    "Twenty",
+    "One"
+   ],
+   "answer": 3,
+   "explain": "Washington had lost all but one tooth and wore dentures made of ivory, metal and human and animal teeth."
+  },
+  {
+   "id": "el-0042",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Jefferson enjoyed playing which musical instrument?",
+   "options": [
+    "The piano",
+    "The violin",
+    "The trumpet",
+    "The drum"
+   ],
+   "answer": 1,
+   "explain": "Jefferson played the violin for much of his life and owned several."
+  },
+  {
+   "id": "el-0043",
+   "period": 3,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "After his wife Martha died in 1782, what did Thomas Jefferson do?",
+   "options": [
+    "He married her sister",
+    "He married within a year",
+    "He never remarried",
+    "He moved to England"
+   ],
+   "answer": 2,
+   "explain": "Jefferson promised Martha he would not remarry, and he never did."
+  },
+  {
+   "id": "el-0044",
+   "period": 3,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Before entering politics, Thomas Jefferson trained in which profession?",
+   "options": [
+    "Law",
+    "Medicine",
+    "Printing",
+    "The ministry"
+   ],
+   "answer": 0,
+   "explain": "Jefferson studied law under George Wythe and practiced as a lawyer in Virginia."
+  },
+  {
+   "id": "el-0045",
+   "period": 3,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Jefferson studied at which Virginia college?",
+   "options": [
+    "William & Mary",
+    "Harvard",
+    "Yale",
+    "Princeton"
+   ],
+   "answer": 0,
+   "explain": "Jefferson attended the College of William & Mary in Williamsburg in the early 1760s."
+  },
+  {
+   "id": "el-0046",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "In 1781, British cavalry nearly captured which Virginia governor at his home, Monticello?",
+   "options": [
+    "Patrick Henry",
+    "James Madison",
+    "Thomas Jefferson",
+    "George Washington"
+   ],
+   "answer": 2,
+   "explain": "Jefferson fled Monticello minutes before British raiders arrived in June 1781."
+  },
+  {
+   "id": "el-0047",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "white-house",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "John Adams was sworn in as president in 1797 in which city?",
+   "options": [
+    "New York City",
+    "Philadelphia",
+    "Washington, D.C.",
+    "Boston"
+   ],
+   "answer": 1,
+   "explain": "Adams took the oath in Congress Hall in Philadelphia, the capital from 1790 to 1800."
+  },
+  {
+   "id": "el-0048",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "By signing the Declaration of Independence, delegates risked being charged with what by Britain?",
+   "options": [
+    "Piracy",
+    "Smuggling",
+    "Bribery",
+    "Treason"
+   ],
+   "answer": 3,
+   "explain": "To the British government, the signers were traitors who could be hanged if the rebellion failed."
+  },
+  {
+   "id": "el-0049",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "George Mason's 1776 Virginia Declaration of Rights later inspired what?",
+   "options": [
+    "The Mayflower Compact",
+    "The Monroe Doctrine",
+    "The Bill of Rights",
+    "The Articles of Confederation"
+   ],
+   "answer": 2,
+   "explain": "Mason's list of rights shaped both Jefferson's Declaration and Madison's Bill of Rights."
+  },
+  {
+   "id": "el-0050",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Paul Revere's famous engraving spread anger across the colonies by showing which event?",
+   "options": [
+    "The Boston Massacre",
+    "The Boston Tea Party",
+    "The Battle of Bunker Hill",
+    "The signing of the Declaration"
+   ],
+   "answer": 0,
+   "explain": "Revere's 1770 print showed soldiers firing on a peaceful crowd, a powerful piece of propaganda."
+  },
+  {
+   "id": "el-0051",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "What happened to the Stamp Act after colonial protests?",
+   "options": [
+    "The king made it twice as large",
+    "Colonists voted it into law",
+    "It lasted until the Civil War",
+    "Parliament repealed it in 1766"
+   ],
+   "answer": 3,
+   "explain": "Boycotts of British goods hurt merchants in Britain, and Parliament repealed the act within a year."
+  },
+  {
+   "id": "el-0052",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "pentagon",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "As British troops marched back to Boston from Concord in 1775, what did colonial militia do?",
+   "options": [
+    "Let them pass in peace",
+    "Fired on them from behind walls and trees",
+    "Surrendered to them",
+    "Joined their march"
+   ],
+   "answer": 1,
+   "explain": "Militiamen harassed the British all the way back to Boston, causing about 270 British casualties."
+  },
+  {
+   "id": "el-0053",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "pentagon",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "What was a common hardship for Continental Army soldiers?",
+   "options": [
+    "Too many officers giving orders",
+    "Too little food, clothing and pay",
+    "Too much time spent on leave",
+    "Too many cannons to move"
+   ],
+   "answer": 1,
+   "explain": "Congress often could not pay or supply the army, and soldiers sometimes went without shoes."
+  },
+  {
+   "id": "el-0054",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "After losing the Battle of Long Island in 1776, how did Washington save his army?",
+   "options": [
+    "By surrendering and being paroled",
+    "By sailing it to Philadelphia",
+    "By hiding in Fort Ticonderoga",
+    "By ferrying it across the East River at night"
+   ],
+   "answer": 3,
+   "explain": "Under cover of darkness and fog, boats carried about 9,000 soldiers from Brooklyn to Manhattan."
+  },
+  {
+   "id": "el-0055",
+   "period": 3,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "After 1778, the British turned their main war effort toward which region?",
+   "options": [
+    "The South",
+    "New England",
+    "Canada",
+    "The Ohio Valley"
+   ],
+   "answer": 0,
+   "explain": "Britain hoped Loyalists in the South would rise up and help, and it won early victories in Georgia and the Carolinas."
+  },
+  {
+   "id": "el-0056",
+   "period": 3,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Patriot leader Samuel Adams was related to John Adams in what way?",
+   "options": [
+    "They were brothers",
+    "They were father and son",
+    "They were cousins",
+    "They were not related"
+   ],
+   "answer": 2,
+   "explain": "Samuel and John Adams were second cousins, and both were leading Boston patriots."
+  },
+  {
+   "id": "el-0057",
+   "period": 3,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "national-archives"
+   ],
+   "difficulty": 1,
+   "q": "John Hancock, whose large signature tops the Declaration, made his fortune as what?",
+   "options": [
+    "A farmer",
+    "A lawyer",
+    "A printer",
+    "A merchant"
+   ],
+   "answer": 3,
+   "explain": "Hancock inherited a Boston trading business from his uncle and became one of the richest men in the colonies."
+  },
+  {
+   "id": "el-0058",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which Virginian, accused of treason in a 1765 speech, reportedly replied, 'If this be treason, make the most of it'?",
+   "options": [
+    "George Washington",
+    "Patrick Henry",
+    "Thomas Jefferson",
+    "George Mason"
+   ],
+   "answer": 1,
+   "explain": "Patrick Henry attacked the Stamp Act in the House of Burgesses, and his reply became famous."
+  },
+  {
+   "id": "el-0059",
+   "period": 3,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "washington-monument",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "During the war, Martha Washington spent most winters doing what?",
+   "options": [
+    "Running a hospital in Paris",
+    "Raising money in London",
+    "Joining her husband at army camps",
+    "Hiding in the Caribbean"
+   ],
+   "answer": 2,
+   "explain": "Martha spent winters with George at camps such as Valley Forge, keeping up soldiers' spirits."
+  },
+  {
+   "id": "el-0060",
+   "period": 4,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Three years before his own fatal duel, how did Alexander Hamilton's son Philip die?",
+   "options": [
+    "In a duel",
+    "In a shipwreck",
+    "In battle",
+    "Of yellow fever"
+   ],
+   "answer": 0,
+   "explain": "Philip Hamilton was shot in a duel in 1801 at Weehawken, near where his father would be shot in 1804."
+  },
+  {
+   "id": "el-0061",
+   "period": 3,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "The battles of Lexington and Concord took place in which present-day state?",
+   "options": [
+    "Massachusetts",
+    "Connecticut",
+    "New Hampshire",
+    "Rhode Island"
+   ],
+   "answer": 0,
+   "explain": "Lexington and Concord are towns west of Boston."
+  },
+  {
+   "id": "el-0062",
+   "period": 3,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Valley Forge, where Washington's army spent the winter of 1777-1778, is in which state?",
+   "options": [
+    "New Jersey",
+    "New York",
+    "Pennsylvania",
+    "Maryland"
+   ],
+   "answer": 2,
+   "explain": "Valley Forge is about 20 miles northwest of Philadelphia."
+  },
+  {
+   "id": "el-0063",
+   "period": 3,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "pentagon",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Yorktown, site of the British surrender in 1781, is in which state?",
+   "options": [
+    "Maryland",
+    "Virginia",
+    "North Carolina",
+    "New York"
+   ],
+   "answer": 1,
+   "explain": "Yorktown sits on the York River near the Chesapeake Bay."
+  },
+  {
+   "id": "el-0064",
+   "period": 3,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Saratoga, scene of a major American victory in 1777, is in which state?",
+   "options": [
+    "Vermont",
+    "Pennsylvania",
+    "Massachusetts",
+    "New York"
+   ],
+   "answer": 3,
+   "explain": "The Saratoga battlefield lies along the Hudson River north of Albany."
+  },
+  {
+   "id": "el-0065",
+   "period": 3,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "pentagon",
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "Trenton, where Washington surprised Hessian troops in 1776, is in which state?",
+   "options": [
+    "Delaware",
+    "Pennsylvania",
+    "New Jersey",
+    "Maryland"
+   ],
+   "answer": 2,
+   "explain": "Trenton sits on the Delaware River and is now New Jersey's capital."
+  },
+  {
+   "id": "el-0066",
+   "period": 3,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Thomas Jefferson's home, Monticello, stands near which Virginia city?",
+   "options": [
+    "Charlottesville",
+    "Richmond",
+    "Norfolk",
+    "Alexandria"
+   ],
+   "answer": 0,
+   "explain": "Monticello sits on a mountaintop just outside Charlottesville."
+  },
+  {
+   "id": "el-0067",
+   "period": 3,
+   "themes": [
+    "politics-power",
+    "peopling"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The first U.S. census, taken in 1790, was overseen by which Secretary of State?",
+   "options": [
+    "Alexander Hamilton",
+    "John Jay",
+    "Edmund Randolph",
+    "Thomas Jefferson"
+   ],
+   "answer": 3,
+   "explain": "U.S. marshals counted the people under the direction of Secretary of State Jefferson."
+  },
+  {
+   "id": "el-0068",
+   "period": 3,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "The Marquis de Lafayette sent George Washington the key to which famous French prison, still displayed at Mount Vernon?",
+   "options": [
+    "The Tower of London",
+    "The Bastille",
+    "Alcatraz",
+    "Devil's Island"
+   ],
+   "answer": 1,
+   "explain": "Lafayette sent the key in 1790 after French crowds stormed the Bastille in 1789."
+  },
+  {
+   "id": "el-0069",
+   "period": 3,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "treasury",
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "Which First Lady is the only woman whose portrait has been the main image on U.S. paper money?",
+   "options": [
+    "Abigail Adams",
+    "Martha Washington",
+    "Dolley Madison",
+    "Eleanor Roosevelt"
+   ],
+   "answer": 1,
+   "explain": "Martha Washington appeared on $1 silver certificates in 1886 and 1891."
+  },
+  {
+   "id": "el-0070",
+   "period": 3,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-archives",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Philadelphia marked the first anniversary of independence in 1777 with bells, bonfires and what?",
+   "options": [
+    "A royal parade",
+    "A horse race",
+    "A balloon flight",
+    "Fireworks"
+   ],
+   "answer": 3,
+   "explain": "The 1777 celebration began the tradition of fireworks on the Fourth of July."
+  }
+ ]
+}
