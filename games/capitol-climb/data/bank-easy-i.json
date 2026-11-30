@@ -1,0 +1,2753 @@
+{
+ "bank": "ei",
+ "questions": [
+  {
+   "id": "ei-0001",
+   "period": 6,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "For about a century after Lincoln's death, Ford's Theatre was closed to plays and used for what?",
+   "options": [
+    "Government offices and storage",
+    "A church and school",
+    "A hotel and restaurant",
+    "An Army barracks"
+   ],
+   "answer": 0,
+   "explain": "The government bought the building and used it for offices, records, and a museum. It reopened as a working theater in 1968."
+  },
+  {
+   "id": "ei-0002",
+   "period": 5,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "Lincoln was watching what kind of play when he was shot?",
+   "options": [
+    "A tragedy",
+    "An opera",
+    "A musical",
+    "A comedy"
+   ],
+   "answer": 3,
+   "explain": "The play was the British comedy \"Our American Cousin.\" Booth fired during a line he knew would draw a big laugh."
+  },
+  {
+   "id": "ei-0003",
+   "period": 5,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which item that Lincoln wore to Ford's Theatre is displayed at the Smithsonian's American History museum?",
+   "options": [
+    "His pocket watch",
+    "His walking cane",
+    "His top hat",
+    "His wedding ring"
+   ],
+   "answer": 2,
+   "explain": "Lincoln's tall silk top hat, worn the night he was shot, is one of the museum's most treasured objects."
+  },
+  {
+   "id": "ei-0004",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "Where in Ford's Theatre was Lincoln sitting when he was shot?",
+   "options": [
+    "In the front row of the audience",
+    "In a private box above the stage",
+    "Backstage with the actors",
+    "In the lobby near the door"
+   ],
+   "answer": 1,
+   "explain": "The presidential box was decorated with flags. Booth entered it from behind and then leaped down to the stage."
+  },
+  {
+   "id": "ei-0005",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "About how long did it take to build Washington National Cathedral?",
+   "options": [
+    "8 years",
+    "83 years",
+    "20 years",
+    "200 years"
+   ],
+   "answer": 1,
+   "explain": "The foundation stone was laid in 1907 and the final stone set in 1990, all paid for by private donations."
+  },
+  {
+   "id": "ei-0006",
+   "period": 9,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "national-cathedral",
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "What natural event damaged both Washington National Cathedral and the Washington Monument in 2011?",
+   "options": [
+    "An earthquake",
+    "A hurricane",
+    "A flood",
+    "A tornado"
+   ],
+   "answer": 0,
+   "explain": "A magnitude 5.8 earthquake centered in Virginia shook loose cathedral stones and cracked the monument, which closed until 2014."
+  },
+  {
+   "id": "ei-0007",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "national-cathedral",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "The day after a presidential inauguration, the cathedral traditionally hosts what event?",
+   "options": [
+    "The inaugural ball",
+    "The swearing-in of the cabinet",
+    "A military parade",
+    "A national prayer service"
+   ],
+   "answer": 3,
+   "explain": "Leaders of many faiths take part in the prayer service, which new presidents and vice presidents usually attend."
+  },
+  {
+   "id": "ei-0008",
+   "period": 3,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "national-cathedral",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Despite its name, Washington National Cathedral is not run by the government. Why?",
+   "options": [
+    "Congress ran out of money to build it",
+    "The Supreme Court ordered it sold",
+    "The First Amendment bars an official national church",
+    "The president refused to fund it"
+   ],
+   "answer": 2,
+   "explain": "The First Amendment's establishment clause keeps the government from setting up an official church, so the cathedral is privately run."
+  },
+  {
+   "id": "ei-0009",
+   "period": 9,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "The cathedral's central tower is known for reaching what?",
+   "options": [
+    "The same height as the Capitol dome",
+    "Above the clouds on most days",
+    "The highest point in Washington, DC",
+    "The edge of Virginia"
+   ],
+   "answer": 2,
+   "explain": "Built on Mount St. Alban, one of the city's highest hills, the top of the central tower is the highest point in Washington."
+  },
+  {
+   "id": "ei-0010",
+   "period": 4,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "frederick-douglass-house"
+   ],
+   "difficulty": 1,
+   "q": "Supporters in which country raised money to buy Frederick Douglass's legal freedom in 1846?",
+   "options": [
+    "France",
+    "Great Britain",
+    "Canada",
+    "Mexico"
+   ],
+   "answer": 1,
+   "explain": "While Douglass was on a speaking tour of Britain and Ireland, friends paid his former owner so he could return home without fear of capture."
+  },
+  {
+   "id": "ei-0011",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "air-and-space",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "Which future astronaut and senator flew Marine combat missions in Korea with baseball star Ted Williams?",
+   "options": [
+    "John Glenn",
+    "Alan Shepard",
+    "Gus Grissom",
+    "Scott Carpenter"
+   ],
+   "answer": 0,
+   "explain": "John Glenn flew 63 missions with his Marine squadron in Korea, sometimes with Ted Williams as his wingman, and 90 in all. He later orbited Earth in 1962."
+  },
+  {
+   "id": "ei-0012",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The juniper bushes and granite strips around the Korean War memorial statues suggest what kind of landscape?",
+   "options": [
+    "Desert sand dunes",
+    "Thick jungle",
+    "Ocean beaches",
+    "Rice paddies"
+   ],
+   "answer": 3,
+   "explain": "The plantings and stone strips evoke the rough fields and rice paddies the troops crossed in Korea."
+  },
+  {
+   "id": "ei-0013",
+   "period": 9,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial"
+   ],
+   "difficulty": 1,
+   "q": "National Korean War Veterans Armistice Day is observed each year on July 27. What does the date mark?",
+   "options": [
+    "The day North Korea invaded the South",
+    "The day U.S. troops first landed",
+    "The day the memorial opened",
+    "The day the armistice stopped the fighting"
+   ],
+   "answer": 3,
+   "explain": "The armistice was signed on July 27, 1953. The memorial was also dedicated on that date in 1995."
+  },
+  {
+   "id": "ei-0014",
+   "period": 9,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Until the war in Afghanistan, which was usually called the longest war in U.S. history?",
+   "options": [
+    "The Korean War",
+    "World War II",
+    "The Vietnam War",
+    "The Civil War"
+   ],
+   "answer": 2,
+   "explain": "U.S. involvement stretched from advisers in the 1950s to the withdrawal of combat troops in 1973. Afghanistan (2001-2021) later passed it."
+  },
+  {
+   "id": "ei-0015",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "During much of the Vietnam War, which group could often get deferments that delayed being drafted?",
+   "options": [
+    "Factory workers",
+    "College students",
+    "Recent immigrants",
+    "Professional athletes"
+   ],
+   "answer": 1,
+   "explain": "Student deferments were common until the 1969 draft lottery and were phased out in the early 1970s."
+  },
+  {
+   "id": "ei-0016",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Besides the bronze statue of servicemen, what else was added near the Vietnam Veterans Memorial wall in the 1980s?",
+   "options": [
+    "A flagpole flying the U.S. flag",
+    "An eternal flame",
+    "A museum building",
+    "A stone archway"
+   ],
+   "answer": 0,
+   "explain": "After debate over the plain design, a flagpole was added in 1983 and the statue in 1984."
+  },
+  {
+   "id": "ei-0017",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "In 1973, nearly 600 American prisoners of war came home in an operation called what?",
+   "options": [
+    "Operation Homecoming",
+    "Operation Desert Storm",
+    "Operation Overlord",
+    "Operation Rolling Thunder"
+   ],
+   "answer": 0,
+   "explain": "Operation Homecoming returned 591 POWs from North Vietnam and elsewhere in early 1973."
+  },
+  {
+   "id": "ei-0018",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which two countries border Vietnam to the west?",
+   "options": [
+    "Thailand and Burma",
+    "India and Nepal",
+    "Japan and Korea",
+    "Laos and Cambodia"
+   ],
+   "answer": 3,
+   "explain": "The Vietnam War spilled into neighboring Laos and Cambodia, where the Ho Chi Minh Trail ran."
+  },
+  {
+   "id": "ei-0019",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial"
+   ],
+   "difficulty": 1,
+   "q": "About how tall is the statue of King at the Martin Luther King Jr. Memorial?",
+   "options": [
+    "6 feet",
+    "100 feet",
+    "30 feet",
+    "300 feet"
+   ],
+   "answer": 2,
+   "explain": "The granite figure stands 30 feet high, taller than the statues in the Lincoln and Jefferson Memorials."
+  },
+  {
+   "id": "ei-0020",
+   "period": 8,
+   "themes": [
+    "identity",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "At the time of his death, King was planning a 1968 march on Washington focused on what?",
+   "options": [
+    "Space exploration",
+    "Poverty",
+    "Immigration",
+    "Tax cuts"
+   ],
+   "answer": 1,
+   "explain": "The Poor People's Campaign went ahead after his death, setting up a tent camp called Resurrection City on the National Mall."
+  },
+  {
+   "id": "ei-0021",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The Memphis motel where King was shot in 1968 is now home to what?",
+   "options": [
+    "A city police station",
+    "The National Civil Rights Museum",
+    "A Baptist church",
+    "A public library"
+   ],
+   "answer": 1,
+   "explain": "The Lorraine Motel was turned into the National Civil Rights Museum, which opened in 1991."
+  },
+  {
+   "id": "ei-0022",
+   "period": 4,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 2,
+   "q": "Thomas Jefferson wrote that \"all men are created equal,\" yet over his lifetime he enslaved about how many people?",
+   "options": [
+    "More than 600",
+    "About 6",
+    "About 60",
+    "More than 6,000"
+   ],
+   "answer": 0,
+   "explain": "Monticello's historians count more than 600 people enslaved by Jefferson, a contradiction the memorial's visitors still discuss."
+  },
+  {
+   "id": "ei-0023",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Jefferson's win in the election of 1800 is remembered for what?",
+   "options": [
+    "The first election won by a general",
+    "The first time women voted",
+    "An election held during a war",
+    "A peaceful transfer of power between rival parties"
+   ],
+   "answer": 3,
+   "explain": "Power passed from John Adams's Federalists to Jefferson's Republicans without violence, a key test for the young republic."
+  },
+  {
+   "id": "ei-0024",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "The inside walls of the Washington Monument hold nearly 200 carved memorial stones given by whom?",
+   "options": [
+    "Every president since Washington",
+    "Soldiers of the Revolutionary War",
+    "States, cities, groups, and foreign nations",
+    "Families of the builders"
+   ],
+   "answer": 2,
+   "explain": "Donors from Alabama to Wales sent carved stones, which visitors can see from the elevator."
+  },
+  {
+   "id": "ei-0025",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "Where is George Washington buried?",
+   "options": [
+    "Under the Capitol dome",
+    "At Arlington National Cemetery",
+    "At Mount Vernon, his Virginia home",
+    "Beneath the Washington Monument"
+   ],
+   "answer": 2,
+   "explain": "Congress planned a tomb under the Capitol, but Washington's family kept his wish to be buried at Mount Vernon."
+  },
+  {
+   "id": "ei-0026",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "What do Supreme Court justices traditionally wear while hearing cases?",
+   "options": [
+    "Powdered wigs",
+    "Black robes",
+    "Military uniforms",
+    "Red gowns"
+   ],
+   "answer": 1,
+   "explain": "Justices have worn black robes since the early 1800s. Unlike British judges, they do not wear wigs."
+  },
+  {
+   "id": "ei-0027",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "The Supreme Court's yearly term begins on the first Monday of which month?",
+   "options": [
+    "October",
+    "January",
+    "March",
+    "September"
+   ],
+   "answer": 0,
+   "explain": "The term runs from October until late June or early July, when the biggest decisions often come out."
+  },
+  {
+   "id": "ei-0028",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "When a Supreme Court justice disagrees with the majority, what may the justice write?",
+   "options": [
+    "A veto message",
+    "An executive order",
+    "A bill of attainder",
+    "A dissenting opinion"
+   ],
+   "answer": 3,
+   "explain": "Dissents do not change the outcome, but some, like Justice Harlan's in Plessy v. Ferguson, later shaped the law."
+  },
+  {
+   "id": "ei-0029",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Which justice, nicknamed \"the Notorious R.B.G.,\" served on the Supreme Court from 1993 to 2020?",
+   "options": [
+    "Sandra Day O'Connor",
+    "Sonia Sotomayor",
+    "Elena Kagan",
+    "Ruth Bader Ginsburg"
+   ],
+   "answer": 3,
+   "explain": "Ruth Bader Ginsburg was the second woman on the Court and a longtime advocate for women's legal equality."
+  },
+  {
+   "id": "ei-0030",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Unlike the House and Senate, the Supreme Court does not allow what in its courtroom?",
+   "options": [
+    "Lawyers",
+    "Members of the public",
+    "Television cameras",
+    "Written briefs"
+   ],
+   "answer": 2,
+   "explain": "The public can attend arguments, and audio recordings are released, but no cameras are allowed."
+  },
+  {
+   "id": "ei-0031",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Union Station's grand design borrowed from the ancient buildings of which civilization?",
+   "options": [
+    "Egypt",
+    "Rome",
+    "China",
+    "The Aztecs"
+   ],
+   "answer": 1,
+   "explain": "Architect Daniel Burnham modeled parts of the 1907 station on Roman baths and the Arch of Constantine."
+  },
+  {
+   "id": "ei-0032",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Washington's subway system, which opened in 1976 and stops at Union Station, is commonly called what?",
+   "options": [
+    "Metro",
+    "The T",
+    "The El",
+    "BART"
+   ],
+   "answer": 0,
+   "explain": "Metrorail's first stretch of the Red Line, including Union Station, opened in March 1976."
+  },
+  {
+   "id": "ei-0033",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "What is the name of Amtrak's high-speed train between Washington and Boston?",
+   "options": [
+    "Acela",
+    "Metroliner Express",
+    "Silver Star",
+    "Empire Builder"
+   ],
+   "answer": 0,
+   "explain": "Acela service began in 2000 along the Northeast Corridor through New York and Philadelphia."
+  },
+  {
+   "id": "ei-0034",
+   "period": 6,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "In 1883, which industry created the standard time zones still used across the United States?",
+   "options": [
+    "The telegraph companies",
+    "The steamship lines",
+    "The newspapers",
+    "The railroads"
+   ],
+   "answer": 3,
+   "explain": "Railroads needed reliable schedules, so they replaced hundreds of local times with standard zones. Congress made them law in 1918."
+  },
+  {
+   "id": "ei-0035",
+   "period": 7,
+   "themes": [
+    "peopling",
+    "america-world"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Which explorer is honored by the large fountain in front of Union Station?",
+   "options": [
+    "Henry Hudson",
+    "Ferdinand Magellan",
+    "Christopher Columbus",
+    "Leif Erikson"
+   ],
+   "answer": 2,
+   "explain": "The Columbus Fountain, with a statue of the explorer and a globe, was dedicated in 1912."
+  },
+  {
+   "id": "ei-0036",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "A sculpture of men waiting in a breadline at the FDR Memorial recalls which crisis?",
+   "options": [
+    "The Dust Bowl drought",
+    "The Great Depression",
+    "The 1918 flu pandemic",
+    "World War I"
+   ],
+   "answer": 1,
+   "explain": "Millions were out of work in the early 1930s, and many relied on charity food lines."
+  },
+  {
+   "id": "ei-0037",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Sentinels at the Tomb of the Unknown Soldier take how many steps before turning, matching the highest military salute?",
+   "options": [
+    "13",
+    "21",
+    "50",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "The 21 steps and 21-second pauses echo the 21-gun salute, the highest honor given."
+  },
+  {
+   "id": "ei-0038",
+   "period": 7,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "arlington-cemetery",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Arlington Memorial Bridge links the Lincoln Memorial with Arlington House, Robert E. Lee's old home. What does it symbolize?",
+   "options": [
+    "The reunion of North and South",
+    "The friendship with France",
+    "The end of slavery in DC",
+    "The founding of the Army"
+   ],
+   "answer": 0,
+   "explain": "Opened in 1932, the bridge joins memorials to the Union president and the Confederate general across the Potomac."
+  },
+  {
+   "id": "ei-0039",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "An 11-year-old girl's letter in 1860 persuaded Abraham Lincoln to do what?",
+   "options": [
+    "Run for president",
+    "Free enslaved people",
+    "Write the Gettysburg Address",
+    "Grow a beard"
+   ],
+   "answer": 3,
+   "explain": "Grace Bedell wrote that his thin face would look better with whiskers. Lincoln grew a beard and later met her on his way to Washington."
+  },
+  {
+   "id": "ei-0040",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "The Ford's Theatre museum displays what kind of small gun John Wilkes Booth used?",
+   "options": [
+    "A long musket",
+    "A hunting rifle",
+    "A derringer pistol",
+    "A cavalry carbine"
+   ],
+   "answer": 2,
+   "explain": "Booth fired a single-shot pocket pistol made by Henry Deringer, small enough to hide in a coat."
+  },
+  {
+   "id": "ei-0041",
+   "period": 5,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In 1864, in the middle of the Civil War, Abraham Lincoln won what?",
+   "options": [
+    "The Nobel Peace Prize",
+    "A seat in the Senate",
+    "Reelection as president",
+    "Command of the Union Army"
+   ],
+   "answer": 2,
+   "explain": "Lincoln defeated George McClellan, his former top general, helped by Union victories such as the capture of Atlanta."
+  },
+  {
+   "id": "ei-0042",
+   "period": 5,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "Lincoln's coffin rested in the Capitol Rotunda on a wooden platform that is still used for state funerals. What is it called?",
+   "options": [
+    "The Union Stage",
+    "The Lincoln Catafalque",
+    "The Rotunda Bier",
+    "The Liberty Platform"
+   ],
+   "answer": 1,
+   "explain": "The simple pine platform, draped in black, was built hastily in 1865 and has held the coffins of presidents and others since."
+  },
+  {
+   "id": "ei-0043",
+   "period": 5,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Abraham Lincoln was a great fan of which playwright, especially the play Macbeth?",
+   "options": [
+    "William Shakespeare",
+    "Molière",
+    "Henrik Ibsen",
+    "Anton Chekhov"
+   ],
+   "answer": 0,
+   "explain": "Lincoln read Shakespeare often and saw his plays performed in Washington, including at Ford's Theatre."
+  },
+  {
+   "id": "ei-0044",
+   "period": 5,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "fords-theatre",
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "John Wilkes Booth's brother Edwin, also an actor, had earlier saved which member of Lincoln's family from a train platform accident?",
+   "options": [
+    "Mary Todd Lincoln",
+    "Tad Lincoln",
+    "Abraham Lincoln himself",
+    "Robert Todd Lincoln"
+   ],
+   "answer": 3,
+   "explain": "Edwin Booth grabbed Robert Lincoln by the collar as he fell between a train and the platform in New Jersey, around 1864."
+  },
+  {
+   "id": "ei-0045",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "On a Gothic church like Washington National Cathedral, what is the job of a gargoyle?",
+   "options": [
+    "To ring the bells on Sunday",
+    "To hold up the roof beams",
+    "To light the windows at night",
+    "To spout rainwater away from the walls"
+   ],
+   "answer": 3,
+   "explain": "True gargoyles are carved waterspouts. Carved figures that carry no water are called grotesques."
+  },
+  {
+   "id": "ei-0046",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "What do the flying buttresses on Washington National Cathedral do?",
+   "options": [
+    "Carry bells to the towers",
+    "Hold stained-glass windows in place",
+    "Support the tall walls from outside",
+    "Channel air into the organ"
+   ],
+   "answer": 2,
+   "explain": "The stone arches push inward against the high walls, letting builders add tall windows instead of thick solid stone."
+  },
+  {
+   "id": "ei-0047",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "america-world"
+   ],
+   "stops": [
+    "national-cathedral",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Three days after the September 11, 2001, attacks, Washington National Cathedral hosted what?",
+   "options": [
+    "The funeral of President Reagan",
+    "A national prayer and remembrance service",
+    "A presidential inauguration",
+    "The first meeting of Homeland Security"
+   ],
+   "answer": 1,
+   "explain": "President George W. Bush spoke at the September 14 service, joined by former presidents and leaders of many faiths."
+  },
+  {
+   "id": "ei-0048",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "The full official name of Washington National Cathedral honors which two saints?",
+   "options": [
+    "Peter and Paul",
+    "Mark and Luke",
+    "George and Andrew",
+    "Francis and Clare"
+   ],
+   "answer": 0,
+   "explain": "It is formally the Cathedral Church of Saint Peter and Saint Paul in the City and Diocese of Washington."
+  },
+  {
+   "id": "ei-0049",
+   "period": 3,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor",
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Each day the Senate is in session, who opens it with a prayer?",
+   "options": [
+    "The Senate chaplain",
+    "The vice president",
+    "The chief justice",
+    "The majority leader"
+   ],
+   "answer": 0,
+   "explain": "The Senate has had a chaplain since 1789. Guest chaplains of many faiths also lead the opening prayer."
+  },
+  {
+   "id": "ei-0050",
+   "period": 4,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "frederick-douglass-house"
+   ],
+   "difficulty": 1,
+   "q": "Frederick Douglass published his antislavery newspaper, The North Star, in which city in upstate New York?",
+   "options": [
+    "Syracuse",
+    "Buffalo",
+    "Albany",
+    "Rochester"
+   ],
+   "answer": 3,
+   "explain": "Douglass started The North Star in Rochester in 1847. The name pointed to the star that guided people escaping north."
+  },
+  {
+   "id": "ei-0051",
+   "period": 5,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Frederick Douglass is often called the most what American of the 1800s?",
+   "options": [
+    "Traveled",
+    "Wealthy",
+    "Photographed",
+    "Decorated"
+   ],
+   "answer": 2,
+   "explain": "Douglass sat for about 160 photographs, using dignified portraits to challenge racist images of Black Americans."
+  },
+  {
+   "id": "ei-0052",
+   "period": 4,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "frederick-douglass-house"
+   ],
+   "difficulty": 1,
+   "q": "Who helped Frederick Douglass plan his 1838 escape and soon married him?",
+   "options": [
+    "Harriet Tubman",
+    "Anna Murray",
+    "Sojourner Truth",
+    "Elizabeth Cady Stanton"
+   ],
+   "answer": 1,
+   "explain": "Anna Murray, a free Black woman in Baltimore, helped pay for the trip and sewed the sailor's outfit he wore."
+  },
+  {
+   "id": "ei-0053",
+   "period": 7,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Historian Carter G. Woodson chose February for Negro History Week partly because it held the birthdays of Lincoln and whom?",
+   "options": [
+    "Booker T. Washington",
+    "Frederick Douglass",
+    "George Washington Carver",
+    "W. E. B. Du Bois"
+   ],
+   "answer": 1,
+   "explain": "Woodson launched the week in 1926. It grew into Black History Month, recognized by presidents since 1976."
+  },
+  {
+   "id": "ei-0054",
+   "period": 9,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "korean-war-memorial"
+   ],
+   "difficulty": 2,
+   "q": "The Korean War Veterans Memorial honors those who defended \"a country they never knew\" and what else?",
+   "options": [
+    "A people they never met",
+    "A flag they never saw",
+    "A war they never chose",
+    "A home they never left"
+   ],
+   "answer": 0,
+   "explain": "The full inscription honors Americans \"who answered the call to defend a country they never knew and a people they never met.\""
+  },
+  {
+   "id": "ei-0055",
+   "period": 8,
+   "themes": [
+    "culture-ideas",
+    "america-world"
+   ],
+   "stops": [
+    "korean-war-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which movie star famously entertained U.S. troops in Korea in 1954?",
+   "options": [
+    "Elizabeth Taylor",
+    "Audrey Hepburn",
+    "Grace Kelly",
+    "Marilyn Monroe"
+   ],
+   "answer": 3,
+   "explain": "Marilyn Monroe performed for tens of thousands of soldiers and Marines during a USO tour in February 1954."
+  },
+  {
+   "id": "ei-0056",
+   "period": 9,
+   "themes": [
+    "america-world",
+    "politics-power"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Since the Korean War, the United States has kept what in South Korea?",
+   "options": [
+    "Its Pacific Fleet headquarters",
+    "Its space program",
+    "Tens of thousands of troops",
+    "A U.S. territory"
+   ],
+   "answer": 2,
+   "explain": "About 28,000 U.S. service members remain in South Korea to help deter another attack from the North."
+  },
+  {
+   "id": "ei-0057",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "U.S. officials often said the Vietnam War required winning the \"hearts and minds\" of whom?",
+   "options": [
+    "Soviet leaders",
+    "American college students",
+    "The Vietnamese people",
+    "European allies"
+   ],
+   "answer": 2,
+   "explain": "The idea was that the war could not be won by force alone; ordinary villagers had to support the South Vietnamese government."
+  },
+  {
+   "id": "ei-0058",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "In a 1969 speech about Vietnam, President Nixon asked for support from what he called the \"silent\" what?",
+   "options": [
+    "Generation",
+    "Majority",
+    "Nation",
+    "Army"
+   ],
+   "answer": 1,
+   "explain": "Nixon appealed to the \"great silent majority\" of Americans who were not protesting the war."
+  },
+  {
+   "id": "ei-0059",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which Beatle wrote and recorded the antiwar anthem \"Give Peace a Chance\" in 1969?",
+   "options": [
+    "John Lennon",
+    "Paul McCartney",
+    "George Harrison",
+    "Ringo Starr"
+   ],
+   "answer": 0,
+   "explain": "Lennon recorded it in a Montreal hotel room. Protesters sang it at a huge antiwar rally in Washington that November."
+  },
+  {
+   "id": "ei-0060",
+   "period": 8,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "On his first full day in office in 1977, which president pardoned most Vietnam-era draft evaders?",
+   "options": [
+    "Gerald Ford",
+    "Richard Nixon",
+    "Ronald Reagan",
+    "Jimmy Carter"
+   ],
+   "answer": 3,
+   "explain": "Carter's pardon covered men who had avoided the draft by not registering or by leaving the country."
+  },
+  {
+   "id": "ei-0061",
+   "period": 9,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "arlington-cemetery",
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The Vietnam War serviceman once buried as an unknown at Arlington's Tomb of the Unknowns was identified in 1998 using what?",
+   "options": [
+    "Dental X-rays alone",
+    "A diary in his pocket",
+    "Fingerprint records",
+    "DNA testing"
+   ],
+   "answer": 3,
+   "explain": "DNA identified Air Force pilot Michael Blassie, who was returned to his family. That crypt now honors all missing Vietnam veterans."
+  },
+  {
+   "id": "ei-0062",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which gospel singer reportedly called out \"Tell them about the dream, Martin!\" during his 1963 speech?",
+   "options": [
+    "Aretha Franklin",
+    "Marian Anderson",
+    "Mahalia Jackson",
+    "Ella Fitzgerald"
+   ],
+   "answer": 2,
+   "explain": "Mahalia Jackson had sung at the march. King then set aside his notes and spoke of his dream."
+  },
+  {
+   "id": "ei-0063",
+   "period": 9,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The Martin Luther King Jr. Memorial's planned August 2011 dedication was postponed because of what?",
+   "options": [
+    "A government shutdown",
+    "A hurricane",
+    "A blizzard",
+    "A labor strike"
+   ],
+   "answer": 1,
+   "explain": "Hurricane Irene forced organizers to delay. The memorial was dedicated on October 16, 2011."
+  },
+  {
+   "id": "ei-0064",
+   "period": 9,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial"
+   ],
+   "difficulty": 1,
+   "q": "In what year did all 50 states first observe Martin Luther King Jr. Day?",
+   "options": [
+    "2000",
+    "1986",
+    "1968",
+    "1976"
+   ],
+   "answer": 0,
+   "explain": "The federal holiday began in 1986, but it took until 2000 for every state to officially observe it."
+  },
+  {
+   "id": "ei-0065",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which magazine named Martin Luther King Jr. its \"Man of the Year\" for 1963?",
+   "options": [
+    "Time",
+    "Life",
+    "Newsweek",
+    "Ebony"
+   ],
+   "answer": 0,
+   "explain": "King appeared on Time's cover in January 1964, months after the March on Washington."
+  },
+  {
+   "id": "ei-0066",
+   "period": 8,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial",
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "King often quoted the Bible's call to \"let justice roll down like\" what?",
+   "options": [
+    "Thunder",
+    "Rain",
+    "Fire",
+    "Waters"
+   ],
+   "answer": 3,
+   "explain": "The line from the prophet Amos, \"until justice rolls down like waters,\" appears in his \"I Have a Dream\" speech."
+  },
+  {
+   "id": "ei-0067",
+   "period": 4,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1807, President Jefferson signed a law ending what, starting in 1808?",
+   "options": [
+    "Slavery in the North",
+    "Trade with Great Britain",
+    "The importation of enslaved Africans",
+    "Native land sales"
+   ],
+   "answer": 2,
+   "explain": "The Constitution had barred Congress from ending the African slave trade before 1808. Slavery itself continued within the country."
+  },
+  {
+   "id": "ei-0068",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "Instead of giving a speech, how did Jefferson deliver his annual messages to Congress?",
+   "options": [
+    "He had them read from a church",
+    "He sent them in writing",
+    "He printed them on posters",
+    "He told them to reporters"
+   ],
+   "answer": 1,
+   "explain": "Jefferson disliked public speaking and thought speeches seemed kingly. Presidents sent written messages until Woodrow Wilson in 1913."
+  },
+  {
+   "id": "ei-0069",
+   "period": 5,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "On what holiday in 1848 was the Washington Monument's cornerstone laid?",
+   "options": [
+    "Washington's Birthday",
+    "Independence Day",
+    "Thanksgiving",
+    "New Year's Day"
+   ],
+   "answer": 1,
+   "explain": "Thousands gathered on July 4, 1848, as Freemasons set the cornerstone using the gavel Washington used at the Capitol cornerstone in 1793."
+  },
+  {
+   "id": "ei-0070",
+   "period": 3,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "How many children of his own did George Washington, the \"Father of His Country,\" have?",
+   "options": [
+    "None",
+    "One",
+    "Three",
+    "Six"
+   ],
+   "answer": 0,
+   "explain": "Washington had no biological children. He helped raise Martha Washington's two children and later two of her grandchildren."
+  },
+  {
+   "id": "ei-0071",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Because of its gleaming white stone, the Supreme Court Building is often nicknamed what?",
+   "options": [
+    "The White Fortress",
+    "The Stone Temple",
+    "The Snow Hall",
+    "The Marble Palace"
+   ],
+   "answer": 3,
+   "explain": "Opened in 1935, the building was designed by Cass Gilbert in the style of a Roman temple."
+  },
+  {
+   "id": "ei-0072",
+   "period": 6,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Before each session and private conference, what tradition do all nine justices follow?",
+   "options": [
+    "They sing a patriotic song",
+    "They read the Constitution aloud",
+    "They shake hands with one another",
+    "They vote on a chief"
+   ],
+   "answer": 2,
+   "explain": "The \"conference handshake,\" begun in the late 1800s, is meant to show harmony despite disagreements."
+  },
+  {
+   "id": "ei-0073",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "The ceiling of Union Station's Main Hall is decorated with what precious material?",
+   "options": [
+    "Silver plating",
+    "Polished jade",
+    "Gold leaf",
+    "Mother of pearl"
+   ],
+   "answer": 2,
+   "explain": "The barrel-vaulted ceiling shimmers with gold leaf, restored during the station's renovation in the 1980s."
+  },
+  {
+   "id": "ei-0074",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "After years of decline, Washington's Union Station reopened in 1988 following what?",
+   "options": [
+    "A fire that destroyed it",
+    "A major restoration",
+    "A move to a new site",
+    "A change in its name"
+   ],
+   "answer": 1,
+   "explain": "The station had fallen into disrepair. Its restoration turned it into a busy rail hub with shops and restaurants."
+  },
+  {
+   "id": "ei-0075",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Why is the station called \"Union\" Station?",
+   "options": [
+    "It brought several railroad lines into one terminal",
+    "It was built by a labor union",
+    "It honored the Union Army",
+    "It joined two states together"
+   ],
+   "answer": 0,
+   "explain": "Many cities built \"union\" stations so passengers could change between rival railroads in one place."
+  },
+  {
+   "id": "ei-0076",
+   "period": 7,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "union-station",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Union Station once had a special waiting area reserved for whom?",
+   "options": [
+    "Railroad owners only",
+    "Members of the military",
+    "First-class mail clerks",
+    "The president and official guests"
+   ],
+   "answer": 3,
+   "explain": "The Presidential Suite welcomed presidents, kings, and other dignitaries in the days when leaders traveled by train."
+  },
+  {
+   "id": "ei-0077",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "After World War II, why did train travel through stations like Union Station decline?",
+   "options": [
+    "Railroads were banned in cities",
+    "Trains became too fast to be safe",
+    "Coal ran out across the country",
+    "People drove on new highways and flew"
+   ],
+   "answer": 3,
+   "explain": "Interstate highways and cheaper airline flights drew travelers away, and many railroads cut passenger service."
+  },
+  {
+   "id": "ei-0078",
+   "period": 7,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "How was Franklin Roosevelt related to Theodore Roosevelt?",
+   "options": [
+    "They were father and son",
+    "They were brothers",
+    "They were distant cousins",
+    "They were not related"
+   ],
+   "answer": 2,
+   "explain": "They were fifth cousins. FDR's wife, Eleanor, was Theodore Roosevelt's niece."
+  },
+  {
+   "id": "ei-0079",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "What feature, growing more dramatic from room to room, runs through the FDR Memorial?",
+   "options": [
+    "Flower beds",
+    "Waterfalls",
+    "Flags",
+    "Torches"
+   ],
+   "answer": 1,
+   "explain": "The water starts as a single drop and builds into large falls, reflecting the growing challenges of each term."
+  },
+  {
+   "id": "ei-0080",
+   "period": 7,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which short phrase from a 1936 speech is carved among tumbled granite blocks in the FDR Memorial's wartime room?",
+   "options": [
+    "I hate war",
+    "Remember Pearl Harbor",
+    "Victory at last",
+    "Peace in our time"
+   ],
+   "answer": 0,
+   "explain": "FDR said \"I hate war\" in a speech at Chautauqua, New York, in 1936, years before the U.S. entered World War II."
+  },
+  {
+   "id": "ei-0081",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "In 1939, Franklin Roosevelt became the first president to appear on what?",
+   "options": [
+    "Television",
+    "Radio",
+    "Film",
+    "A postage stamp"
+   ],
+   "answer": 0,
+   "explain": "FDR was televised opening the New York World's Fair on April 30, 1939, though few Americans owned a TV set."
+  },
+  {
+   "id": "ei-0082",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Which bugle call is played at military funerals at Arlington?",
+   "options": [
+    "Reveille",
+    "Assembly",
+    "Charge",
+    "Taps"
+   ],
+   "answer": 3,
+   "explain": "The slow 24-note call, adopted during the Civil War, is also played at day's end on military bases."
+  },
+  {
+   "id": "ei-0083",
+   "period": 7,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "arlington-cemetery",
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Audie Murphy, buried at Arlington, was famous for what?",
+   "options": [
+    "Designing the Tomb of the Unknown Soldier",
+    "Commanding the D-Day invasion",
+    "Being one of the most decorated soldiers of World War II",
+    "Founding the U.S. Air Force"
+   ],
+   "answer": 2,
+   "explain": "Murphy received the Medal of Honor and later became a Hollywood actor, starring in a film of his own war memoir."
+  },
+  {
+   "id": "ei-0084",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "Which federal agency runs Ford's Theatre as a national historic site, together with a nonprofit partner?",
+   "options": [
+    "The Smithsonian Institution",
+    "The National Park Service",
+    "The Library of Congress",
+    "The Secret Service"
+   ],
+   "answer": 1,
+   "explain": "The National Park Service owns and operates the site, while the Ford's Theatre Society produces plays and education programs."
+  },
+  {
+   "id": "ei-0085",
+   "period": 5,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Abraham Lincoln is the only U.S. president to have received what?",
+   "options": [
+    "A Medal of Honor",
+    "A patent for an invention",
+    "A Nobel Prize",
+    "An Olympic medal"
+   ],
+   "answer": 1,
+   "explain": "Lincoln patented a device for lifting riverboats over sandbars in 1849. It was never built."
+  },
+  {
+   "id": "ei-0086",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "environment-geography"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 2,
+   "q": "Washington National Cathedral is the second-largest cathedral in the United States after one in which city?",
+   "options": [
+    "New York City",
+    "Boston",
+    "Philadelphia",
+    "Chicago"
+   ],
+   "answer": 0,
+   "explain": "Only the Cathedral of St. John the Divine in Manhattan is larger."
+  },
+  {
+   "id": "ei-0087",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "national-cathedral",
+    "vietnam-memorial",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "In 2018, the cathedral held a memorial service for which Arizona senator and former Vietnam POW?",
+   "options": [
+    "Barry Goldwater",
+    "Bob Dole",
+    "John Glenn",
+    "John McCain"
+   ],
+   "answer": 3,
+   "explain": "Former presidents George W. Bush and Barack Obama spoke at the September 2018 service for McCain."
+  },
+  {
+   "id": "ei-0088",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Which Washington church is the largest Roman Catholic church in the United States?",
+   "options": [
+    "St. Matthew's Cathedral",
+    "Georgetown's Holy Trinity Church",
+    "The Basilica of the National Shrine of the Immaculate Conception",
+    "St. Patrick's Church"
+   ],
+   "answer": 2,
+   "explain": "The basilica stands next to the Catholic University of America in Northeast Washington."
+  },
+  {
+   "id": "ei-0089",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "america-world"
+   ],
+   "stops": [
+    "national-cathedral",
+    "house-floor"
+   ],
+   "difficulty": 1,
+   "q": "In 2015, who became the first pope to address a joint meeting of Congress?",
+   "options": [
+    "Pope John Paul II",
+    "Pope Benedict XVI",
+    "Pope Francis",
+    "Pope Paul VI"
+   ],
+   "answer": 2,
+   "explain": "Pope Francis spoke in the House chamber on September 24, 2015, during his first visit to the United States."
+  },
+  {
+   "id": "ei-0090",
+   "period": 6,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "From the porch of Cedar Hill, Frederick Douglass could look across the Anacostia River at which building?",
+   "options": [
+    "The White House",
+    "The U.S. Capitol",
+    "The Washington Monument",
+    "The Smithsonian Castle"
+   ],
+   "answer": 1,
+   "explain": "Cedar Hill sits on a high hill with a sweeping view of the Capitol dome and downtown Washington."
+  },
+  {
+   "id": "ei-0091",
+   "period": 5,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "frederick-douglass-house",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Frederick Douglass said, \"If there is no struggle, there is no\" what?",
+   "options": [
+    "Progress",
+    "Freedom",
+    "Victory",
+    "Justice"
+   ],
+   "answer": 0,
+   "explain": "He spoke the line in an 1857 speech in Canandaigua, New York, celebrating the end of slavery in the British West Indies."
+  },
+  {
+   "id": "ei-0092",
+   "period": 4,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "frederick-douglass-house"
+   ],
+   "difficulty": 1,
+   "q": "Which abolitionist, editor of The Liberator, helped launch Frederick Douglass as a speaker in 1841?",
+   "options": [
+    "John Brown",
+    "Henry Ward Beecher",
+    "Wendell Phillips",
+    "William Lloyd Garrison"
+   ],
+   "answer": 3,
+   "explain": "Garrison heard Douglass speak in Nantucket in 1841, and Douglass soon became a lecturer for the antislavery society."
+  },
+  {
+   "id": "ei-0093",
+   "period": 8,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "wwii-memorial"
+   ],
+   "difficulty": 1,
+   "q": "About how many years after World War II ended did the Korean War begin?",
+   "options": [
+    "One",
+    "Ten",
+    "Twenty",
+    "Five"
+   ],
+   "answer": 3,
+   "explain": "World War II ended in 1945. North Korea invaded the South in June 1950."
+  },
+  {
+   "id": "ei-0094",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "President Nixon promised to end the Vietnam War with \"peace with\" what?",
+   "options": [
+    "Victory",
+    "Justice",
+    "Honor",
+    "Freedom"
+   ],
+   "answer": 2,
+   "explain": "Nixon used the phrase \"peace with honor\" to describe a withdrawal that would not look like a defeat."
+  },
+  {
+   "id": "ei-0095",
+   "period": 8,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "In 1973, as the Vietnam War wound down, the United States ended the draft and switched to what?",
+   "options": [
+    "A lottery for women",
+    "An all-volunteer military",
+    "A national service year",
+    "A larger draft pool"
+   ],
+   "answer": 1,
+   "explain": "The last draft calls came in December 1972, and the all-volunteer force began in 1973."
+  },
+  {
+   "id": "ei-0096",
+   "period": 9,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "mlk-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The King Memorial's street address, 1964 Independence Avenue, was chosen to recall which law?",
+   "options": [
+    "The Civil Rights Act of 1964",
+    "The Voting Rights Act of 1965",
+    "The Fair Housing Act of 1968",
+    "The 24th Amendment"
+   ],
+   "answer": 0,
+   "explain": "Organizers picked the address to honor the landmark law King helped bring about."
+  },
+  {
+   "id": "ei-0097",
+   "period": 9,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The long curved wall at the Martin Luther King Jr. Memorial is carved with what?",
+   "options": [
+    "Quotations from King's speeches and writings",
+    "The names of civil rights marchers",
+    "A map of the route from Selma",
+    "Portraits of King's family"
+   ],
+   "answer": 0,
+   "explain": "The Inscription Wall holds 14 quotations spanning King's career, from Montgomery to his last speeches."
+  },
+  {
+   "id": "ei-0098",
+   "period": 6,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "The Washington Monument was dedicated in February 1885, timed to fall near what date?",
+   "options": [
+    "Independence Day",
+    "Inauguration Day",
+    "Thanksgiving",
+    "Washington's birthday"
+   ],
+   "answer": 3,
+   "explain": "It was dedicated on February 21, 1885, the day before Washington's birthday, and opened to the public in 1888."
+  },
+  {
+   "id": "ei-0099",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "In a case name like Brown v. Board of Education, what does \"v.\" stand for?",
+   "options": [
+    "Verdict",
+    "Vote",
+    "Versus",
+    "Volume"
+   ],
+   "answer": 2,
+   "explain": "Case names list the two opposing parties, so \"v.\" means \"versus,\" or \"against.\""
+  },
+  {
+   "id": "ei-0100",
+   "period": 6,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Each Supreme Court session opens with the Court's marshal calling out which old word meaning \"hear ye\"?",
+   "options": [
+    "Ahoy",
+    "Oyez",
+    "Huzzah",
+    "Amen"
+   ],
+   "answer": 1,
+   "explain": "The marshal repeats \"Oyez! Oyez! Oyez!\" and ends with \"God save the United States and this Honorable Court.\""
+  },
+  {
+   "id": "ei-0101",
+   "period": 9,
+   "themes": [
+    "politics-power",
+    "culture-ideas"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Which old-fashioned item is still placed at the lawyers' tables in the Supreme Court courtroom?",
+   "options": [
+    "Inkwells of sand",
+    "White quill pens",
+    "Wax seals",
+    "Brass candlesticks"
+   ],
+   "answer": 1,
+   "explain": "Lawyers who argue a case may take their quill pens home as a souvenir."
+  },
+  {
+   "id": "ei-0102",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "What sports facility on the Supreme Court Building's top floor is jokingly called \"the highest court in the land\"?",
+   "options": [
+    "A basketball court",
+    "A tennis court",
+    "A squash court",
+    "A bowling alley"
+   ],
+   "answer": 0,
+   "explain": "The small gym sits above the courtroom and is used by Court employees and, sometimes, justices."
+  },
+  {
+   "id": "ei-0103",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "MARC commuter trains carry riders between Union Station and which nearby state?",
+   "options": [
+    "Delaware",
+    "Pennsylvania",
+    "West Virginia",
+    "Maryland"
+   ],
+   "answer": 3,
+   "explain": "MARC stands for Maryland Area Regional Commuter. Virginia Railway Express trains also use the station."
+  },
+  {
+   "id": "ei-0104",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Which president dedicated the Franklin D. Roosevelt Memorial in 1997?",
+   "options": [
+    "Ronald Reagan",
+    "George H. W. Bush",
+    "Bill Clinton",
+    "Jimmy Carter"
+   ],
+   "answer": 2,
+   "explain": "Clinton dedicated the memorial on May 2, 1997, more than 50 years after FDR's death."
+  },
+  {
+   "id": "ei-0105",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "A sculpture at the FDR Memorial shows a man leaning close to listen to what?",
+   "options": [
+    "A telephone",
+    "A phonograph",
+    "A radio",
+    "A telegraph"
+   ],
+   "answer": 2,
+   "explain": "The statue recalls how families gathered around their radios for FDR's broadcasts during the Depression."
+  },
+  {
+   "id": "ei-0106",
+   "period": 7,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "fdr-memorial",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Franklin Roosevelt was the first president to create what kind of institution for his papers?",
+   "options": [
+    "A national university",
+    "A presidential library",
+    "A history museum on the Mall",
+    "A federal archive in each state"
+   ],
+   "answer": 1,
+   "explain": "FDR's library at Hyde Park, New York, opened in 1941 and set the model for later presidents."
+  },
+  {
+   "id": "ei-0107",
+   "period": 9,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "arlington-cemetery",
+    "air-and-space"
+   ],
+   "difficulty": 1,
+   "q": "Memorials at Arlington honor the crews of which two lost space shuttles?",
+   "options": [
+    "Challenger and Columbia",
+    "Discovery and Atlantis",
+    "Endeavour and Enterprise",
+    "Apollo and Gemini"
+   ],
+   "answer": 0,
+   "explain": "Challenger was lost in 1986 and Columbia in 2003; some crew members are buried nearby."
+  },
+  {
+   "id": "ei-0108",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "How many Senate votes does a Supreme Court nominee now need to be confirmed?",
+   "options": [
+    "Two-thirds",
+    "Three-fourths",
+    "Sixty votes",
+    "A simple majority"
+   ],
+   "answer": 3,
+   "explain": "Since 2017, Supreme Court nominations cannot be filibustered, so a majority of senators voting is enough."
+  },
+  {
+   "id": "ei-0109",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "What does it mean when the Supreme Court issues a \"unanimous\" decision?",
+   "options": [
+    "The chief justice decides alone",
+    "The vote is 5 to 4",
+    "No opinion is written",
+    "Every justice agrees"
+   ],
+   "answer": 3,
+   "explain": "Brown v. Board of Education (1954) and United States v. Nixon (1974) are famous unanimous rulings."
+  },
+  {
+   "id": "ei-0110",
+   "period": 3,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "house-floor",
+    "senate-floor"
+   ],
+   "difficulty": 1,
+   "q": "How can a Supreme Court justice be removed from office?",
+   "options": [
+    "A vote of the other justices",
+    "An order from the president",
+    "Impeachment by the House and conviction by the Senate",
+    "A national referendum"
+   ],
+   "answer": 2,
+   "explain": "Justices serve \"during good behavior.\" Only one, Samuel Chase in 1804, has been impeached, and the Senate acquitted him."
+  },
+  {
+   "id": "ei-0111",
+   "period": 9,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "union-station",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Union Station stands a few blocks north of which landmark?",
+   "options": [
+    "The White House",
+    "The U.S. Capitol",
+    "The Lincoln Memorial",
+    "The Pentagon"
+   ],
+   "answer": 1,
+   "explain": "Opened in 1907, the station combined the city's rail terminals and moved train tracks off the National Mall. It sits about half a mile north of the Capitol."
+  },
+  {
+   "id": "ei-0112",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "The name \"Amtrak\" blends which two words?",
+   "options": [
+    "America and track",
+    "Amtrain and truck",
+    "American and trackless",
+    "Automatic and train"
+   ],
+   "answer": 0,
+   "explain": "Amtrak, created by Congress, began running most U.S. intercity passenger trains in 1971."
+  },
+  {
+   "id": "ei-0113",
+   "period": 8,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "The Interstate Highway System is officially named for which president?",
+   "options": [
+    "Dwight D. Eisenhower",
+    "Franklin D. Roosevelt",
+    "John F. Kennedy",
+    "Harry Truman"
+   ],
+   "answer": 0,
+   "explain": "Its full name is the Dwight D. Eisenhower National System of Interstate and Defense Highways."
+  },
+  {
+   "id": "ei-0114",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Who is mainly eligible to be buried at Arlington National Cemetery?",
+   "options": [
+    "Any citizen who applies",
+    "Only presidents and generals",
+    "Only soldiers killed in battle",
+    "Members of the armed forces and their families"
+   ],
+   "answer": 3,
+   "explain": "Rules cover service members, veterans who meet certain standards, their spouses, and a few groups such as Supreme Court justices."
+  },
+  {
+   "id": "ei-0115",
+   "period": 7,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "Arlington's Memorial Amphitheater hosts national ceremonies on Memorial Day and which other holiday?",
+   "options": [
+    "Labor Day",
+    "Flag Day",
+    "Veterans Day",
+    "Columbus Day"
+   ],
+   "answer": 2,
+   "explain": "The president or another leader traditionally speaks there and lays a wreath at the nearby Tomb of the Unknown Soldier."
+  },
+  {
+   "id": "ei-0116",
+   "period": 9,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "arlington-cemetery"
+   ],
+   "difficulty": 1,
+   "q": "At some Arlington funerals, the casket rides on a caisson pulled by what?",
+   "options": [
+    "A tractor",
+    "Horses",
+    "Soldiers on foot",
+    "An Army truck"
+   ],
+   "answer": 1,
+   "explain": "The Army's Old Guard cares for the caisson horses, which have carried caskets at Arlington for generations. The tradition was paused from 2023 to 2025 and has resumed on a smaller scale."
+  },
+  {
+   "id": "ei-0117",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "arlington-cemetery",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "At the funeral of a president or high-ranking officer, what does a riderless horse carry reversed in its stirrups?",
+   "options": [
+    "Swords",
+    "Boots",
+    "Flags",
+    "Spurs"
+   ],
+   "answer": 1,
+   "explain": "The empty saddle and backward boots symbolize a fallen leader. A riderless horse named Black Jack walked in President Kennedy's funeral."
+  },
+  {
+   "id": "ei-0118",
+   "period": 4,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "jefferson-memorial",
+    "white-house"
+   ],
+   "difficulty": 1,
+   "q": "Before becoming president, Thomas Jefferson served as vice president under whom?",
+   "options": [
+    "John Adams",
+    "George Washington",
+    "James Madison",
+    "Alexander Hamilton"
+   ],
+   "answer": 0,
+   "explain": "Under the original rules, the runner-up in the Electoral College became vice president, so Jefferson served under his rival Adams from 1797 to 1801."
+  },
+  {
+   "id": "ei-0119",
+   "period": 7,
+   "themes": [
+    "politics-power",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Because of names like CCC, WPA, and TVA, New Deal programs were nicknamed what?",
+   "options": [
+    "Letter laws",
+    "Initial bureaus",
+    "Acronym acts",
+    "Alphabet agencies"
+   ],
+   "answer": 3,
+   "explain": "Critics and fans alike joked about the \"alphabet soup\" of new agencies created in the 1930s."
+  },
+  {
+   "id": "ei-0120",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "fdr-memorial"
+   ],
+   "difficulty": 1,
+   "q": "In the FDR Memorial's main statue, what drapes over the chair Roosevelt is sitting in?",
+   "options": [
+    "An American flag",
+    "A blanket from Warm Springs",
+    "A long cape",
+    "His Navy coat"
+   ],
+   "answer": 2,
+   "explain": "The cape, like one FDR wore at Yalta, covers most of the chair, though small wheels can be seen at the back. A statue added in 2001 shows his wheelchair openly."
+  },
+  {
+   "id": "ei-0121",
+   "period": 9,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "mlk-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Martin Luther King Jr. Day is also promoted as a national day of what?",
+   "options": [
+    "Silence",
+    "Fasting",
+    "Service",
+    "Voting"
+   ],
+   "answer": 2,
+   "explain": "A 1994 law made the holiday a national day of service. Volunteer groups promote it as \"a day on, not a day off.\""
+  },
+  {
+   "id": "ei-0122",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "korean-war-memorial",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The Korean War Veterans Memorial stands near which presidential memorial?",
+   "options": [
+    "The Jefferson Memorial",
+    "The Lincoln Memorial",
+    "The FDR Memorial",
+    "The Washington Monument"
+   ],
+   "answer": 1,
+   "explain": "It sits just southeast of the Lincoln Memorial, at the west end of the National Mall."
+  },
+  {
+   "id": "ei-0123",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "vietnam-memorial",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which band recorded the 1969 Vietnam-era protest song \"Fortunate Son\"?",
+   "options": [
+    "Creedence Clearwater Revival",
+    "The Beach Boys",
+    "The Monkees",
+    "The Supremes"
+   ],
+   "answer": 0,
+   "explain": "The song criticized how sons of wealthy and powerful families could avoid the draft."
+  },
+  {
+   "id": "ei-0124",
+   "period": 8,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "fords-theatre"
+   ],
+   "difficulty": 1,
+   "q": "Which holiday play has Ford's Theatre staged nearly every year since 1979?",
+   "options": [
+    "The Nutcracker",
+    "It's a Wonderful Life",
+    "Miracle on 34th Street",
+    "A Christmas Carol"
+   ],
+   "answer": 3,
+   "explain": "The yearly production of Charles Dickens's story has become a Washington holiday tradition."
+  },
+  {
+   "id": "ei-0125",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "frederick-douglass-house"
+   ],
+   "difficulty": 1,
+   "q": "Frederick Douglass's home in Washington is preserved today as a historic site by which agency?",
+   "options": [
+    "The Smithsonian Institution",
+    "The District of Columbia schools",
+    "The Department of Education",
+    "The National Park Service"
+   ],
+   "answer": 3,
+   "explain": "The Frederick Douglass National Historic Site offers tours of Cedar Hill, with many of the family's original belongings."
+  },
+  {
+   "id": "ei-0126",
+   "period": 5,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "fords-theatre",
+    "washington-monument"
+   ],
+   "difficulty": 1,
+   "q": "Whose framed portrait decorated the front of Lincoln's theater box at Ford's Theatre, and still hangs there today?",
+   "options": [
+    "Thomas Jefferson",
+    "Andrew Jackson",
+    "George Washington",
+    "Ulysses S. Grant"
+   ],
+   "answer": 2,
+   "explain": "The box was decorated with flags and an engraving of Washington for the president's visit. Visitors can see the restored box today."
+  },
+  {
+   "id": "ei-0127",
+   "period": 9,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "arlington-cemetery",
+    "lincoln-memorial"
+   ],
+   "difficulty": 1,
+   "q": "Arlington National Cemetery lies across which river from Washington, DC?",
+   "options": [
+    "The Anacostia River",
+    "The Potomac River",
+    "The James River",
+    "The Hudson River"
+   ],
+   "answer": 1,
+   "explain": "The cemetery sits on the Virginia side of the Potomac, looking across to the Lincoln Memorial."
+  },
+  {
+   "id": "ei-0128",
+   "period": 9,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Where does the chief justice sit on the Supreme Court bench?",
+   "options": [
+    "In the center",
+    "At the far left end",
+    "At the far right end",
+    "Below the other justices"
+   ],
+   "answer": 0,
+   "explain": "The other justices sit to either side by seniority, with the newest members at the two ends."
+  },
+  {
+   "id": "ei-0129",
+   "period": 9,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "Union Station's grand Main Hall has hosted which kind of celebration after presidential inaugurations?",
+   "options": [
+    "Inaugural balls",
+    "Swearing-in ceremonies",
+    "State funerals",
+    "Military parades"
+   ],
+   "answer": 0,
+   "explain": "Several inaugurations have included balls in the station's vaulted hall, which can hold thousands of guests."
+  },
+  {
+   "id": "ei-0130",
+   "period": 8,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "vietnam-memorial"
+   ],
+   "difficulty": 1,
+   "q": "The Vietnam Veterans Memorial was built mainly with money from where?",
+   "options": [
+    "A special federal tax",
+    "The government of South Vietnam",
+    "Sales of war bonds",
+    "Private donations from the public"
+   ],
+   "answer": 3,
+   "explain": "The Vietnam Veterans Memorial Fund raised millions of dollars from individuals, companies, and veterans groups, and Congress provided the land."
+  },
+  {
+   "id": "ei-0131",
+   "period": 7,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "union-station"
+   ],
+   "difficulty": 1,
+   "q": "In January 1953, days before a presidential inauguration, what crashed through the floor of Union Station's concourse?",
+   "options": [
+    "A city bus",
+    "An airplane",
+    "A runaway train",
+    "A delivery truck"
+   ],
+   "answer": 2,
+   "explain": "The Federal Express train lost its brakes, plowed into the concourse, and fell into the basement. No one was killed, and a temporary floor was laid for the inauguration crowds."
+  }
+ ]
+}
