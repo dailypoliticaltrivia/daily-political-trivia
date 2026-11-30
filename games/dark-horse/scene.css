@@ -31,8 +31,8 @@
 .dhs-cloud svg{display:block;width:100%;fill:var(--cloud)}
 .dhs-cloud.c1{animation-duration:210s;opacity:.6}.dhs-cloud.c3{animation-duration:190s;opacity:.7}
 @keyframes dhsDrift{from{transform:translateX(0)}to{transform:translateX(-40vw)}}
-.dhs-layer{position:absolute;left:0;right:0}
-.dhs-layer svg{display:block;width:100%;height:100%}
+.dhs-layer{position:absolute;left:0;right:0;overflow:hidden}
+.dhs-layer svg{display:block;will-change:transform}
 .dhs .far{fill:var(--far)}
 .dhs .hill1{fill:var(--hill1)}.dhs .hill2{fill:var(--hill2)}
 .dhs .tree{fill:var(--tree)}
@@ -41,6 +41,8 @@
 
 /* the front strip: the track along the bottom of the screen, in front of the page (the page leaves room for it) */
 .dhs-strip{position:fixed;left:0;right:0;bottom:0;z-index:6;pointer-events:none;transition:transform .3s ease}
+.dhs-gnd{position:absolute;inset:0;overflow:hidden}
+.dhs-rails{position:absolute;inset:0}
 .dhs-ground{position:absolute;inset:0;width:100%;height:100%;display:block}
 .dhs .turf{fill:var(--turf)}.dhs .turf2{fill:var(--turf2)}.dhs .post{fill:var(--rail)}
 .dhs .d1{stop-color:var(--dirt1)}.dhs .d2{stop-color:var(--dirt2)}
@@ -56,6 +58,8 @@
 .dhs-pole.gold .pd{fill:#f2c230}
 .dhs .fb{fill:#b3121f}.dhs .ft{font:800 11px "Public Sans",system-ui,sans-serif;letter-spacing:.12em;fill:#fff;text-anchor:middle}
 .dhs .chk rect{fill:#fff}.dhs .chk rect.b{fill:#111}
+.dhs-tick{position:absolute;background:var(--rail);opacity:.35}
+.dhs-tick.gold{background:#f2c230;opacity:.5}
 .dhs-line{position:absolute;background:repeating-linear-gradient(to bottom,#fff 0 6px,#111 6px 12px);opacity:.9}
 
 /* the horse */
@@ -78,11 +82,13 @@
 .dhs-horse .face{fill:#e2b08c}
 .dhs-horse .helmet{fill:#1d2f6f}
 .dhs-horse .helmet-s{fill:none;stroke:#fff;stroke-width:1}
-.dhs-horse .tail-run{opacity:0}
+.dhs-horse .eye{fill:#0d0806}
+.dhs-horse .tail-run{opacity:0;transition:opacity .28s ease}
+.dhs-horse .tail-idle{transition:opacity .28s ease}
 .dhs-horse.run .tail-run{opacity:1}
 .dhs-horse.run .tail-idle{opacity:0}
-.dhs-horse:not(.run) .hb{animation:dhsBreath 3.8s ease-in-out infinite}
-.dhs-horse .tail-idle .hair{transform-box:fill-box;transform-origin:100% 0;animation:dhsSwish 4.6s ease-in-out infinite}
+.dhs-horse:not(.run) svg{animation:dhsBreath 3.8s ease-in-out infinite}
+.dhs-horse .tail-idle{transform-box:fill-box;transform-origin:100% 0;animation:dhsSwish 4.6s ease-in-out infinite}
 @keyframes dhsBreath{0%,100%{transform:translateY(0)}50%{transform:translateY(-.5px)}}
 @keyframes dhsSwish{0%,62%,100%{transform:rotate(0)}70%{transform:rotate(9deg)}80%{transform:rotate(-5deg)}88%{transform:rotate(4deg)}}
 
@@ -110,17 +116,34 @@ body.dhs-on .tg .tg-top{border-top:0;padding-top:0}
   body.dhs-on:has(#tg-in:focus) .dhs-strip{transform:translateY(100%)}
   .dhs-pop{font-size:15px;padding:4px 9px}
 }
-@media (prefers-reduced-motion:reduce){ .dhs-cloud,.dhs-horse .hb,.dhs-horse .tail-idle .hair{animation:none!important} .dhs-strip{transition:none} }
+@media (prefers-reduced-motion:reduce){ .dhs-cloud,.dhs-horse svg,.dhs-horse .tail-idle{animation:none!important} .dhs-strip{transition:none} }
 
-/* motion effects while galloping (scene.js motion()): speed lines, the streak behind the horse */
-.dhs-speed{position:absolute;left:0;right:0;opacity:0;pointer-events:none}
-.dhs-speed svg{display:block}
+
+/* motion effects while galloping (scene.js effects()): speed lines and a soft streak behind the horse. No filters: they made phones stutter. */
+.dhs-speed{position:absolute;left:0;right:0;opacity:0;pointer-events:none;overflow:hidden}
+.dhs-speed svg{display:block;height:100%;will-change:transform}
 .dhs-speed-back{bottom:var(--dhs-strip,190px);height:42%}
 .dhs-speed-back svg{fill:#fff}
-.dhs-speed-front{inset:0;z-index:2}
+.dhs-speed-front{top:0;z-index:2}
 .dhs-speed-front svg{fill:color-mix(in srgb,#fff 80%,var(--dirt1))}
 @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .dhs-speed-back svg{fill:#c9d4ff} }
 :root[data-theme="dark"] .dhs-speed-back svg{fill:#c9d4ff}
-.dhs-trail{position:absolute;opacity:0;pointer-events:none;border-radius:50%;transform-origin:100% 50%;filter:blur(6px);background:linear-gradient(to left,rgba(255,255,255,.75),rgba(255,255,255,0))}
-.dhs-trail.gold{background:linear-gradient(to left,rgba(242,183,5,.9),rgba(242,183,5,0))}
+.dhs-trail{position:absolute;opacity:0;pointer-events:none;transform-origin:100% 50%;background:radial-gradient(ellipse 100% 50% at 100% 50%,rgba(255,255,255,.6),rgba(255,255,255,.18) 55%,rgba(255,255,255,0) 72%)}
+.dhs-trail.gold{background:radial-gradient(ellipse 100% 50% at 100% 50%,rgba(242,183,5,.75),rgba(242,183,5,.22) 55%,rgba(242,183,5,0) 72%)}
 .dhs-horse{will-change:transform}
+
+/* the distance meter: the same number as the horse's place on the course */
+.dhs{--m-track:rgba(40,26,14,.28);--m-fill:#1d2f6f;--m-ink:#2b1c10;--m-val:#1d2f6f;--m-val-ink:#fff}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .dhs{--m-track:rgba(0,0,0,.38);--m-fill:#8fa6ff;--m-ink:#e6e8ef;--m-val:#e6e8ef;--m-val-ink:#14161c} }
+:root[data-theme="dark"] .dhs{--m-track:rgba(0,0,0,.38);--m-fill:#8fa6ff;--m-ink:#e6e8ef;--m-val:#e6e8ef;--m-val-ink:#14161c}
+.dhs-meter{position:absolute;left:16px;right:16px;height:40px;z-index:3;pointer-events:none}
+.dhs-mbar{position:absolute;left:0;right:0;bottom:13px;height:4px;border-radius:3px;background:var(--m-track)}
+.dhs-mfill{position:absolute;inset:0;border-radius:3px;background:linear-gradient(90deg,var(--m-fill),color-mix(in srgb,var(--m-fill) 70%,#f2c230));transform-origin:0 50%;transform:scaleX(0)}
+.dhs-mticks{position:absolute;inset:0}
+.dhs-mt{position:absolute;top:-3px;width:2px;height:10px;margin-left:-1px;background:var(--m-ink);opacity:.5;border-radius:1px}
+.dhs-mt::after{content:attr(data-l);position:absolute;top:12px;left:50%;transform:translateX(-50%);font:700 10px/1 "Public Sans",system-ui,sans-serif;color:var(--m-ink);white-space:nowrap}
+.dhs-mt.fin{opacity:.95;width:3px;margin-left:-1.5px;background:repeating-linear-gradient(to bottom,#111 0 2px,#fff 2px 4px)}
+.dhs-mt.gold{background:#f2c230;opacity:.95}
+.dhs-mval{position:absolute;left:0;bottom:21px;translate:-50% 0;font:800 11px/1 "Public Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--m-val-ink);background:var(--m-val);padding:3px 7px 3px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.18);will-change:transform}
+.dhs-mval::after{content:"";position:absolute;left:50%;bottom:-4px;margin-left:-4px;border:4px solid transparent;border-bottom:0;border-top-color:var(--m-val)}
+@media (max-width:759px){ .dhs-meter{left:10px;right:10px;height:12px} .dhs-mbar{bottom:4px} .dhs-mt{height:8px;top:-2px} .dhs-meter{height:26px} .dhs-mt::after{display:none} .dhs-mval{bottom:10px;font-size:10px;padding:2px 5px} }

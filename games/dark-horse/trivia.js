@@ -639,8 +639,10 @@ function otherAnswers(i){
 /* tier colours and sizes: tier 1-3 a ring and a pop, tier 4-5 a spark burst, the Dark Horse a full-screen moment (about 1.2 s) */
 function reviewFx(qq, g, t, hit){
   var verdict = document.getElementById('tg-verdict'), ts = document.getElementById('tg-ts');
-  if (ts && t) fxc('countUp', ts, total(), 650, total() - qScore(S.qi));
-  if (scene()) scene().run(total() - qScore(S.qi), total(), {lap: maxScore(), delay: 150, big: hit, label: hit ? '+' + JACKPOT_PTS + ' Dark Horse!' : t ? '+' + TIER_PTS[t] + ' ' + TIER_NAME[t] : ''});
+  /* the header total counts with the horse: the same number as its place on the course and the distance meter */
+  var follow = ts ? function(p){ ts.textContent = Math.round(p); } : null;
+  var ran = scene() && scene().run(total() - qScore(S.qi), total(), {lap: maxScore(), delay: 150, big: hit, onPts: follow, label: hit ? '+' + JACKPOT_PTS + ' Dark Horse!' : t ? '+' + TIER_PTS[t] + ' ' + TIER_NAME[t] : ''});
+  if (!ran && ts && t) fxc('countUp', ts, total(), 650, total() - qScore(S.qi));
   fxc('slideIn', verdict, {dy: 8});
   if (hit) fx('jackpot', {el: document.querySelector('.tg-jackpot') || verdict, tier: 5});
   else if (t >= 4) fx('rare', {el: verdict, tier: t, color: ['', '', '', '', '#f08a14', '#d92b2b'][t], intensity: t === 5 ? 1 : 0.75});
