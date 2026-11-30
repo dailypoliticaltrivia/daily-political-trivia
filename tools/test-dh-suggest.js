@@ -7,7 +7,7 @@ const fs = require('fs'), path = require('path'), vm = require('vm');
 const DIR = path.join(__dirname, '..', 'games', 'dark-horse');
 const src = fs.readFileSync(path.join(DIR, 'trivia.js'), 'utf8');
 const block = src.slice(src.indexOf('/* ---------- matching'), src.indexOf('/* ---------- daily selection'));
-const ctx = {}; vm.createContext(ctx); vm.runInContext(block + '\nthis.buildMatcher = buildMatcher; this.norm = norm;', ctx);
+const ctx = {}; vm.createContext(ctx); vm.runInContext(block + '\nthis.buildMatcher = buildMatcher; this.norm = norm; this.COMMON = COMMON;', ctx);
 const index = JSON.parse(fs.readFileSync(path.join(DIR, 'data', 'index.json'), 'utf8'));
 const rows = index.q || index.rows || [];
 const files = fs.readdirSync(path.join(DIR, 'data', 'q'));
@@ -82,6 +82,33 @@ for (const [w, re, want] of [['Carter', /^Jimmy Carter$/, true], ['Jackson', /^A
 }
 q = findQ(x => x.answers.filter(a => /v. Adams$|^Adams v./.test(a.name)).length >= 2);
 if (q) { const m = ctx.buildMatcher(q); check(m('Adams').idx === undefined && m.suggest('Adams').length === 0, '"Adams" offers no random "... v. Adams" case in ' + q.id); }
+
+// 4b2. a curated single-word alias ("Washington", "Obama", "Romney") is a deliberate answer: it still locks in exactly, common name or not
+{
+  let bad = [], cnt = 0, commonCnt = 0;
+  for (const qq of BANK) {
+    const m = ctx.buildMatcher(qq), own = new Map();
+    qq.answers.forEach((a, i) => [a.name].concat(a.aliases || []).forEach(x => { const k = ctx.norm(x); if (!own.has(k)) own.set(k, new Set()); own.get(k).add(i); }));
+    qq.answers.forEach((a, i) => (a.aliases || []).forEach(x => {
+      const k = ctx.norm(x); if (!k || k.indexOf(' ') >= 0) return;
+      cnt++; if (ctx.COMMON[k]) commonCnt++;
+      const r = m(x), owners = own.get(k);
+      if (owners.size === 1 ? !(r.idx === i && !r.fuzzy) : !r.ambiguous) bad.push(qq.id + ' "' + x + '" -> ' + JSON.stringify(r));
+    }));
+  }
+  check(bad.length === 0, cnt + ' single-word aliases in the banks (' + commonCnt + ' of them common names) all still lock in exactly' + (bad.length ? ': ' + bad.slice(0, 8).join('; ') : ''));
+}
+for (const [w, want] of [['Obama', /^Barack Obama$/], ['Washington', /^George Washington$/], ['Romney', /^Mitt Romney$/]]) {
+  const qq = BANK.find(x => x.answers.some(a => want.test(a.name) && (a.aliases || []).includes(w)));
+  if (!qq) { console.log('skip  no question with the alias ' + w); continue; }
+  const m = ctx.buildMatcher(qq), i = qq.answers.findIndex(a => want.test(a.name));
+  check(m(w).idx === i && !m(w).fuzzy, '"' + w + '" (a curated alias) is accepted exactly as ' + qq.answers[i].name + ' in ' + qq.id);
+}
+for (const w of ['smith', 'james']) {
+  let offered = [];
+  for (const qq of BANK) { const s = ctx.buildMatcher(qq).suggest(w); if (s.length === 1) offered.push(qq.id + ': ' + qq.answers[s[0]].name); }
+  check(offered.length === 0, '"' + w + '" never gets a one-person "Did you mean?" in any of ' + BANK.length + ' questions' + (offered.length ? ': ' + offered.slice(0, 5).join('; ') : ''));
+}
 
 // 4c. close spellings of a specific answer are still caught
 q = findQ(x => has(x, /^Henry Kissinger$/) && x.answers.length >= 30);
