@@ -379,24 +379,24 @@
   },
   {
    "id": "ej-0019",
-   "period": 3,
+   "period": 6,
    "themes": [
     "politics-power",
-    "work-exchange-technology"
+    "environment-geography"
    ],
    "stops": [
-    "house-floor"
+    "white-house"
    ],
    "difficulty": 1,
-   "q": "Spending and tax bills are often linked to which chamber, because of its 'power of the purse'?",
+   "q": "Which Cabinet department oversees farming programs and inspects meat for safety?",
    "options": [
-    "The House of Representatives",
-    "The Senate",
-    "The Supreme Court",
-    "The Cabinet"
+    "The Department of Agriculture",
+    "The Department of the Interior",
+    "The Department of Labor",
+    "The Department of Energy"
    ],
    "answer": 0,
-   "explain": "The Constitution requires revenue bills to start in the House, and by custom spending bills start there too."
+   "explain": "Lincoln signed the law creating the Department of Agriculture in 1862. It joined the Cabinet in 1889."
   },
   {
    "id": "ej-0020",
@@ -443,46 +443,46 @@
   },
   {
    "id": "ej-0022",
-   "period": 3,
+   "period": 4,
    "themes": [
     "politics-power",
-    "culture-ideas"
+    "environment-geography"
    ],
    "stops": [
-    "national-archives",
-    "library-of-congress"
+    "house-floor",
+    "senate-floor"
    ],
    "difficulty": 1,
-   "q": "People who opposed ratifying the Constitution in 1787 and 1788 were called what?",
+   "q": "Under the Constitution, who admits new states into the Union?",
    "options": [
-    "Anti-Federalists",
-    "Loyalists",
-    "Whigs",
-    "Democrats"
+    "Congress",
+    "The president alone",
+    "The Supreme Court",
+    "The other states by vote"
    ],
    "answer": 0,
-   "explain": "Anti-Federalists feared a strong central government, and their demands helped lead to the Bill of Rights."
+   "explain": "Article IV gives Congress the power to admit new states. Hawaii, admitted in 1959, was the most recent."
   },
   {
    "id": "ej-0023",
-   "period": 3,
+   "period": 9,
    "themes": [
     "politics-power",
-    "culture-ideas"
+    "environment-geography"
    ],
    "stops": [
-    "national-archives"
+    "house-floor"
    ],
    "difficulty": 1,
-   "q": "The Preamble says the Constitution was written to 'form a more perfect' what?",
+   "q": "In most states, who draws the lines of congressional districts?",
    "options": [
-    "Nation",
-    "Republic",
-    "Government",
-    "Union"
+    "The Supreme Court",
+    "The Speaker of the House",
+    "The Census Bureau",
+    "The state legislature"
    ],
    "answer": 3,
-   "explain": "The Preamble begins, 'We the People of the United States, in Order to form a more perfect Union.'"
+   "explain": "Districts are redrawn after each census. Some states give the job to independent commissions instead."
   },
   {
    "id": "ej-0024",
@@ -615,23 +615,22 @@
    "id": "ej-0030",
    "period": 3,
    "themes": [
-    "politics-power",
-    "identity"
+    "politics-power"
    ],
    "stops": [
-    "national-archives",
-    "supreme-court"
+    "house-floor",
+    "senate-floor"
    ],
    "difficulty": 1,
-   "q": "Which amendment protects people against unreasonable searches and seizures?",
+   "q": "When the House or Senate formally ends its meeting for the day, what does it do?",
    "options": [
-    "The First Amendment",
-    "The Fourth Amendment",
-    "The Sixth Amendment",
-    "The Ninth Amendment"
+    "It recalls",
+    "It adjourns",
+    "It vetoes",
+    "It ratifies"
    ],
    "answer": 1,
-   "explain": "The Fourth Amendment generally requires police to have a warrant, backed by probable cause, to search a home."
+   "explain": "Each chamber adjourns by motion or unanimous consent. The Constitution bars either one from adjourning for more than three days without the other's consent."
   },
   {
    "id": "ej-0031",
@@ -809,25 +808,23 @@
   },
   {
    "id": "ej-0039",
-   "period": 7,
+   "period": 9,
    "themes": [
-    "politics-power",
-    "identity"
+    "politics-power"
    ],
    "stops": [
-    "national-archives",
     "supreme-court"
    ],
    "difficulty": 1,
-   "q": "Which amendment, ratified in 1913, let voters directly elect senators instead of state legislatures?",
+   "q": "Unlike federal judges, many state judges get their jobs in what way?",
    "options": [
-    "The 16th Amendment",
-    "The 17th Amendment",
-    "The 18th Amendment",
-    "The 19th Amendment"
+    "Chosen by lottery",
+    "Elected by voters",
+    "Named by the Chief Justice",
+    "Inherited from family"
    ],
    "answer": 1,
-   "explain": "Before the 17th Amendment, state legislatures chose U.S. senators, as the original Constitution required."
+   "explain": "Most states elect at least some of their judges, while federal judges are appointed for life."
   },
   {
    "id": "ej-0040",
@@ -957,24 +954,23 @@
   },
   {
    "id": "ej-0046",
-   "period": 8,
+   "period": 9,
    "themes": [
-    "politics-power",
-    "identity"
+    "politics-power"
    ],
    "stops": [
     "supreme-court"
    ],
    "difficulty": 1,
-   "q": "Gideon v. Wainwright (1963) ruled that a poor person charged with a serious crime must be given what?",
+   "q": "How do most cases reach the U.S. Supreme Court?",
    "options": [
-    "A lawyer, free of charge",
-    "A trial in a federal court",
-    "A jury of their neighbors",
-    "Release on bail"
+    "On appeal from lower courts",
+    "Straight from police arrests",
+    "By request of the president",
+    "Through a vote of Congress"
    ],
    "answer": 0,
-   "explain": "Clarence Earl Gideon wrote his appeal in pencil from a Florida prison. The Court ruled 9 to 0 in his favor."
+   "explain": "Losing parties ask the Court to review lower-court rulings. It accepts only a small share, often around 60 cases a year."
   },
   {
    "id": "ej-0047",
@@ -1204,23 +1200,24 @@
   },
   {
    "id": "ej-0058",
-   "period": 8,
+   "period": 9,
    "themes": [
     "politics-power"
    ],
    "stops": [
-    "white-house"
+    "house-floor",
+    "senate-floor"
    ],
    "difficulty": 1,
-   "q": "Who has the right to vote in federal elections?",
+   "q": "When a committee of Congress questions witnesses in public to gather facts, what is that meeting called?",
    "options": [
-    "Citizens age 18 and older",
-    "Anyone living in the country",
-    "Property owners only",
-    "Citizens age 21 and older"
+    "A hearing",
+    "A caucus",
+    "A filibuster",
+    "A recess"
    ],
    "answer": 0,
-   "explain": "The 26th Amendment set the voting age at 18. Only citizens may vote in federal elections."
+   "explain": "Committees hold hearings on bills, on nominees and to investigate problems in government."
   },
   {
    "id": "ej-0059",
@@ -1536,25 +1533,24 @@
   },
   {
    "id": "ej-0074",
-   "period": 3,
+   "period": 4,
    "themes": [
-    "culture-ideas",
-    "politics-power"
+    "politics-power",
+    "work-exchange-technology"
    ],
    "stops": [
-    "library-of-congress",
     "house-floor"
    ],
-   "difficulty": 1,
-   "q": "Which building in Washington houses the Library of Congress's grand Main Reading Room?",
+   "difficulty": 2,
+   "q": "Which House committee writes the nation's tax laws?",
    "options": [
-    "The National Archives Building",
-    "The Capitol",
-    "The Thomas Jefferson Building",
-    "The Smithsonian Castle"
+    "The Rules Committee",
+    "The Judiciary Committee",
+    "The Ways and Means Committee",
+    "The Ethics Committee"
    ],
    "answer": 2,
-   "explain": "The Jefferson Building opened in 1897. Its domed Main Reading Room is one of the most famous rooms in the city."
+   "explain": "Ways and Means, one of the oldest House committees, handles taxes, tariffs and programs like Social Security."
   },
   {
    "id": "ej-0075",
@@ -1729,24 +1725,25 @@
   },
   {
    "id": "ej-0083",
-   "period": 9,
+   "period": 7,
    "themes": [
     "politics-power"
    ],
    "stops": [
     "house-floor",
-    "senate-floor"
+    "senate-floor",
+    "capitol-rotunda"
    ],
    "difficulty": 1,
-   "q": "How long does each numbered Congress last, from one House election to the next?",
+   "q": "Under the 20th Amendment, on what date does each new Congress begin?",
    "options": [
-    "One year",
-    "Four years",
-    "Six years",
-    "Two years"
+    "January 20",
+    "March 4",
+    "July 4",
+    "January 3"
    ],
    "answer": 3,
-   "explain": "Each Congress, such as the 119th Congress that began in 2025, lasts two years, matching House terms."
+   "explain": "Members' terms begin at noon on January 3 of odd-numbered years. Congress meets each year on January 3 unless it sets a different day by law."
   },
   {
    "id": "ej-0084",
@@ -1934,44 +1931,42 @@
    "id": "ej-0093",
    "period": 8,
    "themes": [
-    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "senate-floor",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Which Senate committee holds hearings on a president's Supreme Court nominees?",
+   "options": [
+    "The Finance Committee",
+    "The Rules Committee",
+    "The Judiciary Committee",
+    "The Armed Services Committee"
+   ],
+   "answer": 2,
+   "explain": "After its hearings, the Judiciary Committee votes on the nominee before the full Senate decides."
+  },
+  {
+   "id": "ej-0094",
+   "period": 9,
+   "themes": [
     "politics-power"
    ],
    "stops": [
     "supreme-court"
    ],
-   "difficulty": 1,
-   "q": "Before he joined the Supreme Court, Thurgood Marshall won which landmark school case for the NAACP?",
+   "difficulty": 2,
+   "q": "Under the Supreme Court's 'rule of four,' four justices must agree to do what?",
    "options": [
-    "Plessy v. Ferguson",
-    "Marbury v. Madison",
-    "Brown v. Board of Education",
-    "Miranda v. Arizona"
-   ],
-   "answer": 2,
-   "explain": "Marshall argued Brown before the Court in 1952 and 1953. President Johnson named him a justice in 1967."
-  },
-  {
-   "id": "ej-0094",
-   "period": 8,
-   "themes": [
-    "politics-power",
-    "america-world"
-   ],
-   "stops": [
-    "supreme-court",
-    "national-archives"
-   ],
-   "difficulty": 1,
-   "q": "In 1971, the Supreme Court let newspapers publish which secret government study of the Vietnam War?",
-   "options": [
-    "The Pentagon Papers",
-    "The Warren Report",
-    "The Watergate Tapes",
-    "The Federalist Papers"
+    "Hear a case",
+    "Decide a case",
+    "Remove a judge",
+    "Elect a Chief Justice"
    ],
    "answer": 0,
-   "explain": "In New York Times Co. v. United States, the Court ruled 6 to 3 that the government had not justified stopping publication."
+   "explain": "Only four of the nine justices need to vote to accept a case for review, but a majority is needed to decide it."
   },
   {
    "id": "ej-0095",
@@ -2037,24 +2032,23 @@
   },
   {
    "id": "ej-0098",
-   "period": 3,
+   "period": 9,
    "themes": [
     "politics-power"
    ],
    "stops": [
-    "white-house",
-    "national-archives"
+    "senate-floor"
    ],
    "difficulty": 1,
-   "q": "Where are the exact words of the president's oath of office written?",
+   "q": "Of a state's two senators, the one who has served longer is often called what?",
    "options": [
-    "In the Declaration of Independence",
-    "In the Bill of Rights",
-    "In the Constitution",
-    "In the Federalist Papers"
+    "The majority senator",
+    "The upper senator",
+    "The senior senator",
+    "The chief senator"
    ],
    "answer": 2,
-   "explain": "Article II gives the oath, ending with a promise to 'preserve, protect and defend the Constitution of the United States.'"
+   "explain": "The other is called the junior senator. Both have equal votes and powers."
   },
   {
    "id": "ej-0099",
@@ -2468,22 +2462,23 @@
    "id": "ej-0119",
    "period": 3,
    "themes": [
-    "politics-power"
+    "politics-power",
+    "identity"
    ],
    "stops": [
-    "national-archives",
-    "capitol-rotunda"
+    "supreme-court",
+    "national-archives"
    ],
    "difficulty": 1,
-   "q": "The 1787 compromise that counted enslaved people as three-fifths of a person did so to decide what?",
+   "q": "The Fifth Amendment says the government must pay a fair price when it takes what for public use?",
    "options": [
-    "Voting rights for women",
-    "The location of the capital",
-    "The size of the army",
-    "Representation and taxes"
+    "Military supplies",
+    "Foreign land",
+    "Tax refunds",
+    "Private property"
    ],
    "answer": 3,
-   "explain": "The Three-Fifths Compromise increased the House seats of slave states. The 14th Amendment later ended it."
+   "explain": "The takings clause says private property shall not be taken for public use 'without just compensation.'"
   },
   {
    "id": "ej-0120",
@@ -2595,19 +2590,18 @@
     "politics-power"
    ],
    "stops": [
-    "house-floor",
-    "senate-floor"
+    "house-floor"
    ],
    "difficulty": 1,
-   "q": "The House and Senate together make up which branch of government?",
+   "q": "How many votes does a bill usually need to pass the House of Representatives?",
    "options": [
-    "The executive branch",
-    "The judicial branch",
-    "The administrative branch",
-    "The legislative branch"
+    "Two-thirds",
+    "Three-fourths",
+    "Sixty percent",
+    "A simple majority"
    ],
    "answer": 3,
-   "explain": "Article I of the Constitution puts 'all legislative powers' in Congress."
+   "explain": "A bill passes the House with a majority of the members voting, as long as a quorum is present."
   },
   {
    "id": "ej-0126",
@@ -2653,24 +2647,23 @@
   },
   {
    "id": "ej-0128",
-   "period": 3,
+   "period": 7,
    "themes": [
-    "politics-power"
+    "culture-ideas"
    ],
    "stops": [
-    "national-archives",
-    "house-floor"
+    "senate-floor"
    ],
    "difficulty": 1,
-   "q": "What do we call the official count of the population taken every ten years?",
+   "q": "Which 1939 film shows a young senator holding the floor in a marathon filibuster?",
    "options": [
-    "The election",
-    "The audit",
-    "The census",
-    "The registry"
+    "Citizen Kane",
+    "Gone with the Wind",
+    "Mr. Smith Goes to Washington",
+    "The Grapes of Wrath"
    ],
    "answer": 2,
-   "explain": "The first census, in 1790, counted about 3.9 million people."
+   "explain": "James Stewart played Jefferson Smith, who talks for about a day straight to block a corrupt bill."
   },
   {
    "id": "ej-0129",
