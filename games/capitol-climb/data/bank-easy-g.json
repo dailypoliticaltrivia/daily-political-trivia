@@ -105,46 +105,45 @@
   },
   {
    "id": "eg-0006",
-   "period": 1,
+   "period": 2,
    "themes": [
-    "america-world"
-   ],
-   "stops": [
-    "library-of-congress",
-    "smithsonian-american-history"
-   ],
-   "difficulty": 1,
-   "q": "New York's Verrazzano-Narrows Bridge honors an explorer who sailed into New York Harbor in 1524 for which country?",
-   "options": [
-    "Spain",
-    "England",
-    "The Netherlands",
-    "France"
-   ],
-   "answer": 3,
-   "explain": "Giovanni da Verrazzano, an Italian sailing for King Francis I of France, explored the Atlantic coast in 1524."
-  },
-  {
-   "id": "eg-0007",
-   "period": 1,
-   "themes": [
-    "america-world",
+    "peopling",
     "environment-geography"
    ],
    "stops": [
-    "capitol-rotunda",
-    "library-of-congress"
+    "smithsonian-american-history"
    ],
    "difficulty": 1,
-   "q": "A painting in the Capitol Rotunda shows which Spanish explorer reaching the Mississippi River in 1541?",
+   "q": "Jamestown was built on a river that flows into which large bay?",
    "options": [
-    "Hernando de Soto",
-    "Hernan Cortes",
-    "Francisco Pizarro",
-    "Juan Ponce de Leon"
+    "Cape Cod Bay",
+    "Delaware Bay",
+    "Hudson Bay",
+    "The Chesapeake Bay"
+   ],
+   "answer": 3,
+   "explain": "The James River flows into the Chesapeake Bay, and the region around it is still called the Chesapeake."
+  },
+  {
+   "id": "eg-0007",
+   "period": 2,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In the 1700s, wealthy colonial men often wore what on their heads to look fashionable?",
+   "options": [
+    "Powdered wigs",
+    "Feathered helmets",
+    "Fur turbans",
+    "Straw sombreros"
    ],
    "answer": 0,
-   "explain": "Hernando de Soto's expedition crossed the Southeast and reached the Mississippi in 1541; he died beside it in 1542."
+   "explain": "Wigs were in style in Britain and its colonies; many were dusted with white powder."
   },
   {
    "id": "eg-0008",
@@ -232,25 +231,24 @@
   },
   {
    "id": "eg-0012",
-   "period": 1,
+   "period": 2,
    "themes": [
-    "environment-geography",
-    "work-exchange-technology"
+    "culture-ideas",
+    "identity"
    ],
    "stops": [
-    "smithsonian-african-american-history",
     "smithsonian-american-history"
    ],
    "difficulty": 1,
-   "q": "Which crop, brought by Europeans, became the main plantation crop of the Caribbean islands?",
+   "q": "What is the three-cornered hat worn by many colonial men called?",
    "options": [
-    "Sugarcane",
-    "Corn",
-    "Potatoes",
-    "Tobacco"
+    "A tricorn",
+    "A bowler",
+    "A top hat",
+    "A fedora"
    ],
    "answer": 0,
-   "explain": "Sugarcane came from Asia by way of Europe, and Caribbean sugar plantations relied on enslaved African labor."
+   "explain": "The tricorn's brim was turned up on three sides, and it was common in the 1700s."
   },
   {
    "id": "eg-0013",
@@ -296,24 +294,24 @@
   },
   {
    "id": "eg-0015",
-   "period": 1,
+   "period": 2,
    "themes": [
-    "identity",
-    "america-world"
+    "culture-ideas",
+    "work-exchange-technology"
    ],
    "stops": [
-    "smithsonian-american-indian"
+    "library-of-congress"
    ],
    "difficulty": 1,
-   "q": "Who was the Aztec emperor when Hernan Cortes arrived in 1519?",
+   "q": "Colonists wrote with quill pens made from what?",
    "options": [
-    "Atahualpa",
-    "Moctezuma II",
-    "Pachacuti",
-    "Tecumseh"
+    "Reeds from rivers",
+    "Bird feathers",
+    "Carved bone",
+    "Thin iron rods"
    ],
    "answer": 1,
-   "explain": "Moctezuma II welcomed Cortes into Tenochtitlan, was taken captive and died in 1520."
+   "explain": "Quills were usually goose feathers, cut to a point and dipped in ink."
   },
   {
    "id": "eg-0016",
@@ -547,24 +545,24 @@
   },
   {
    "id": "eg-0027",
-   "period": 1,
+   "period": 2,
    "themes": [
-    "work-exchange-technology",
-    "america-world"
+    "identity",
+    "culture-ideas"
    ],
    "stops": [
-    "library-of-congress"
+    "smithsonian-american-history"
    ],
    "difficulty": 1,
-   "q": "What was the small, fast sailing ship used by Portuguese and Spanish explorers called?",
+   "q": "Besides serving food and drink, colonial taverns often doubled as what?",
    "options": [
-    "The galley",
-    "The canoe",
-    "The caravel",
-    "The steamship"
+    "Schools and libraries",
+    "Churches and chapels",
+    "Inns and public meeting places",
+    "Jails and courthouses"
    ],
    "answer": 2,
-   "explain": "Caravels were light ships with triangular sails that could sail closer to the wind; the Nina and Pinta were caravels."
+   "explain": "Travelers slept in taverns, and townspeople met there to read newspapers and talk politics."
   },
   {
    "id": "eg-0028",
@@ -1356,22 +1354,21 @@
    "id": "eg-0066",
    "period": 2,
    "themes": [
-    "work-exchange-technology",
-    "identity"
+    "culture-ideas"
    ],
    "stops": [
-    "smithsonian-african-american-history"
+    "smithsonian-american-history"
    ],
    "difficulty": 1,
-   "q": "South Carolina planters grew which crop in flooded fields, relying on the skills of enslaved West Africans?",
+   "q": "In colonial towns, who walked the streets calling out news and announcements?",
    "options": [
-    "Rice",
-    "Cotton",
-    "Wheat",
-    "Tobacco"
+    "The town crier",
+    "The sheriff",
+    "The minister",
+    "The tax collector"
    ],
    "answer": 0,
-   "explain": "Many enslaved people came from West African rice-growing regions, and their knowledge built the rice economy."
+   "explain": "Town criers rang a bell, shouted 'Oyez!' and read out news, laws and notices."
   },
   {
    "id": "eg-0067",
@@ -1526,21 +1523,21 @@
    "id": "eg-0074",
    "period": 2,
    "themes": [
-    "peopling"
+    "work-exchange-technology"
    ],
    "stops": [
-    "smithsonian-african-american-history"
+    "smithsonian-american-history"
    ],
    "difficulty": 1,
-   "q": "Most enslaved Africans carried across the Atlantic were taken to which region?",
+   "q": "Colonists used a churn to make what?",
    "options": [
-    "The New England colonies",
-    "Brazil and the Caribbean",
-    "The Middle Colonies",
-    "Canada"
+    "Bread",
+    "Butter",
+    "Candles",
+    "Soap"
    ],
    "answer": 1,
-   "explain": "Only about 4 percent of enslaved Africans were brought to mainland North America; most went to Brazil and the Caribbean."
+   "explain": "Cream was beaten in the churn until it turned into butter and buttermilk."
   },
   {
    "id": "eg-0075",
@@ -1567,22 +1564,22 @@
    "id": "eg-0076",
    "period": 2,
    "themes": [
-    "identity",
-    "politics-power"
+    "work-exchange-technology",
+    "environment-geography"
    ],
    "stops": [
-    "smithsonian-african-american-history"
+    "smithsonian-american-history"
    ],
    "difficulty": 1,
-   "q": "The 1739 Stono Rebellion, the largest uprising of enslaved people in Britain's mainland colonies, took place in which colony?",
+   "q": "Without refrigerators, how did colonists often keep meat from spoiling?",
    "options": [
-    "South Carolina",
-    "Massachusetts",
-    "Pennsylvania",
-    "New York"
+    "By salting or smoking it",
+    "By painting it with wax",
+    "By soaking it in milk",
+    "By storing it in the attic"
    ],
    "answer": 0,
-   "explain": "About 20 to 100 enslaved people marched south toward Spanish Florida, where they had been promised freedom."
+   "explain": "Salt and smoke dried out meat and kept bacteria away for months."
   },
   {
    "id": "eg-0077",
@@ -1916,22 +1913,21 @@
    "id": "eg-0093",
    "period": 2,
    "themes": [
-    "work-exchange-technology",
-    "america-world"
+    "work-exchange-technology"
    ],
    "stops": [
-    "treasury"
+    "smithsonian-american-history"
    ],
    "difficulty": 1,
-   "q": "What is the idea that colonies exist to make the mother country richer called?",
+   "q": "A colonial gristmill was used to do what?",
    "options": [
-    "Mercantilism",
-    "Socialism",
-    "Capitalism",
-    "Feudalism"
+    "Grind grain into flour",
+    "Saw logs into boards",
+    "Spin wool into yarn",
+    "Press apples into cider"
    ],
    "answer": 0,
-   "explain": "Under mercantilism, colonies supplied raw materials and bought finished goods from the mother country."
+   "explain": "Water wheels usually turned the heavy millstones that ground corn and wheat."
   },
   {
    "id": "eg-0094",
@@ -2121,7 +2117,7 @@
   },
   {
    "id": "eg-0103",
-   "period": 2,
+   "period": 1,
    "themes": [
     "work-exchange-technology",
     "identity"
@@ -2130,15 +2126,15 @@
     "smithsonian-american-indian"
    ],
    "difficulty": 1,
-   "q": "Navajo weavers became famous for blankets and rugs made from the wool of which animal brought by the Spanish?",
+   "q": "How was a dugout canoe made?",
    "options": [
-    "Sheep",
-    "Bison",
-    "Llamas",
-    "Goats"
+    "By hollowing out a tree trunk",
+    "By stretching hides over a frame",
+    "By tying reeds into bundles",
+    "By sewing birch bark to a frame"
    ],
    "answer": 0,
-   "explain": "The Navajo began raising Spanish sheep in the 1600s and became master weavers."
+   "explain": "Native peoples burned and scraped out a large log, which made a sturdy boat."
   },
   {
    "id": "eg-0104",
@@ -2537,22 +2533,22 @@
    "id": "eg-0123",
    "period": 2,
    "themes": [
-    "politics-power",
-    "america-world"
+    "identity",
+    "environment-geography"
    ],
    "stops": [
-    "library-of-congress"
+    "smithsonian-american-indian"
    ],
    "difficulty": 1,
-   "q": "Which country ruled the 13 colonies before independence?",
+   "q": "Before their forced removal, the Cherokee homeland was mainly in which region?",
    "options": [
-    "France",
-    "Spain",
-    "Great Britain",
-    "The Netherlands"
+    "The Great Plains",
+    "The Pacific coast",
+    "The southern Appalachian Mountains",
+    "The Great Lakes"
    ],
    "answer": 2,
-   "explain": "The colonies were part of the British Empire until the Revolution."
+   "explain": "The Cherokee lived in parts of present-day Georgia, Tennessee and the Carolinas."
   },
   {
    "id": "eg-0124",
@@ -2723,24 +2719,24 @@
   },
   {
    "id": "eg-0132",
-   "period": 1,
+   "period": 2,
    "themes": [
-    "america-world",
-    "peopling"
+    "identity",
+    "environment-geography"
    ],
    "stops": [
-    "library-of-congress"
+    "smithsonian-american-indian"
    ],
    "difficulty": 1,
-   "q": "San Juan, founded by the Spanish in 1521, is the capital of which island?",
+   "q": "The Seminole people formed in the 1700s in which present-day state?",
    "options": [
-    "Cuba",
-    "Puerto Rico",
-    "Jamaica",
-    "Hispaniola"
+    "Maine",
+    "Florida",
+    "Oregon",
+    "Montana"
    ],
    "answer": 1,
-   "explain": "Juan Ponce de Leon led the Spanish colonization of Puerto Rico before he explored Florida."
+   "explain": "Creek and other peoples moved into Spanish Florida in the 1700s, and escaped enslaved Africans joined some communities."
   },
   {
    "id": "eg-0133",
@@ -3136,24 +3132,24 @@
   },
   {
    "id": "eg-0152",
-   "period": 1,
+   "period": 2,
    "themes": [
-    "identity",
     "culture-ideas"
    ],
    "stops": [
-    "smithsonian-american-indian"
+    "library-of-congress",
+    "smithsonian-american-history"
    ],
    "difficulty": 1,
-   "q": "The Olmec, Maya and Aztec played ball games using balls made of what?",
+   "q": "Because paper was costly, colonial schoolchildren often practiced writing on what?",
    "options": [
-    "Leather",
-    "Wood",
-    "Rubber",
-    "Stone"
+    "Tree bark",
+    "Clay tablets",
+    "A slate",
+    "Linen cloth"
    ],
    "answer": 2,
-   "explain": "Mesoamericans made rubber from the sap of rubber trees thousands of years before Europeans knew of it."
+   "explain": "Children wrote on small slate boards with slate pencils, then wiped them clean to use again."
   },
   {
    "id": "eg-0153",
