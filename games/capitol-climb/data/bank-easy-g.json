@@ -1,0 +1,3181 @@
+{
+ "bank": "easy-g",
+ "questions": [
+  {
+   "id": "eg-0001",
+   "period": 1,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Which of Columbus's three ships was his flagship, wrecked off Hispaniola on Christmas 1492?",
+   "options": [
+    "The Nina",
+    "The Pinta",
+    "The Santa Maria",
+    "The Mayflower"
+   ],
+   "answer": 2,
+   "explain": "The Santa Maria ran aground on Christmas Day 1492, and its timbers were used to build a small fort."
+  },
+  {
+   "id": "eg-0002",
+   "period": 1,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Portuguese explorer Vasco da Gama reached India in 1498 by sailing around which continent?",
+   "options": [
+    "Africa",
+    "South America",
+    "Australia",
+    "Antarctica"
+   ],
+   "answer": 0,
+   "explain": "Da Gama rounded the southern tip of Africa and opened a sea route from Europe to India."
+  },
+  {
+   "id": "eg-0003",
+   "period": 1,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Prince Henry the Navigator sponsored voyages of exploration for which country in the 1400s?",
+   "options": [
+    "Spain",
+    "England",
+    "France",
+    "Portugal"
+   ],
+   "answer": 3,
+   "explain": "Prince Henry backed Portuguese voyages down the west coast of Africa in the early and mid-1400s."
+  },
+  {
+   "id": "eg-0004",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which ocean did Ferdinand Magellan name for its calm waters?",
+   "options": [
+    "The Atlantic",
+    "The Pacific",
+    "The Indian",
+    "The Arctic"
+   ],
+   "answer": 1,
+   "explain": "After a stormy passage around South America in 1520, Magellan called the calm sea 'Mar Pacifico,' the peaceful sea."
+  },
+  {
+   "id": "eg-0005",
+   "period": 1,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Italian navigator John Cabot explored the coast of North America, probably Newfoundland, in 1497 for which country?",
+   "options": [
+    "Spain",
+    "England",
+    "France",
+    "Portugal"
+   ],
+   "answer": 1,
+   "explain": "King Henry VII sponsored Cabot, and England later based its North American claims on his voyage."
+  },
+  {
+   "id": "eg-0006",
+   "period": 1,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "New York's Verrazzano-Narrows Bridge honors an explorer who sailed into New York Harbor in 1524 for which country?",
+   "options": [
+    "Spain",
+    "England",
+    "The Netherlands",
+    "France"
+   ],
+   "answer": 3,
+   "explain": "Giovanni da Verrazzano, an Italian sailing for King Francis I of France, explored the Atlantic coast in 1524."
+  },
+  {
+   "id": "eg-0007",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "capitol-rotunda",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "A painting in the Capitol Rotunda shows which Spanish explorer reaching the Mississippi River in 1541?",
+   "options": [
+    "Hernando de Soto",
+    "Hernan Cortes",
+    "Francisco Pizarro",
+    "Juan Ponce de Leon"
+   ],
+   "answer": 0,
+   "explain": "Hernando de Soto's expedition crossed the Southeast and reached the Mississippi in 1541; he died beside it in 1542."
+  },
+  {
+   "id": "eg-0008",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Juan Ponce de Leon named Florida in 1513. The name comes from Spanish words linked to what?",
+   "options": [
+    "Gold",
+    "Sunshine",
+    "Flowers",
+    "Oranges"
+   ],
+   "answer": 2,
+   "explain": "He arrived during the Easter season, called Pascua Florida, the 'flowery Easter,' and saw a land of flowers."
+  },
+  {
+   "id": "eg-0009",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "The legend of El Dorado that drew Spanish explorers told of a place rich in what?",
+   "options": [
+    "Spices",
+    "Fresh water",
+    "Fertile soil",
+    "Gold"
+   ],
+   "answer": 3,
+   "explain": "El Dorado, 'the golden one,' began as a story about a ruler covered in gold dust and grew into a lost city of gold."
+  },
+  {
+   "id": "eg-0010",
+   "period": 1,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which food, now central to Italian cooking, came originally from the Americas?",
+   "options": [
+    "Wheat",
+    "The tomato",
+    "The olive",
+    "Garlic"
+   ],
+   "answer": 1,
+   "explain": "Tomatoes were first grown in Mexico and Central America and reached Europe after 1492."
+  },
+  {
+   "id": "eg-0011",
+   "period": 1,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which grain did Europeans bring to the Americas in the Columbian Exchange?",
+   "options": [
+    "Corn",
+    "Wild rice",
+    "Wheat",
+    "Quinoa"
+   ],
+   "answer": 2,
+   "explain": "Wheat came from the Eastern Hemisphere; corn, wild rice and quinoa were all native to the Americas."
+  },
+  {
+   "id": "eg-0012",
+   "period": 1,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which crop, brought by Europeans, became the main plantation crop of the Caribbean islands?",
+   "options": [
+    "Sugarcane",
+    "Corn",
+    "Potatoes",
+    "Tobacco"
+   ],
+   "answer": 0,
+   "explain": "Sugarcane came from Asia by way of Europe, and Caribbean sugar plantations relied on enslaved African labor."
+  },
+  {
+   "id": "eg-0013",
+   "period": 1,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Which Native people did Columbus meet on the Caribbean islands in 1492?",
+   "options": [
+    "The Taino",
+    "The Aztec",
+    "The Inca",
+    "The Iroquois"
+   ],
+   "answer": 0,
+   "explain": "The Taino lived on islands such as Hispaniola, Cuba and Puerto Rico; their numbers fell sharply under Spanish rule."
+  },
+  {
+   "id": "eg-0014",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "The island of Hispaniola, site of Columbus's first settlements, is shared today by Haiti and which country?",
+   "options": [
+    "Cuba",
+    "Jamaica",
+    "The Dominican Republic",
+    "Puerto Rico"
+   ],
+   "answer": 2,
+   "explain": "Columbus founded early Spanish settlements on Hispaniola, now divided between Haiti and the Dominican Republic."
+  },
+  {
+   "id": "eg-0015",
+   "period": 1,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Who was the Aztec emperor when Hernan Cortes arrived in 1519?",
+   "options": [
+    "Atahualpa",
+    "Moctezuma II",
+    "Pachacuti",
+    "Tecumseh"
+   ],
+   "answer": 1,
+   "explain": "Moctezuma II welcomed Cortes into Tenochtitlan, was taken captive and died in 1520."
+  },
+  {
+   "id": "eg-0016",
+   "period": 1,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Which ancient American civilization developed glyph writing and an advanced calendar?",
+   "options": [
+    "The Inuit",
+    "The Iroquois",
+    "The Taino",
+    "The Maya"
+   ],
+   "answer": 3,
+   "explain": "The Maya created the most complete writing system in the Americas and tracked time with detailed calendars."
+  },
+  {
+   "id": "eg-0017",
+   "period": 1,
+   "themes": [
+    "identity",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "The Inca built a huge network of what across the Andes Mountains?",
+   "options": [
+    "Canals",
+    "Railways",
+    "Roads",
+    "Castles"
+   ],
+   "answer": 2,
+   "explain": "The Inca road system stretched about 25,000 miles, with runners carrying messages along it."
+  },
+  {
+   "id": "eg-0018",
+   "period": 1,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Before 1492, about how many languages were spoken by Native peoples of North America?",
+   "options": [
+    "Hundreds",
+    "One",
+    "About five",
+    "About a dozen"
+   ],
+   "answer": 0,
+   "explain": "Native North Americans spoke hundreds of languages from many different language families."
+  },
+  {
+   "id": "eg-0019",
+   "period": 1,
+   "themes": [
+    "identity",
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Inuit hunters used small covered boats, paddled by one person, called what?",
+   "options": [
+    "Rafts",
+    "Dugouts",
+    "Rowboats",
+    "Kayaks"
+   ],
+   "answer": 3,
+   "explain": "Kayaks were made of sealskin stretched over a wood or bone frame, and the design is still used today."
+  },
+  {
+   "id": "eg-0020",
+   "period": 1,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which English word came from a Native American language?",
+   "options": [
+    "Kangaroo",
+    "Raccoon",
+    "Bungalow",
+    "Safari"
+   ],
+   "answer": 1,
+   "explain": "Raccoon comes from a Powhatan word; moccasin, skunk and squash also come from Algonquian languages."
+  },
+  {
+   "id": "eg-0021",
+   "period": 1,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "The name Mississippi comes from an Ojibwe word meaning what?",
+   "options": [
+    "Muddy water",
+    "Great river",
+    "Many islands",
+    "Long valley"
+   ],
+   "answer": 1,
+   "explain": "The name comes from the Ojibwe words for 'great river.'"
+  },
+  {
+   "id": "eg-0022",
+   "period": 1,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "L'Anse aux Meadows, the only confirmed Norse site in North America outside Greenland, is in which present-day country?",
+   "options": [
+    "The United States",
+    "Norway",
+    "Iceland",
+    "Canada"
+   ],
+   "answer": 3,
+   "explain": "The Norse site at the northern tip of Newfoundland dates to about the year 1000."
+  },
+  {
+   "id": "eg-0023",
+   "period": 1,
+   "themes": [
+    "culture-ideas",
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "A common myth says Columbus set out to prove what, though educated Europeans already knew it?",
+   "options": [
+    "That the Earth is round",
+    "That the Earth orbits the sun",
+    "That Africa could be sailed around",
+    "That the oceans were salty"
+   ],
+   "answer": 0,
+   "explain": "Educated Europeans had known the Earth was round since ancient Greece; the dispute was about how far west Asia lay."
+  },
+  {
+   "id": "eg-0024",
+   "period": 1,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Until his death in 1506, Columbus insisted that the lands he reached were part of which continent?",
+   "options": [
+    "Africa",
+    "Europe",
+    "Asia",
+    "Australia"
+   ],
+   "answer": 2,
+   "explain": "Columbus never accepted that he had found a new continent and died believing he had reached Asia."
+  },
+  {
+   "id": "eg-0025",
+   "period": 1,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Which English king broke with the Pope and created the Church of England in the 1530s?",
+   "options": [
+    "James I",
+    "Charles I",
+    "Edward I",
+    "Henry VIII"
+   ],
+   "answer": 3,
+   "explain": "Henry VIII broke from the Catholic Church in the 1530s, partly so he could end his first marriage."
+  },
+  {
+   "id": "eg-0026",
+   "period": 1,
+   "themes": [
+    "work-exchange-technology",
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which invention of the mid-1400s helped spread news of Columbus's voyages across Europe?",
+   "options": [
+    "The telegraph",
+    "The printing press",
+    "The steam engine",
+    "The telescope"
+   ],
+   "answer": 1,
+   "explain": "Johannes Gutenberg's printing press let Columbus's letter about his voyage be printed in many cities in 1493."
+  },
+  {
+   "id": "eg-0027",
+   "period": 1,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "What was the small, fast sailing ship used by Portuguese and Spanish explorers called?",
+   "options": [
+    "The galley",
+    "The canoe",
+    "The caravel",
+    "The steamship"
+   ],
+   "answer": 2,
+   "explain": "Caravels were light ships with triangular sails that could sail closer to the wind; the Nina and Pinta were caravels."
+  },
+  {
+   "id": "eg-0028",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Sailors on long ocean voyages often got scurvy because their diet lacked what?",
+   "options": [
+    "Vitamin C",
+    "Salt",
+    "Protein",
+    "Fresh water"
+   ],
+   "answer": 0,
+   "explain": "Scurvy comes from a lack of vitamin C, found in fresh fruits and vegetables like lemons and limes."
+  },
+  {
+   "id": "eg-0029",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Before sea routes, silks and spices from Asia reached Europe mostly over land routes known as what?",
+   "options": [
+    "The Silk Road",
+    "The Oregon Trail",
+    "The King's Highway",
+    "The Appian Way"
+   ],
+   "answer": 0,
+   "explain": "The Silk Road was a web of trade routes across Central Asia linking China with the Mediterranean."
+  },
+  {
+   "id": "eg-0030",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which Venetian traveler's book about China inspired later explorers, including Columbus?",
+   "options": [
+    "Amerigo Vespucci",
+    "Leif Erikson",
+    "Marco Polo",
+    "Galileo Galilei"
+   ],
+   "answer": 2,
+   "explain": "Marco Polo described the riches of China in the late 1200s, and Columbus owned a copy of his book."
+  },
+  {
+   "id": "eg-0031",
+   "period": 1,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Which Spanish priest became famous for protesting the cruel treatment of Native peoples in the 1500s?",
+   "options": [
+    "Junipero Serra",
+    "Bartolome de las Casas",
+    "Hernan Cortes",
+    "Ignatius of Loyola"
+   ],
+   "answer": 1,
+   "explain": "Bartolome de las Casas, once a colonist himself, spent decades condemning Spanish abuse of Native peoples."
+  },
+  {
+   "id": "eg-0032",
+   "period": 2,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Jamestown and the James River were named for which English king?",
+   "options": [
+    "Henry VIII",
+    "Charles I",
+    "George I",
+    "James I"
+   ],
+   "answer": 3,
+   "explain": "King James I granted the Virginia Company its charter in 1606."
+  },
+  {
+   "id": "eg-0033",
+   "period": 2,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Jamestown's terrible winter of 1609-1610, when most of the colonists died, is known by what name?",
+   "options": [
+    "The Long Winter",
+    "The Lost Year",
+    "The Starving Time",
+    "The Great Frost"
+   ],
+   "answer": 2,
+   "explain": "During the Starving Time, Jamestown's population fell from about 500 to about 60."
+  },
+  {
+   "id": "eg-0034",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Many of Jamestown's first settlers hoped mainly to find what?",
+   "options": [
+    "Gold",
+    "Religious freedom",
+    "Farmland for families",
+    "Furs for hats"
+   ],
+   "answer": 0,
+   "explain": "The Virginia Company hoped for gold and quick profits, and many early colonists searched for gold rather than farming."
+  },
+  {
+   "id": "eg-0035",
+   "period": 2,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The first group of Jamestown settlers in 1607 was made up entirely of whom?",
+   "options": [
+    "Families with children",
+    "Women and girls",
+    "Soldiers' wives",
+    "Men and boys"
+   ],
+   "answer": 3,
+   "explain": "About 104 men and boys arrived in 1607; the first English women came in 1608."
+  },
+  {
+   "id": "eg-0036",
+   "period": 2,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Nathaniel Bacon led an armed rebellion in 1676 in which colony?",
+   "options": [
+    "Massachusetts",
+    "Virginia",
+    "New York",
+    "Pennsylvania"
+   ],
+   "answer": 1,
+   "explain": "Bacon's Rebellion pitted frontier settlers against Governor William Berkeley, and rebels burned Jamestown."
+  },
+  {
+   "id": "eg-0037",
+   "period": 2,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Pocahontas's father, Wahunsenacah, was the paramount chief better known by what name?",
+   "options": [
+    "Massasoit",
+    "Powhatan",
+    "Metacom",
+    "Opechancanough"
+   ],
+   "answer": 1,
+   "explain": "Powhatan led a confederacy of about 30 Algonquian peoples in eastern Virginia."
+  },
+  {
+   "id": "eg-0038",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1620, the Mayflower first anchored off which cape before the Pilgrims settled at Plymouth?",
+   "options": [
+    "Cape Hatteras",
+    "Cape May",
+    "Cape Canaveral",
+    "Cape Cod"
+   ],
+   "answer": 3,
+   "explain": "The Mayflower anchored at the tip of Cape Cod, near present-day Provincetown, in November 1620."
+  },
+  {
+   "id": "eg-0039",
+   "period": 2,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "About how many passengers sailed on the Mayflower in 1620?",
+   "options": [
+    "About 100",
+    "About 10",
+    "About 1,000",
+    "About 10,000"
+   ],
+   "answer": 0,
+   "explain": "The Mayflower carried 102 passengers, plus a crew of about 30."
+  },
+  {
+   "id": "eg-0040",
+   "period": 2,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "About what share of the Pilgrims died in their first winter at Plymouth?",
+   "options": [
+    "Almost none",
+    "About one in ten",
+    "About half",
+    "Nearly all"
+   ],
+   "answer": 2,
+   "explain": "Disease, cold and poor food killed about half of the Mayflower's passengers in the winter of 1620-1621."
+  },
+  {
+   "id": "eg-0041",
+   "period": 2,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Who served as governor of Plymouth Colony for most of its first 35 years and wrote its history?",
+   "options": [
+    "John Winthrop",
+    "Miles Standish",
+    "John Smith",
+    "William Bradford"
+   ],
+   "answer": 3,
+   "explain": "William Bradford was elected governor about 30 times and wrote the history Of Plymouth Plantation."
+  },
+  {
+   "id": "eg-0042",
+   "period": 2,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "John Winthrop led the 1630 Puritan fleet and served many terms as governor of which colony?",
+   "options": [
+    "Plymouth",
+    "Massachusetts Bay",
+    "Rhode Island",
+    "Virginia"
+   ],
+   "answer": 1,
+   "explain": "Winthrop led the Puritan fleet to Massachusetts Bay in 1630 and served as governor for many terms."
+  },
+  {
+   "id": "eg-0043",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Why did Massachusetts Puritans want all children to learn to read?",
+   "options": [
+    "So they could become lawyers",
+    "So they could vote in elections",
+    "So they could read the Bible",
+    "So they could trade with England"
+   ],
+   "answer": 2,
+   "explain": "Puritans believed everyone should read Scripture, and a 1647 law required towns to set up schools."
+  },
+  {
+   "id": "eg-0044",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Colonial children learned their letters from a paddle-shaped board covered with a clear sheet of horn. What was it called?",
+   "options": [
+    "A hornbook",
+    "A slate",
+    "A primer",
+    "A copybook"
+   ],
+   "answer": 0,
+   "explain": "A hornbook held a printed alphabet and prayer under a thin, clear layer of animal horn."
+  },
+  {
+   "id": "eg-0045",
+   "period": 2,
+   "themes": [
+    "culture-ideas",
+    "politics-power"
+   ],
+   "stops": [
+    "supreme-court",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Colonists who broke minor laws might be locked by the ankles in a wooden frame in public. What was it called?",
+   "options": [
+    "The stocks",
+    "The gallows",
+    "The dunking stool",
+    "The whipping post"
+   ],
+   "answer": 0,
+   "explain": "The stocks held a person's feet, and the pillory held head and hands, to shame lawbreakers."
+  },
+  {
+   "id": "eg-0046",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "From 1659 to 1681, Massachusetts Puritans fined people for celebrating which holiday?",
+   "options": [
+    "Easter",
+    "Thanksgiving",
+    "Christmas",
+    "New Year's Day"
+   ],
+   "answer": 2,
+   "explain": "Puritans saw Christmas celebrations as unbiblical and rowdy, so Massachusetts banned them for over 20 years."
+  },
+  {
+   "id": "eg-0047",
+   "period": 2,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "national-cathedral",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Which woman was banished from Massachusetts in 1638 for leading religious meetings that challenged Puritan ministers?",
+   "options": [
+    "Pocahontas",
+    "Anne Hutchinson",
+    "Martha Washington",
+    "Betsy Ross"
+   ],
+   "answer": 1,
+   "explain": "Anne Hutchinson was tried and banished, and she helped found a settlement in what became Rhode Island."
+  },
+  {
+   "id": "eg-0048",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "King Philip's War of 1675-1676 was fought between New England colonists and Native nations led by whom?",
+   "options": [
+    "Squanto",
+    "Powhatan",
+    "Pocahontas",
+    "Metacom"
+   ],
+   "answer": 3,
+   "explain": "Metacom, a Wampanoag leader called King Philip by the English, led the war, one of the deadliest in colonial history."
+  },
+  {
+   "id": "eg-0049",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Founded in 1635, Boston Latin School is the oldest what in America?",
+   "options": [
+    "College",
+    "Library",
+    "Public school",
+    "Newspaper"
+   ],
+   "answer": 2,
+   "explain": "Boston Latin School opened in 1635, a year before Harvard was founded."
+  },
+  {
+   "id": "eg-0050",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Printed in Massachusetts in 1640, the Bay Psalm Book is famous as the first what?",
+   "options": [
+    "Book printed in British North America",
+    "Dictionary of Native languages",
+    "Newspaper in the colonies",
+    "History of the Pilgrims"
+   ],
+   "answer": 0,
+   "explain": "The Bay Psalm Book was printed in Cambridge, and one of the few surviving copies sold for $14.2 million in 2013."
+  },
+  {
+   "id": "eg-0051",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Nantucket Island in Massachusetts became famous in the 1700s for which industry?",
+   "options": [
+    "Silver mining",
+    "Tobacco farming",
+    "Shipwrecking",
+    "Whaling"
+   ],
+   "answer": 3,
+   "explain": "Nantucket whalers hunted sperm whales for oil used in lamps and candles."
+  },
+  {
+   "id": "eg-0052",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "New England distillers turned molasses from the Caribbean into what?",
+   "options": [
+    "Sugar cubes",
+    "Rum",
+    "Maple syrup",
+    "Gunpowder"
+   ],
+   "answer": 1,
+   "explain": "Rum was a major New England product and part of the Atlantic trade that included the slave trade."
+  },
+  {
+   "id": "eg-0053",
+   "period": 2,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "The Salem witch accusations of 1692 began with the strange behavior of whom?",
+   "options": [
+    "A ship's crew",
+    "A group of young girls",
+    "A traveling preacher",
+    "The town's soldiers"
+   ],
+   "answer": 1,
+   "explain": "Several girls in Salem Village had fits and blamed local women for bewitching them."
+  },
+  {
+   "id": "eg-0054",
+   "period": 2,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "supreme-court",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Tituba, one of the first people accused at Salem in 1692, was what?",
+   "options": [
+    "A Puritan minister",
+    "A judge's wife",
+    "A ship captain",
+    "An enslaved woman"
+   ],
+   "answer": 3,
+   "explain": "Tituba was enslaved in the household of minister Samuel Parris; she confessed under pressure and survived."
+  },
+  {
+   "id": "eg-0055",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Quakers were known for which belief?",
+   "options": [
+    "Refusing to fight in wars",
+    "That only ministers could read the Bible",
+    "That kings ruled by God's will",
+    "That the poor should not vote"
+   ],
+   "answer": 0,
+   "explain": "Quakers believed in peace and the equality of all people, and many refused to serve as soldiers."
+  },
+  {
+   "id": "eg-0056",
+   "period": 2,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "William Penn was known for making peace treaties with which Native people?",
+   "options": [
+    "The Aztec",
+    "The Cherokee",
+    "The Lenape",
+    "The Apache"
+   ],
+   "answer": 2,
+   "explain": "Penn's treaty with the Lenape (Delaware) at Shackamaxon, traditionally dated 1682, became a symbol of fair dealing."
+  },
+  {
+   "id": "eg-0057",
+   "period": 2,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "King Charles II granted William Penn the land for Pennsylvania mainly to repay what?",
+   "options": [
+    "Penn's service in the army",
+    "Taxes Penn had collected",
+    "A loan to the Quakers",
+    "A debt owed to Penn's father"
+   ],
+   "answer": 3,
+   "explain": "The king owed Admiral Sir William Penn a large sum, so he paid it off with a land grant to the admiral's son in 1681."
+  },
+  {
+   "id": "eg-0058",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which one-legged Dutch governor surrendered New Amsterdam to the English in 1664?",
+   "options": [
+    "Henry Hudson",
+    "Peter Stuyvesant",
+    "Peter Minuit",
+    "William Penn"
+   ],
+   "answer": 1,
+   "explain": "Peter Stuyvesant, who had lost a leg in battle, gave up New Amsterdam without a fight."
+  },
+  {
+   "id": "eg-0059",
+   "period": 2,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Wall Street in New York City takes its name from what?",
+   "options": [
+    "A rich merchant named Wall",
+    "A wall of the first bank",
+    "A wall the Dutch built for defense",
+    "A sea wall against floods"
+   ],
+   "answer": 2,
+   "explain": "The Dutch built a wooden wall across lower Manhattan in the 1650s; the street along it became Wall Street."
+  },
+  {
+   "id": "eg-0060",
+   "period": 2,
+   "themes": [
+    "culture-ideas",
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which everyday American word comes from the Dutch settlers of New Netherland?",
+   "options": [
+    "Cookie",
+    "Pizza",
+    "Canoe",
+    "Ranch"
+   ],
+   "answer": 0,
+   "explain": "Cookie comes from the Dutch word koekje, meaning little cake; boss and stoop also come from Dutch."
+  },
+  {
+   "id": "eg-0061",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The New York neighborhoods of Brooklyn and Harlem were named after places in which country?",
+   "options": [
+    "The Netherlands",
+    "England",
+    "France",
+    "Germany"
+   ],
+   "answer": 0,
+   "explain": "Brooklyn is named for Breukelen and Harlem for Haarlem, both Dutch towns."
+  },
+  {
+   "id": "eg-0062",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Log cabins were first built in America by settlers from which countries?",
+   "options": [
+    "England and Scotland",
+    "France and Spain",
+    "Sweden and Finland",
+    "Italy and Portugal"
+   ],
+   "answer": 2,
+   "explain": "Swedish and Finnish settlers in New Sweden on the Delaware River brought the log cabin in the 1630s."
+  },
+  {
+   "id": "eg-0063",
+   "period": 2,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Georgia was named for which English king?",
+   "options": [
+    "George III",
+    "George II",
+    "James I",
+    "Charles II"
+   ],
+   "answer": 1,
+   "explain": "King George II granted Georgia's charter in 1732."
+  },
+  {
+   "id": "eg-0064",
+   "period": 2,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Georgia's first settlement, founded in 1733, was which city?",
+   "options": [
+    "Atlanta",
+    "Augusta",
+    "Macon",
+    "Savannah"
+   ],
+   "answer": 3,
+   "explain": "James Oglethorpe laid out Savannah in 1733 with a grid of streets and squares that still exists."
+  },
+  {
+   "id": "eg-0065",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology",
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which South Carolina city was the busiest port of the colonial South?",
+   "options": [
+    "Columbia",
+    "Greenville",
+    "Charleston",
+    "Myrtle Beach"
+   ],
+   "answer": 2,
+   "explain": "Charles Town, later Charleston, shipped rice and indigo and was the largest city in the colonial South."
+  },
+  {
+   "id": "eg-0066",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "South Carolina planters grew which crop in flooded fields, relying on the skills of enslaved West Africans?",
+   "options": [
+    "Rice",
+    "Cotton",
+    "Wheat",
+    "Tobacco"
+   ],
+   "answer": 0,
+   "explain": "Many enslaved people came from West African rice-growing regions, and their knowledge built the rice economy."
+  },
+  {
+   "id": "eg-0067",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Colonial South Carolina grew indigo to make what?",
+   "options": [
+    "Rope",
+    "Medicine",
+    "Cooking oil",
+    "Blue dye"
+   ],
+   "answer": 3,
+   "explain": "Indigo plants yielded a deep blue dye prized by British cloth makers."
+  },
+  {
+   "id": "eg-0068",
+   "period": 2,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Why could the Southern colonies grow cash crops like tobacco and rice?",
+   "options": [
+    "Rocky soil and cold winters",
+    "Warm climate and a long growing season",
+    "Many deep harbors and forests",
+    "Plenty of gold and silver mines"
+   ],
+   "answer": 1,
+   "explain": "The South's warm weather and rich soil suited plantation crops, unlike New England's short summers."
+  },
+  {
+   "id": "eg-0069",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "The economy of New France was built mainly on which trade?",
+   "options": [
+    "The cotton trade",
+    "The fur trade",
+    "The silver trade",
+    "The tobacco trade"
+   ],
+   "answer": 1,
+   "explain": "French traders worked with Native partners to collect beaver furs for European hatmakers."
+  },
+  {
+   "id": "eg-0070",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "The name of Louisiana's capital, Baton Rouge, is French for what?",
+   "options": [
+    "Red river",
+    "Black stone",
+    "White house",
+    "Red stick"
+   ],
+   "answer": 3,
+   "explain": "French explorers in 1699 saw a red-stained pole marking a boundary between Native hunting grounds."
+  },
+  {
+   "id": "eg-0071",
+   "period": 2,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "The state name Colorado comes from a Spanish word meaning what?",
+   "options": [
+    "Colored red",
+    "Snowy mountains",
+    "Land of gold",
+    "Big river"
+   ],
+   "answer": 0,
+   "explain": "Spanish explorers named the Colorado River for its reddish, silt-filled water, and the state took the river's name."
+  },
+  {
+   "id": "eg-0072",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "American cowboys learned many of their skills from which Spanish-speaking horsemen?",
+   "options": [
+    "Conquistadors",
+    "Gauchos",
+    "Vaqueros",
+    "Matadors"
+   ],
+   "answer": 2,
+   "explain": "Mexican vaqueros developed roping and herding methods, and words like lasso and rodeo come from Spanish."
+  },
+  {
+   "id": "eg-0073",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Most enslaved Africans brought to the Americas came from which part of Africa?",
+   "options": [
+    "North Africa",
+    "East Africa",
+    "The island of Madagascar",
+    "West and Central Africa"
+   ],
+   "answer": 3,
+   "explain": "Most captives were taken from the coast between Senegal and Angola."
+  },
+  {
+   "id": "eg-0074",
+   "period": 2,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Most enslaved Africans carried across the Atlantic were taken to which region?",
+   "options": [
+    "The New England colonies",
+    "Brazil and the Caribbean",
+    "The Middle Colonies",
+    "Canada"
+   ],
+   "answer": 1,
+   "explain": "Only about 4 percent of enslaved Africans were brought to mainland North America; most went to Brazil and the Caribbean."
+  },
+  {
+   "id": "eg-0075",
+   "period": 2,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Laws that controlled the lives of enslaved people in the colonies were called what?",
+   "options": [
+    "Black laws",
+    "Poor laws",
+    "Slave codes",
+    "Sumptuary laws"
+   ],
+   "answer": 2,
+   "explain": "Slave codes barred enslaved people from traveling, gathering or learning to read without permission."
+  },
+  {
+   "id": "eg-0076",
+   "period": 2,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The 1739 Stono Rebellion, the largest uprising of enslaved people in Britain's mainland colonies, took place in which colony?",
+   "options": [
+    "South Carolina",
+    "Massachusetts",
+    "Pennsylvania",
+    "New York"
+   ],
+   "answer": 0,
+   "explain": "About 20 to 100 enslaved people marched south toward Spanish Florida, where they had been promised freedom."
+  },
+  {
+   "id": "eg-0077",
+   "period": 2,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The Gullah Geechee culture, with deep West African roots, grew along the coasts of which colonies?",
+   "options": [
+    "South Carolina and Georgia",
+    "New York and New Jersey",
+    "Massachusetts and Maine",
+    "Pennsylvania and Delaware"
+   ],
+   "answer": 0,
+   "explain": "Gullah Geechee communities on the Sea Islands kept African words, foods and crafts."
+  },
+  {
+   "id": "eg-0078",
+   "period": 2,
+   "themes": [
+    "identity",
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "By 1760, in how many of the 13 colonies was slavery legal?",
+   "options": [
+    "None",
+    "Only the 5 southern colonies",
+    "All 13",
+    "Only Virginia and Maryland"
+   ],
+   "answer": 2,
+   "explain": "Slavery was legal in every colony once Georgia lifted its ban in 1751, though far more enslaved people lived in the South."
+  },
+  {
+   "id": "eg-0079",
+   "period": 2,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The banjo developed in the Americas from instruments brought by whom?",
+   "options": [
+    "Spanish monks",
+    "Enslaved Africans",
+    "Dutch traders",
+    "Irish fiddlers"
+   ],
+   "answer": 1,
+   "explain": "Enslaved Africans built gourd instruments that grew into the banjo."
+  },
+  {
+   "id": "eg-0080",
+   "period": 2,
+   "themes": [
+    "environment-geography",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Okra, used in Southern gumbo, came to the Americas from which continent?",
+   "options": [
+    "Asia",
+    "Europe",
+    "Australia",
+    "Africa"
+   ],
+   "answer": 3,
+   "explain": "Okra came with the slave trade from Africa, and the word gumbo comes from an African word for okra."
+  },
+  {
+   "id": "eg-0081",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What did most colonists do for a living in the 1700s?",
+   "options": [
+    "Fishing",
+    "Factory work",
+    "Farming",
+    "Mining"
+   ],
+   "answer": 2,
+   "explain": "About nine in ten colonists lived on farms."
+  },
+  {
+   "id": "eg-0082",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In the colonies, a young person who worked for a craftsman for several years to learn a trade was called what?",
+   "options": [
+    "An apprentice",
+    "An indentured planter",
+    "A journeyman sailor",
+    "A tenant farmer"
+   ],
+   "answer": 0,
+   "explain": "Benjamin Franklin was apprenticed to his brother, a printer, at age 12."
+  },
+  {
+   "id": "eg-0083",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In colonial towns, who made horseshoes, nails and tools from iron?",
+   "options": [
+    "The cooper",
+    "The cobbler",
+    "The chandler",
+    "The blacksmith"
+   ],
+   "answer": 3,
+   "explain": "The blacksmith heated iron in a forge and hammered it into shape on an anvil."
+  },
+  {
+   "id": "eg-0084",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "A colonial cooper made what?",
+   "options": [
+    "Copper pots",
+    "Barrels",
+    "Shoes",
+    "Candles"
+   ],
+   "answer": 1,
+   "explain": "Coopers built wooden barrels to store and ship goods like flour, fish, rum and tobacco."
+  },
+  {
+   "id": "eg-0085",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In colonial homes, a spinning wheel was used to make what?",
+   "options": [
+    "Butter",
+    "Thread and yarn",
+    "Flour",
+    "Paper"
+   ],
+   "answer": 1,
+   "explain": "Women and girls spun wool and flax into yarn and thread for weaving cloth."
+  },
+  {
+   "id": "eg-0086",
+   "period": 2,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "When colonial neighbors gathered to build a barn for a family in a single day, what was the event called?",
+   "options": [
+    "A husking bee",
+    "A town meeting",
+    "A harvest fair",
+    "A barn raising"
+   ],
+   "answer": 3,
+   "explain": "Barn raisings showed how colonial communities relied on one another for big jobs."
+  },
+  {
+   "id": "eg-0087",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Colonial families did most of their cooking where?",
+   "options": [
+    "At the fireplace hearth",
+    "On a gas stove",
+    "In a brick oven outside town",
+    "At the town bakery"
+   ],
+   "answer": 0,
+   "explain": "Pots hung over the fire on iron hooks, and the hearth was the center of colonial home life."
+  },
+  {
+   "id": "eg-0088",
+   "period": 2,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Which pirate, known for his long dark beard, was killed off the coast of North Carolina in 1718?",
+   "options": [
+    "Captain Kidd",
+    "Calico Jack",
+    "Blackbeard",
+    "Henry Morgan"
+   ],
+   "answer": 2,
+   "explain": "Edward Teach, called Blackbeard, was killed in battle with a Royal Navy force at Ocracoke Inlet in 1718."
+  },
+  {
+   "id": "eg-0089",
+   "period": 2,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Benjamin Franklin organized which kind of volunteer group in Philadelphia in 1736?",
+   "options": [
+    "A police force",
+    "A militia regiment",
+    "A city council",
+    "A fire company"
+   ],
+   "answer": 3,
+   "explain": "Franklin's Union Fire Company was one of the first volunteer fire companies in the colonies."
+  },
+  {
+   "id": "eg-0090",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which university grew from an academy Benjamin Franklin helped found in Philadelphia?",
+   "options": [
+    "Harvard University",
+    "The University of Pennsylvania",
+    "Princeton University",
+    "Yale University"
+   ],
+   "answer": 1,
+   "explain": "Franklin's academy opened in 1751 and became the University of Pennsylvania."
+  },
+  {
+   "id": "eg-0091",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Founded in Virginia in 1693, which is the second-oldest college in the United States?",
+   "options": [
+    "Harvard",
+    "Princeton",
+    "William & Mary",
+    "Georgetown"
+   ],
+   "answer": 2,
+   "explain": "The College of William & Mary in Williamsburg was chartered in 1693, after Harvard."
+  },
+  {
+   "id": "eg-0092",
+   "period": 2,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "Colonies run directly by the king through a governor he appointed were called what?",
+   "options": [
+    "Royal colonies",
+    "Charter colonies",
+    "Free colonies",
+    "Crown cities"
+   ],
+   "answer": 0,
+   "explain": "By the 1750s, eight of the 13 colonies were royal; Pennsylvania, Delaware and Maryland were proprietary, and Connecticut and Rhode Island kept their charters."
+  },
+  {
+   "id": "eg-0093",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "What is the idea that colonies exist to make the mother country richer called?",
+   "options": [
+    "Mercantilism",
+    "Socialism",
+    "Capitalism",
+    "Feudalism"
+   ],
+   "answer": 0,
+   "explain": "Under mercantilism, colonies supplied raw materials and bought finished goods from the mother country."
+  },
+  {
+   "id": "eg-0094",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology",
+    "america-world"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Which foreign silver coin was widely used as money in the colonies?",
+   "options": [
+    "The British pound coin",
+    "The Dutch guilder note",
+    "The Spanish dollar",
+    "The French franc"
+   ],
+   "answer": 2,
+   "explain": "Spanish silver dollars from Mexico and Peru were common, and the U.S. dollar was later based on them."
+  },
+  {
+   "id": "eg-0095",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Spanish silver dollars could be cut into eight pieces. What was each piece called?",
+   "options": [
+    "A cent",
+    "A bit",
+    "A dime",
+    "A penny"
+   ],
+   "answer": 1,
+   "explain": "Each piece was a bit, which is why a quarter dollar is still sometimes called 'two bits.'"
+  },
+  {
+   "id": "eg-0096",
+   "period": 2,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which mountain range kept most English colonists close to the Atlantic coast before 1750?",
+   "options": [
+    "The Rockies",
+    "The Andes",
+    "The Alps",
+    "The Appalachians"
+   ],
+   "answer": 3,
+   "explain": "The Appalachians stretched the length of the colonies and were a barrier to westward travel."
+  },
+  {
+   "id": "eg-0097",
+   "period": 2,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which colony was nicknamed the 'Old Dominion'?",
+   "options": [
+    "Massachusetts",
+    "Pennsylvania",
+    "Virginia",
+    "New York"
+   ],
+   "answer": 2,
+   "explain": "King Charles II is said to have called Virginia his 'Old Dominion' for its loyalty during the English Civil War."
+  },
+  {
+   "id": "eg-0098",
+   "period": 2,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which of the 13 colonies had the largest population by 1750?",
+   "options": [
+    "Virginia",
+    "Rhode Island",
+    "Georgia",
+    "Delaware"
+   ],
+   "answer": 0,
+   "explain": "Virginia was the most populous colony, with more than 200,000 people by 1750, about 40 percent of them enslaved."
+  },
+  {
+   "id": "eg-0099",
+   "period": 2,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "What was the smallest of the 13 colonies in area?",
+   "options": [
+    "Virginia",
+    "New York",
+    "Pennsylvania",
+    "Rhode Island"
+   ],
+   "answer": 3,
+   "explain": "Rhode Island is still the smallest state in area."
+  },
+  {
+   "id": "eg-0100",
+   "period": 2,
+   "themes": [
+    "politics-power",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "When it was founded, Georgia was unusual among the colonies because it banned what?",
+   "options": [
+    "Churches",
+    "Slavery",
+    "Newspapers",
+    "Farming"
+   ],
+   "answer": 1,
+   "explain": "Georgia's trustees banned slavery in 1735, but planters pushed to end the ban, and slavery became legal in 1751."
+  },
+  {
+   "id": "eg-0101",
+   "period": 2,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "The Wampanoag Nation, who met the Pilgrims, is based today in which state?",
+   "options": [
+    "Florida",
+    "Massachusetts",
+    "Oklahoma",
+    "Arizona"
+   ],
+   "answer": 1,
+   "explain": "The Mashpee and Aquinnah Wampanoag tribes live on Cape Cod and Martha's Vineyard."
+  },
+  {
+   "id": "eg-0102",
+   "period": 1,
+   "themes": [
+    "politics-power",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "The Iroquois Confederacy was first made up of how many nations?",
+   "options": [
+    "Two",
+    "Twelve",
+    "Twenty",
+    "Five"
+   ],
+   "answer": 3,
+   "explain": "The Mohawk, Oneida, Onondaga, Cayuga and Seneca formed the league; the Tuscarora joined in the early 1700s."
+  },
+  {
+   "id": "eg-0103",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Navajo weavers became famous for blankets and rugs made from the wool of which animal brought by the Spanish?",
+   "options": [
+    "Sheep",
+    "Bison",
+    "Llamas",
+    "Goats"
+   ],
+   "answer": 0,
+   "explain": "The Navajo began raising Spanish sheep in the 1600s and became master weavers."
+  },
+  {
+   "id": "eg-0104",
+   "period": 1,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Before 1800, roughly how many bison roamed North America?",
+   "options": [
+    "A few thousand",
+    "About 100,000",
+    "Tens of millions",
+    "A few billion"
+   ],
+   "answer": 2,
+   "explain": "Estimates range from about 30 to 60 million bison before mass hunting nearly wiped them out in the 1800s."
+  },
+  {
+   "id": "eg-0105",
+   "period": 1,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Pumpkins and other squash were first grown in which part of the world?",
+   "options": [
+    "Europe",
+    "Africa",
+    "Asia",
+    "The Americas"
+   ],
+   "answer": 3,
+   "explain": "Squash was among the first crops domesticated in the Americas, nearly 10,000 years ago."
+  },
+  {
+   "id": "eg-0106",
+   "period": 1,
+   "themes": [
+    "environment-geography",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Columbus brought which tropical fruit, native to South America, back to Spain?",
+   "options": [
+    "The banana",
+    "The pineapple",
+    "The orange",
+    "The mango"
+   ],
+   "answer": 1,
+   "explain": "Columbus saw pineapples on Guadeloupe in 1493, and they became a luxury in Europe."
+  },
+  {
+   "id": "eg-0107",
+   "period": 2,
+   "themes": [
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Honeybees were first brought to North America by whom?",
+   "options": [
+    "Viking sailors",
+    "Aztec traders",
+    "European colonists",
+    "Chinese merchants"
+   ],
+   "answer": 2,
+   "explain": "English colonists brought honeybees to Virginia in the 1620s, and Native peoples called them 'white man's flies.'"
+  },
+  {
+   "id": "eg-0108",
+   "period": 2,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which huge bay in Canada is named for an English explorer whose crew set him adrift in 1611?",
+   "options": [
+    "Hudson Bay",
+    "Baffin Bay",
+    "Chesapeake Bay",
+    "Frobisher Bay"
+   ],
+   "answer": 0,
+   "explain": "Henry Hudson's crew mutinied in 1611 and set him adrift in the bay; he was never seen again."
+  },
+  {
+   "id": "eg-0109",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Puritans in New England required everyone to attend church on which day?",
+   "options": [
+    "Sunday",
+    "Saturday",
+    "Friday",
+    "Monday"
+   ],
+   "answer": 0,
+   "explain": "Puritans kept Sunday, the Sabbath, strictly, with long services and no work or play."
+  },
+  {
+   "id": "eg-0110",
+   "period": 2,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Most of the people accused in the Salem witch trials of 1692 were whom?",
+   "options": [
+    "Children",
+    "Ministers",
+    "Women",
+    "Sailors"
+   ],
+   "answer": 2,
+   "explain": "About three-quarters of the more than 150 people accused at Salem were women."
+  },
+  {
+   "id": "eg-0111",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "library-of-congress",
+    "supreme-court"
+   ],
+   "difficulty": 1,
+   "q": "Which 1953 play by Arthur Miller is set during the Salem witch trials?",
+   "options": [
+    "Our Town",
+    "The Crucible",
+    "Death of a Salesman",
+    "The Scarlet Letter"
+   ],
+   "answer": 1,
+   "explain": "The Crucible used Salem as a parallel to the 1950s hunt for Communists."
+  },
+  {
+   "id": "eg-0112",
+   "period": 2,
+   "themes": [
+    "environment-geography",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Boston Common, set aside in 1634, is the oldest what in the United States?",
+   "options": [
+    "Public school",
+    "Church",
+    "Library",
+    "Public park"
+   ],
+   "answer": 3,
+   "explain": "Boston Common was first used for grazing cows and for militia drills."
+  },
+  {
+   "id": "eg-0113",
+   "period": 2,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "national-archives",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "A document from the king that gave a group the right to start a colony was called what?",
+   "options": [
+    "A treaty",
+    "A deed",
+    "A charter",
+    "A patent medicine"
+   ],
+   "answer": 2,
+   "explain": "Charters set out a colony's land and rights; the Virginia Company got its charter in 1606."
+  },
+  {
+   "id": "eg-0114",
+   "period": 2,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "A colony owned by one person or a small group, like Pennsylvania or Maryland, was called what?",
+   "options": [
+    "A proprietary colony",
+    "A royal colony",
+    "A charter town",
+    "A free state"
+   ],
+   "answer": 0,
+   "explain": "The king granted proprietors such as William Penn and Lord Baltimore the land and power to govern."
+  },
+  {
+   "id": "eg-0115",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "In 1654, the first Jewish community in what is now the United States was founded in which town?",
+   "options": [
+    "Boston",
+    "Plymouth",
+    "Jamestown",
+    "New Amsterdam"
+   ],
+   "answer": 3,
+   "explain": "Twenty-three Jewish refugees from Brazil arrived in New Amsterdam in 1654."
+  },
+  {
+   "id": "eg-0116",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "The Huguenots who settled in South Carolina and New York were Protestant refugees from which country?",
+   "options": [
+    "Spain",
+    "France",
+    "Italy",
+    "Portugal"
+   ],
+   "answer": 1,
+   "explain": "After France outlawed Protestantism in 1685, many Huguenots fled, some to the American colonies."
+  },
+  {
+   "id": "eg-0117",
+   "period": 2,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "The African Burial Ground National Monument in New York City marks the graves of Africans from which era?",
+   "options": [
+    "The 1400s",
+    "The 1600s and 1700s",
+    "The 1900s",
+    "The 2000s"
+   ],
+   "answer": 1,
+   "explain": "The burial ground was rediscovered in 1991 and held the remains of an estimated 15,000 people."
+  },
+  {
+   "id": "eg-0118",
+   "period": 2,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Communities formed by people who escaped slavery and lived free in remote swamps or hills were called what?",
+   "options": [
+    "Missions",
+    "Plantations",
+    "Pueblos",
+    "Maroon communities"
+   ],
+   "answer": 3,
+   "explain": "Maroon communities existed across the Americas, including in the Great Dismal Swamp of Virginia and North Carolina."
+  },
+  {
+   "id": "eg-0119",
+   "period": 2,
+   "themes": [
+    "identity",
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Fort Mose, founded in 1738 near St. Augustine, was the first legally free Black settlement in North America. Which empire ruled it?",
+   "options": [
+    "Spain",
+    "Britain",
+    "France",
+    "The Netherlands"
+   ],
+   "answer": 0,
+   "explain": "Spain offered freedom to enslaved people who escaped from the British colonies and became Catholic."
+  },
+  {
+   "id": "eg-0120",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "pentagon",
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Which advantages helped Spanish conquistadors defeat much larger Native armies?",
+   "options": [
+    "Railroads, rifles and telegraph lines",
+    "A larger army than the Aztecs",
+    "Steel weapons, horses, disease and Native allies",
+    "Help from the English navy"
+   ],
+   "answer": 2,
+   "explain": "European diseases weakened Native peoples, and thousands of Native allies fought alongside the Spanish."
+  },
+  {
+   "id": "eg-0121",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "Spain grew rich in the 1500s mainly from which American resources?",
+   "options": [
+    "Cotton and wool",
+    "Furs and timber",
+    "Coffee and tea",
+    "Silver and gold"
+   ],
+   "answer": 3,
+   "explain": "Spanish treasure fleets carried huge amounts of silver, much of it from Potosi in Bolivia, across the Atlantic."
+  },
+  {
+   "id": "eg-0122",
+   "period": 2,
+   "themes": [
+    "peopling",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Why did many poor English people move to the colonies in the 1600s?",
+   "options": [
+    "To escape a Spanish invasion",
+    "For land and a chance to get ahead",
+    "To work in factories",
+    "To find jobs in the gold mines"
+   ],
+   "answer": 1,
+   "explain": "Land was scarce and costly in England but plentiful in the colonies."
+  },
+  {
+   "id": "eg-0123",
+   "period": 2,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Which country ruled the 13 colonies before independence?",
+   "options": [
+    "France",
+    "Spain",
+    "Great Britain",
+    "The Netherlands"
+   ],
+   "answer": 2,
+   "explain": "The colonies were part of the British Empire until the Revolution."
+  },
+  {
+   "id": "eg-0124",
+   "period": 2,
+   "themes": [
+    "politics-power",
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "In 1707, England united with which country to form Great Britain?",
+   "options": [
+    "Scotland",
+    "Ireland",
+    "France",
+    "Wales"
+   ],
+   "answer": 0,
+   "explain": "The Acts of Union in 1707 joined England (with Wales) and Scotland into the Kingdom of Great Britain."
+  },
+  {
+   "id": "eg-0125",
+   "period": 2,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "house-floor",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "What is the name of the lawmaking body that met in London and passed laws for the British Empire?",
+   "options": [
+    "Parliament",
+    "Congress",
+    "The Senate",
+    "The Diet"
+   ],
+   "answer": 0,
+   "explain": "Parliament's House of Commons and House of Lords made laws for Britain and its colonies."
+  },
+  {
+   "id": "eg-0126",
+   "period": 2,
+   "themes": [
+    "politics-power"
+   ],
+   "stops": [
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "Colonial towns relied for defense on part-time citizen soldiers called what?",
+   "options": [
+    "The navy",
+    "The marines",
+    "The militia",
+    "The cavalry"
+   ],
+   "answer": 2,
+   "explain": "Most free white men had to serve in the militia and bring their own guns."
+  },
+  {
+   "id": "eg-0127",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "treasury"
+   ],
+   "difficulty": 1,
+   "q": "In 1690, Massachusetts became the first colony to issue what?",
+   "options": [
+    "Gold coins",
+    "Paper money",
+    "Postage stamps",
+    "Bank checks"
+   ],
+   "answer": 1,
+   "explain": "Massachusetts printed paper money in 1690 to pay soldiers back from a failed attack on Quebec."
+  },
+  {
+   "id": "eg-0128",
+   "period": 2,
+   "themes": [
+    "culture-ideas",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Colonial farmers used almanacs mainly for what?",
+   "options": [
+    "Learning foreign languages",
+    "Recording land deeds",
+    "Keeping church records",
+    "Weather predictions and planting advice"
+   ],
+   "answer": 3,
+   "explain": "Almanacs had calendars, tide tables, weather guesses and planting tips, plus jokes and sayings."
+  },
+  {
+   "id": "eg-0129",
+   "period": 2,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-african-american-history",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "During a 1721 smallpox outbreak in Boston, an enslaved man named Onesimus taught Cotton Mather about what?",
+   "options": [
+    "Quarantine ships",
+    "Herbal tea",
+    "Inoculation",
+    "Bloodletting"
+   ],
+   "answer": 2,
+   "explain": "Onesimus described an African practice of inoculation, and Mather pushed for it despite fierce opposition."
+  },
+  {
+   "id": "eg-0130",
+   "period": 2,
+   "themes": [
+    "environment-geography",
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Native peoples of the Northeast taught colonists to make syrup from the sap of which tree?",
+   "options": [
+    "The maple",
+    "The oak",
+    "The pine",
+    "The birch"
+   ],
+   "answer": 0,
+   "explain": "Native peoples tapped maple trees each spring and boiled the sap down into syrup and sugar."
+  },
+  {
+   "id": "eg-0131",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Which winter gear did French and English colonists adopt from Native peoples of the north?",
+   "options": [
+    "Ice skates",
+    "Horse-drawn sleighs",
+    "Iron stoves",
+    "Snowshoes"
+   ],
+   "answer": 3,
+   "explain": "Snowshoes spread a person's weight so they could walk on deep snow without sinking."
+  },
+  {
+   "id": "eg-0132",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "peopling"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "San Juan, founded by the Spanish in 1521, is the capital of which island?",
+   "options": [
+    "Cuba",
+    "Puerto Rico",
+    "Jamaica",
+    "Hispaniola"
+   ],
+   "answer": 1,
+   "explain": "Juan Ponce de Leon led the Spanish colonization of Puerto Rico before he explored Florida."
+  },
+  {
+   "id": "eg-0133",
+   "period": 1,
+   "themes": [
+    "peopling"
+   ],
+   "stops": [
+    "library-of-congress",
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "North Carolina's capital is named for which English courtier who sponsored the Roanoke colony?",
+   "options": [
+    "Sir Francis Drake",
+    "Sir Walter Raleigh",
+    "John Smith",
+    "William Penn"
+   ],
+   "answer": 1,
+   "explain": "Raleigh sponsored the Roanoke voyages of the 1580s but never visited North America himself."
+  },
+  {
+   "id": "eg-0134",
+   "period": 1,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "Spain's colony that included Mexico was called what?",
+   "options": [
+    "New Mexico",
+    "New Granada",
+    "New Castile",
+    "New Spain"
+   ],
+   "answer": 3,
+   "explain": "The Viceroyalty of New Spain was founded in 1535 and ruled from Mexico City."
+  },
+  {
+   "id": "eg-0135",
+   "period": 2,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "What was France's North American empire, centered on the St. Lawrence River, called?",
+   "options": [
+    "New France",
+    "New Normandy",
+    "New Paris",
+    "Acadia Major"
+   ],
+   "answer": 0,
+   "explain": "New France stretched from Quebec down the Mississippi to Louisiana at its height."
+  },
+  {
+   "id": "eg-0136",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "Quaker worship services are known for what?",
+   "options": [
+    "Long sermons by a trained minister",
+    "Loud singing with organ music",
+    "Sitting in silence until someone feels moved to speak",
+    "Lighting many candles"
+   ],
+   "answer": 2,
+   "explain": "Quakers believe each person can receive God's 'inner light' directly, without a minister."
+  },
+  {
+   "id": "eg-0137",
+   "period": 2,
+   "themes": [
+    "culture-ideas"
+   ],
+   "stops": [
+    "national-cathedral"
+   ],
+   "difficulty": 1,
+   "q": "What is the official name of the Quakers?",
+   "options": [
+    "The Church of England",
+    "The Congregational Church",
+    "The Society of Jesus",
+    "The Religious Society of Friends"
+   ],
+   "answer": 3,
+   "explain": "Members call one another Friends; the nickname Quaker came from critics."
+  },
+  {
+   "id": "eg-0138",
+   "period": 2,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "national-cathedral",
+    "smithsonian-african-american-history"
+   ],
+   "difficulty": 1,
+   "q": "In 1688, Quakers in Germantown, Pennsylvania, wrote one of the first protests in the colonies against what?",
+   "options": [
+    "High taxes",
+    "Slavery",
+    "War with France",
+    "Theater"
+   ],
+   "answer": 1,
+   "explain": "The 1688 Germantown petition argued that slavery broke the Golden Rule."
+  },
+  {
+   "id": "eg-0139",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Colonists made candles from tallow, which came from what?",
+   "options": [
+    "Tree sap",
+    "Whale bones",
+    "Animal fat",
+    "Beeswax only"
+   ],
+   "answer": 2,
+   "explain": "Tallow candles were cheap but smoky; wealthier families bought beeswax or spermaceti candles, made from whale wax."
+  },
+  {
+   "id": "eg-0140",
+   "period": 2,
+   "themes": [
+    "work-exchange-technology"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Colonists made linen cloth from which plant?",
+   "options": [
+    "Flax",
+    "Cotton",
+    "Hemp",
+    "Bamboo"
+   ],
+   "answer": 0,
+   "explain": "Flax fibers were spun into linen thread and woven into shirts, sheets and towels."
+  },
+  {
+   "id": "eg-0141",
+   "period": 2,
+   "themes": [
+    "america-world",
+    "environment-geography"
+   ],
+   "stops": [
+    "pentagon"
+   ],
+   "difficulty": 1,
+   "q": "By the early 1750s, France and Britain both claimed which river valley west of the Appalachians?",
+   "options": [
+    "The Ohio Valley",
+    "The Hudson Valley",
+    "The Rio Grande Valley",
+    "The Connecticut Valley"
+   ],
+   "answer": 0,
+   "explain": "The clash over the Ohio Valley led to the French and Indian War in 1754."
+  },
+  {
+   "id": "eg-0142",
+   "period": 2,
+   "themes": [
+    "culture-ideas",
+    "peopling"
+   ],
+   "stops": [
+    "smithsonian-american-history"
+   ],
+   "difficulty": 1,
+   "q": "Which festival, still celebrated in New Orleans, was brought to Louisiana by French colonists?",
+   "options": [
+    "Cinco de Mayo",
+    "Oktoberfest",
+    "Mardi Gras",
+    "St. Patrick's Day"
+   ],
+   "answer": 2,
+   "explain": "French explorers marked the holiday on the lower Mississippi, south of present-day New Orleans, in 1699, and the city's celebrations grew from there."
+  },
+  {
+   "id": "eg-0143",
+   "period": 1,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "In history, the 'Old World' refers to which continents?",
+   "options": [
+    "North and South America",
+    "Europe, Asia and Africa",
+    "Australia and Antarctica",
+    "The Americas and Australia"
+   ],
+   "answer": 1,
+   "explain": "The Americas were called the 'New World' because they were new to Europeans after 1492."
+  },
+  {
+   "id": "eg-0144",
+   "period": 1,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Some Native peoples, such as the Haudenosaunee, call North America by what name?",
+   "options": [
+    "Eagle Land",
+    "Great Plains",
+    "Buffalo Country",
+    "Turtle Island"
+   ],
+   "answer": 3,
+   "explain": "Many creation stories say the world was built on the back of a great turtle."
+  },
+  {
+   "id": "eg-0145",
+   "period": 1,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "A potlatch, held by Pacific Northwest peoples, was a ceremony in which hosts did what?",
+   "options": [
+    "Elected a new chief by vote",
+    "Declared war on neighbors",
+    "Gave away gifts to guests",
+    "Planted the year's crops"
+   ],
+   "answer": 2,
+   "explain": "Potlatches marked big events like births and weddings and showed a family's wealth and standing."
+  },
+  {
+   "id": "eg-0146",
+   "period": 1,
+   "themes": [
+    "identity",
+    "environment-geography"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Many Native peoples of California made a staple food by grinding which nut?",
+   "options": [
+    "Acorns",
+    "Peanuts",
+    "Almonds",
+    "Coconuts"
+   ],
+   "answer": 0,
+   "explain": "Acorns were ground into flour and soaked to remove bitter tannins before cooking."
+  },
+  {
+   "id": "eg-0147",
+   "period": 1,
+   "themes": [
+    "america-world"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Francisco Pizarro held the Inca emperor Atahualpa for a ransom of a room filled with what?",
+   "options": [
+    "Spices",
+    "Cloth",
+    "Jewels and pearls",
+    "Gold and silver"
+   ],
+   "answer": 3,
+   "explain": "The Inca filled the room with treasure, but Pizarro had Atahualpa killed in 1533 anyway."
+  },
+  {
+   "id": "eg-0148",
+   "period": 1,
+   "themes": [
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "Millions of Maya people still live today in southern Mexico and which other country?",
+   "options": [
+    "Peru",
+    "Guatemala",
+    "Chile",
+    "Cuba"
+   ],
+   "answer": 1,
+   "explain": "Many Maya still speak Mayan languages such as K'iche' and Yucatec."
+  },
+  {
+   "id": "eg-0149",
+   "period": 1,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "The Aztecs called themselves the Mexica. That name was later given to what?",
+   "options": [
+    "The Gulf of Mexico only",
+    "The country of Mexico",
+    "A Spanish king",
+    "A type of corn"
+   ],
+   "answer": 1,
+   "explain": "Mexico City and the nation of Mexico take their name from the Mexica people."
+  },
+  {
+   "id": "eg-0150",
+   "period": 1,
+   "themes": [
+    "culture-ideas",
+    "identity"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "library-of-congress"
+   ],
+   "difficulty": 1,
+   "q": "The words chocolate, tomato and avocado come from which Native language?",
+   "options": [
+    "Quechua, the Inca language",
+    "Taino, a Caribbean language",
+    "Cherokee",
+    "Nahuatl, the Aztec language"
+   ],
+   "answer": 3,
+   "explain": "Spanish borrowed the Nahuatl words xocolatl, tomatl and ahuacatl."
+  },
+  {
+   "id": "eg-0151",
+   "period": 1,
+   "themes": [
+    "america-world",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "From whom did Europeans first learn to smoke tobacco?",
+   "options": [
+    "Native Americans",
+    "Chinese merchants",
+    "Arab traders",
+    "African kings"
+   ],
+   "answer": 0,
+   "explain": "Columbus's sailors saw Taino people smoking tobacco in 1492, and the habit spread to Europe."
+  },
+  {
+   "id": "eg-0152",
+   "period": 1,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian"
+   ],
+   "difficulty": 1,
+   "q": "The Olmec, Maya and Aztec played ball games using balls made of what?",
+   "options": [
+    "Leather",
+    "Wood",
+    "Rubber",
+    "Stone"
+   ],
+   "answer": 2,
+   "explain": "Mesoamericans made rubber from the sap of rubber trees thousands of years before Europeans knew of it."
+  },
+  {
+   "id": "eg-0153",
+   "period": 2,
+   "themes": [
+    "identity",
+    "culture-ideas"
+   ],
+   "stops": [
+    "smithsonian-american-indian",
+    "capitol-rotunda"
+   ],
+   "difficulty": 1,
+   "q": "After her baptism, Pocahontas took what English name?",
+   "options": [
+    "Mary",
+    "Elizabeth",
+    "Anne",
+    "Rebecca"
+   ],
+   "answer": 3,
+   "explain": "Pocahontas was baptized as Rebecca and married John Rolfe in 1614."
+  }
+ ]
+}
