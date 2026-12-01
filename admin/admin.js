@@ -11,9 +11,12 @@
    owner ticks "stay signed in") and is only ever sent to api.github.com, which is also the only outside address the page's CSP allows. */
 (function () {
   'use strict';
+  /* clickjacking guard: this page must never run inside another site's frame (GitHub Pages cannot send frame-ancestors) */
+  if (window.top !== window.self) { try { document.body.hidden = true; document.documentElement.hidden = true; } catch (e) {} return; }
   var REPO = 'dailypoliticaltrivia/daily-political-trivia', BRANCH = 'main', FILE = 'data/schedule.json', API = 'https://api.github.com';
   var KEY = 'dpt.admin.key';
-  var TOKEN_URL = 'https://github.com/settings/personal-access-tokens/new?name=Daily%20Political%20Trivia%20admin&description=Saves%20the%20daily%20puzzle%20schedule&target_name=dailypoliticaltrivia&expires_in=90&contents=write';
+  var FINE_KEY = /^github_pat_[A-Za-z0-9_]{20,}$/;   // only fine-grained keys: a classic ghp_ key can reach every repository on the account
+  var TOKEN_URL = 'https://github.com/settings/personal-access-tokens/new?name=Daily%20Political%20Trivia%20admin&description=Saves%20the%20daily%20puzzle%20schedule&target_name=dailypoliticaltrivia&expires_in=30&contents=write';
   var CAUCUS_EPOCH = Date.UTC(2026, 10, 11) / 864e5;   // must match games/caucus-sort/caucus-sort.js
   var DH_COUNT = 7, DH_MIN_ANSWERS = 100;               // must match games/dark-horse/trivia.js (COUNT, MIN_ANSWERS)
   var GRID_MIN_COUNTS = [4, 3, 2];                      // must match the congress game in games/congressional-grid/index.html
@@ -753,7 +756,8 @@
     var form = h('form', { onsubmit: function (ev) {
       ev.preventDefault();
       var t = inp.value.trim();
-      if (!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(t)) { msg.textContent = 'That does not look like a GitHub key. It starts with github_pat_.'; return; }
+      if (/^gh[pousr]_/.test(t)) { msg.textContent = 'That is a classic GitHub key, which can reach every repository on the account. Please make a fine-grained key instead (it starts with github_pat_) using the steps above.'; return; }
+      if (!FINE_KEY.test(t)) { msg.textContent = 'That does not look like a GitHub key. A fine-grained key starts with github_pat_.'; return; }
       btn.disabled = true; msg.textContent = ''; btn.textContent = 'Checking…';
       token = t;
       gh('GET', '/repos/' + REPO).then(function (r) {
@@ -766,7 +770,7 @@
     } }, [
       h('label', { for: 'adm-key', text: 'GitHub key' }), inp,
       h('p', { class: 'adm-small', id: 'adm-key-help', text: 'Your key stays in this browser and is only sent to GitHub.' }),
-      h('div', { class: 'row' }, [keep, h('label', { for: 'adm-keep', text: 'Stay signed in on this device (not on a shared computer)' })]),
+      h('div', { class: 'row' }, [keep, h('label', { for: 'adm-keep', text: 'Stay signed in on this device (only on your own private device, never a shared or work computer)' })]),
       h('div', { class: 'row' }, [btn]), msg
     ]);
     root.appendChild(h('section', { class: 'adm-card' }, [
@@ -775,9 +779,16 @@
       h('h3', { text: 'First time: make a key' }),
       h('ol', null, [
         h('li', null, ['Signed in to GitHub as the site’s account, open ', h('a', { href: TOKEN_URL, target: '_blank', rel: 'noopener noreferrer', text: 'New fine-grained key' }), '.']),
-        h('li', { text: 'Repository access: choose "Only select repositories" and pick daily-political-trivia.' }),
-        h('li', { text: 'Permissions: set Contents to "Read and write" (leave everything else as it is).' }),
-        h('li', { text: 'Pick an expiry date, press Generate, then copy the key and paste it below.' })
+        h('li', { text: 'Expiration: 30 days (already filled in). When it runs out, make a new key the same way.' }),
+        h('li', { text: 'Repository access: choose "Only select repositories" and pick only daily-political-trivia.' }),
+        h('li', { text: 'Permissions: set Contents to "Read and write" and leave everything else as it is.' }),
+        h('li', { text: 'Press Generate, then copy the key (it starts with github_pat_) and paste it below.' })
+      ]),
+      h('h3', { text: 'Once, on the site’s GitHub account' }),
+      h('ul', null, [
+        h('li', { text: 'Use the site’s own GitHub account, not a personal one: every save is a public commit under that account’s name.' }),
+        h('li', { text: 'In GitHub Settings > Emails, turn on "Keep my email addresses private", so saves never show an email address.' }),
+        h('li', { text: 'Tick "Stay signed in" only on your own private device. Otherwise you sign in again each time you open this page.' })
       ]),
       form
     ]));
@@ -828,5 +839,6 @@
 
   window.addEventListener('beforeunload', function (e) { if (changedDates().length) { e.preventDefault(); e.returnValue = ''; } });
   token = readToken();
+  if (token && !FINE_KEY.test(token)) dropToken();   // a classic key saved by an older version of this page is not used
   if (token) start(); else render();
 })();
